@@ -1071,6 +1071,12 @@ fn gen_new(context: &mut ScriptContext, builder: &mut CodeBuilder, name: &Expr, 
     }
     let num_args = args.len() as i32;
     builder.push(num_args);
+    if let ExprKind::Function(_) = &name.value {
+        // Flash treats a function expression as the constructor itself, not as a method
+        gen_expr(context, builder, name, false);
+        builder.action_with_stack_delta(Action::NewObject, -num_args - 1);
+        return;
+    }
     let access = VariableAccess::for_expr(context, builder, name);
     access.call_new(builder, num_args);
 }

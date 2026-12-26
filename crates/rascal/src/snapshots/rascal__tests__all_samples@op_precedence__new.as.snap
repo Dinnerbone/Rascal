@@ -1324,9 +1324,7 @@ initializer:
         preload_root: false
         preload_parent: false
         preload_global: false
-    - Push:
-        - Undefined
-    - NewMethod
+    - NewObject
     - Push:
         - Constant: 6
     - GetMember
@@ -1356,9 +1354,7 @@ initializer:
         preload_root: false
         preload_parent: false
         preload_global: false
-    - Push:
-        - Undefined
-    - NewMethod
+    - NewObject
     - TypeOf
     - Add2
     - Trace
