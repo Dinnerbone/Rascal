@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.7](https://github.com/Dinnerbone/Rascal/compare/rascal-v0.3.6...rascal-v0.3.7) - 2026-12-26
+
+### Fixed
+
+- *(resolver)* Default constructors should call `super()` when there's a superclass
+- *(codegen)* Even more crazy `new xxxx` edgecases
+- *(codegen)* Fix generating `new function(){}()` statements
+- *(codegen)* Fix generating `new foo()()` statements
+- *(parser)* Fix parsing `new` statements that aren't a simple `new foo()`
+- *(codegen)* Adjust the stack deltas of `Delete`/Delete2`
+- *(parser)* Fix field increment/decrement operators
+
+### Other
+
+- *(parser)* Add (currently incorrect) test for #87, covering various "new xxxx" forms
+- *(codegen)* Adjust tests for delete, currently incorrect
+- *(codegen)* Adjust the `delete.pcode` test with actual pcode from Flash
+- *(deps)* Update swf to 0.5.0
+
 ## [0.3.6](https://github.com/Dinnerbone/Rascal/compare/rascal-v0.3.5...rascal-v0.3.6) - 2026-09-06
 
 ### Other
