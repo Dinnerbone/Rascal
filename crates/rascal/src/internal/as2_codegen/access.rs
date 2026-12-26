@@ -10,6 +10,7 @@ pub enum VariableAccess {
     Variable,
     Object,
     Direct,
+    Value,
     Register(u8),
     SpecialProperty,
 }
@@ -90,7 +91,7 @@ impl VariableAccess {
             }
             _ => {
                 gen_expr(context, builder, expr, false);
-                VariableAccess::Direct
+                VariableAccess::Value
             }
         }
     }
@@ -103,7 +104,7 @@ impl VariableAccess {
             VariableAccess::Object => {
                 builder.action(Action::GetMember);
             }
-            VariableAccess::Direct => {}
+            VariableAccess::Direct | VariableAccess::Value => {}
             VariableAccess::SpecialProperty => {
                 builder.action(Action::GetProperty);
             }
@@ -121,7 +122,7 @@ impl VariableAccess {
             VariableAccess::Object => {
                 builder.action(Action::SetMember);
             }
-            VariableAccess::Direct => {
+            VariableAccess::Direct | VariableAccess::Value => {
                 unimplemented!("Cannot set a direct value")
             }
             VariableAccess::SpecialProperty => {
@@ -146,7 +147,7 @@ impl VariableAccess {
                 builder.action(Action::SetMember);
                 builder.push(PushValue::Register(0));
             }
-            VariableAccess::Direct => {
+            VariableAccess::Direct | VariableAccess::Value => {
                 unimplemented!("Cannot get-and-set a direct value")
             }
             VariableAccess::SpecialProperty => {
@@ -168,7 +169,7 @@ impl VariableAccess {
             VariableAccess::Object => {
                 builder.action(Action::Delete);
             }
-            VariableAccess::Direct => {
+            VariableAccess::Direct | VariableAccess::Value => {
                 builder.action(Action::Delete2);
             }
             VariableAccess::SpecialProperty => {
@@ -183,13 +184,14 @@ impl VariableAccess {
 
     pub fn call_new(&self, builder: &mut CodeBuilder, num_args: i32) {
         match self {
-            VariableAccess::Variable => {
+            VariableAccess::Variable | VariableAccess::Direct => {
                 builder.action_with_stack_delta(Action::NewObject, -num_args - 1);
             }
             VariableAccess::Object => {
                 builder.action_with_stack_delta(Action::NewMethod, -num_args - 2);
             }
-            VariableAccess::Direct => {
+            VariableAccess::Value => {
+                builder.push(PushValue::Undefined);
                 builder.action_with_stack_delta(Action::NewMethod, -num_args - 2);
             }
             VariableAccess::SpecialProperty => {
@@ -214,6 +216,10 @@ impl VariableAccess {
             }
             VariableAccess::Direct => {
                 builder.action_with_stack_delta(Action::CallFunction, -num_args - 1);
+            }
+            VariableAccess::Value => {
+                builder.push(PushValue::Undefined);
+                builder.action_with_stack_delta(Action::CallMethod, -num_args - 2);
             }
             VariableAccess::SpecialProperty => {
                 // This actually generated invalid pcode in Flash... Not sure I care to replicate that.

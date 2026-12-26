@@ -708,6 +708,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - CallFunction
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 11
@@ -733,7 +735,9 @@ initializer:
         - Integer: 0
         - Constant: 51
     - NewObject
-    - CallFunction
+    - Push:
+        - Undefined
+    - CallMethod
     - TypeOf
     - Add2
     - Trace
@@ -964,6 +968,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - NewObject
+    - Push:
+        - Undefined
     - NewMethod
     - TypeOf
     - Add2
@@ -974,6 +980,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - NewObject
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 11
@@ -987,6 +995,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - NewObject
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 6
@@ -997,7 +1007,7 @@ initializer:
         - Constant: 84
         - Integer: 0
         - Constant: 8
-    - NewMethod
+    - NewObject
     - Push:
         - Constant: 5
     - GetMember
@@ -1112,6 +1122,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - CallFunction
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 11
@@ -1140,7 +1152,9 @@ initializer:
         - Integer: 0
         - Constant: 51
     - CallFunction
-    - CallFunction
+    - Push:
+        - Undefined
+    - CallMethod
     - Add2
     - Trace
     - Push:
@@ -1151,7 +1165,9 @@ initializer:
         - Integer: 0
         - Constant: 51
     - CallFunction
-    - CallFunction
+    - Push:
+        - Undefined
+    - CallMethod
     - Add2
     - Trace
     - Push:
@@ -1242,6 +1258,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - NewObject
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 5
@@ -1254,6 +1272,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - CallFunction
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 11
@@ -1264,7 +1284,7 @@ initializer:
         - Constant: 102
         - Integer: 0
         - Integer: 1
-    - NewMethod
+    - NewObject
     - TypeOf
     - Add2
     - Trace
@@ -1273,7 +1293,7 @@ initializer:
         - Integer: 2
         - Integer: 1
         - Float: 1.5
-    - NewMethod
+    - NewObject
     - TypeOf
     - Add2
     - Trace
@@ -1304,6 +1324,8 @@ initializer:
         preload_root: false
         preload_parent: false
         preload_global: false
+    - Push:
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 6
@@ -1334,6 +1356,8 @@ initializer:
         preload_root: false
         preload_parent: false
         preload_global: false
+    - Push:
+        - Undefined
     - NewMethod
     - TypeOf
     - Add2
@@ -1399,7 +1423,7 @@ initializer:
         - Constant: 114
         - Integer: 0
         - Undefined
-    - NewMethod
+    - NewObject
     - TypeOf
     - Add2
     - Trace
@@ -1407,7 +1431,7 @@ initializer:
         - Constant: 115
         - Integer: 0
         - "Null"
-    - NewMethod
+    - NewObject
     - TypeOf
     - Add2
     - Trace
@@ -1415,7 +1439,7 @@ initializer:
         - Constant: 116
         - Integer: 0
         - "True"
-    - NewMethod
+    - NewObject
     - TypeOf
     - Add2
     - Trace
@@ -1425,6 +1449,8 @@ initializer:
         - Integer: 0
         - Constant: 51
     - CallFunction
+    - Push:
+        - Undefined
     - NewMethod
     - TypeOf
     - Add2
@@ -1439,8 +1465,8 @@ initializer:
     - NewObject
     - Pop
   label_positions:
-    loc0005: 283
-    loc0004: 287
+    loc0005: 285
+    loc0004: 289
 extra_modules: []
 compile_options:
   swf_version: 15
