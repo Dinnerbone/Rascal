@@ -1,0 +1,3 @@
+class ExtendingSimpleConstructorClassNoConstructor extends SimpleConstructorClass {
+
+}

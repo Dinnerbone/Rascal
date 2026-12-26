@@ -1,0 +1,3 @@
+class ExtendingEmptyClassNoConstructor extends EmptyClass {
+
+}

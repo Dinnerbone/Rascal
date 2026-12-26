@@ -1,0 +1,96 @@
+---
+source: crates/rascal/src/program.rs
+expression: parsed
+input_file: samples/as2_classes/ComplexConstructorClass.as
+---
+Ok:
+  initial_script: []
+  interfaces: []
+  classes:
+    - name: ComplexConstructorClass
+      extends: ~
+      implements: []
+      functions: {}
+      virtual_properties: {}
+      fields: {}
+      constructor:
+        signature:
+          name:
+            span:
+              start: 45
+              end: 68
+              file: 0
+            value: ComplexConstructorClass
+          args:
+            - name: foo
+              type_name: ~
+              register: ~
+            - name: bar
+              type_name: ~
+              register: ~
+            - name: baz
+              type_name: ~
+              register: ~
+          return_type: ~
+        body: []
+        scope:
+          defined_variables:
+            this:
+              used: false
+              used_in_inner_scope: false
+              type_name:
+                span:
+                  start: 0
+                  end: 0
+                  file: ~
+                value: ComplexConstructorClass
+            arguments:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            super:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _root:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _parent:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _global:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            foo:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            bar:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            baz:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+          referenced_variables: []
+          could_reference_anything: false
+        register_count: 1
+        preload_this: false
+        suppress_this: true
+        preload_arguments: false
+        suppress_arguments: true
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
+  custom_pcodes: []
+  compile_options:
+    swf_version: 15
+    optimizations:
+      fold_constants: true
+      promote_variables_to_registers: true

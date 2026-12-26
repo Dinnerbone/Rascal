@@ -2155,18 +2155,68 @@ Ok:
             value: path.to.ANestedClass
           args: []
           return_type: ~
-        body: []
+        body:
+          - Expr:
+              span:
+                start: 6
+                end: 26
+                file: 2
+              value:
+                Call:
+                  name:
+                    span:
+                      start: 6
+                      end: 26
+                      file: 2
+                    value:
+                      Constant:
+                        Register: 1
+                  args: []
         scope:
-          defined_variables: {}
+          defined_variables:
+            this:
+              used: false
+              used_in_inner_scope: false
+              type_name:
+                span:
+                  start: 0
+                  end: 0
+                  file: ~
+                value: path.to.ANestedClass
+            arguments:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            super:
+              used: true
+              used_in_inner_scope: false
+              type_name:
+                span:
+                  start: 35
+                  end: 59
+                  file: 2
+                value: path.to.ANestedBaseClass
+            _root:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _parent:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _global:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
           referenced_variables: []
           could_reference_anything: false
-        register_count: 1
+        register_count: 2
         preload_this: false
         suppress_this: true
         preload_arguments: false
         suppress_arguments: true
-        preload_super: false
-        suppress_super: true
+        preload_super: true
+        suppress_super: false
         preload_root: false
         preload_parent: false
         preload_global: false
@@ -2188,7 +2238,36 @@ Ok:
           return_type: ~
         body: []
         scope:
-          defined_variables: {}
+          defined_variables:
+            this:
+              used: false
+              used_in_inner_scope: false
+              type_name:
+                span:
+                  start: 0
+                  end: 0
+                  file: ~
+                value: path.to.ANestedBaseClass
+            arguments:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            super:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _root:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _parent:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
+            _global:
+              used: false
+              used_in_inner_scope: false
+              type_name: ~
           referenced_variables: []
           could_reference_anything: false
         register_count: 1

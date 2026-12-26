@@ -1,0 +1,5 @@
+class SimpleConstructorClass {
+    function SimpleConstructorClass() {
+
+    }
+}
