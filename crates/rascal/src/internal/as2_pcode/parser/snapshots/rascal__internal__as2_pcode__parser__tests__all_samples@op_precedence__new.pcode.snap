@@ -16,6 +16,10 @@ Ok:
         - "getCtor called, this is "
         - F
         - G
+        - n
+        - child
+        - callee
+        - constructor
         - prototype
         - proto
         - getSelf
@@ -68,7 +72,6 @@ Ok:
         - "no"
         - "34: "
         - "35: "
-        - constructor
         - assigned
         - "36: "
         - "37: "
@@ -125,6 +128,81 @@ Ok:
         - "77: "
         - "78: "
         - "79:"
+        - "80: "
+        - "81: "
+        - "82: "
+        - "83: "
+        - "84: "
+        - "85: "
+        - "86: "
+        - "87: "
+        - "88: "
+        - "89: "
+        - "90: "
+        - "91: "
+        - "92: "
+        - "93: "
+        - "94: "
+        - "95: "
+        - substr
+        - "96: "
+        - "97: "
+        - "98: "
+        - "99: "
+        - "100: "
+        - a
+        - b
+        - "101: "
+        - "102: "
+        - "103: "
+        - "104: "
+        - "105: "
+        - "106: "
+        - "107: "
+        - "108: "
+        - _global
+        - "109: "
+        - "110: "
+        - "111: "
+        - "112: "
+        - "113: "
+        - "114: "
+        - "115: "
+        - "116: "
+        - "117: "
+        - "118: "
+        - "119: "
+        - "120: "
+        - "121: "
+        - "122: "
+        - "123: "
+        - "124: "
+        - "125: "
+        - k
+        - "126: "
+        - "127: "
+        - "128: "
+        - "129: "
+        - "130: "
+        - "131: "
+        - "132: "
+        - "133: "
+        - Rec
+        - "134: "
+        - argCtor
+        - "135: "
+        - localCtor
+        - make
+        - "136: "
+        - "137: "
+        - thisCtor
+        - "138: if"
+        - "139: "
+        - "140: "
+        - made
+        - made2
+        - "141: "
+        - "142: "
     - DefineFunction2:
         name: F
         params:
@@ -151,10 +229,10 @@ Ok:
                 - Register: 1
                 - Register: 2
             - Equals2
-            - If: loc02de
+            - If: loc0499
             - Push:
                 - Constant: 3
-            - Jump: loc02e3
+            - Jump: loc049e
             - Push:
                 - Constant: 4
             - Add2
@@ -170,8 +248,8 @@ Ok:
                 - Register: 3
             - SetMember
           label_positions:
-            loc02de: 13
-            loc02e3: 14
+            loc0499: 13
+            loc049e: 14
         register_count: 5
         preload_this: true
         suppress_this: false
@@ -192,10 +270,10 @@ Ok:
                 - Register: 1
                 - Register: 2
             - Equals2
-            - If: loc0324
+            - If: loc04df
             - Push:
                 - Constant: 3
-            - Jump: loc0329
+            - Jump: loc04e4
             - Push:
                 - Constant: 4
             - Add2
@@ -205,8 +283,8 @@ Ok:
             - GetVariable
             - Return
           label_positions:
-            loc0324: 5
-            loc0329: 6
+            loc04df: 5
+            loc04e4: 6
         register_count: 3
         preload_this: true
         suppress_this: false
@@ -277,24 +355,164 @@ Ok:
         preload_root: false
         preload_parent: false
         preload_global: false
+    - DefineFunction2:
+        name: Rec
+        params:
+          - name: n
+            register: 3
+        actions:
+          actions:
+            - Push:
+                - Register: 1
+                - Constant: 10
+                - Register: 3
+            - SetMember
+            - Push:
+                - Register: 3
+                - Float: 0
+            - Greater
+            - Not
+            - If: loc0597
+            - Push:
+                - Register: 1
+                - Constant: 11
+                - Register: 3
+                - Integer: 1
+            - Subtract
+            - Push:
+                - Integer: 1
+                - Register: 2
+                - Constant: 12
+            - NewMethod
+            - SetMember
+          label_positions: {}
+        register_count: 4
+        preload_this: true
+        suppress_this: false
+        preload_arguments: true
+        suppress_arguments: false
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
+    - DefineFunction2:
+        name: argCtor
+        params: []
+        actions:
+          actions:
+            - Push:
+                - Register: 1
+                - Integer: 1
+            - GetMember
+            - Push:
+                - Integer: 1
+                - Register: 1
+                - Float: 0
+            - NewMethod
+            - Push:
+                - Constant: 6
+            - GetMember
+            - Return
+          label_positions: {}
+        register_count: 2
+        preload_this: false
+        suppress_this: true
+        preload_arguments: true
+        suppress_arguments: false
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
+    - DefineFunction2:
+        name: localCtor
+        params: []
+        actions:
+          actions:
+            - Push:
+                - Constant: 8
+            - GetVariable
+            - StoreRegister: 2
+            - Pop
+            - Push:
+                - Integer: 73
+                - Integer: 1
+                - Register: 2
+                - Undefined
+            - NewMethod
+            - StoreRegister: 1
+            - Pop
+            - Push:
+                - Integer: 74
+                - Integer: 1
+                - Register: 1
+                - Constant: 13
+            - NewMethod
+            - StoreRegister: 3
+            - Pop
+            - Push:
+                - Register: 1
+                - Constant: 6
+            - GetMember
+            - Push:
+                - Register: 3
+                - Constant: 6
+            - GetMember
+            - Add2
+            - Return
+          label_positions: {}
+        register_count: 4
+        preload_this: false
+        suppress_this: true
+        preload_arguments: false
+        suppress_arguments: true
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
+    - DefineFunction2:
+        name: thisCtor
+        params: []
+        actions:
+          actions:
+            - Push:
+                - Float: 0
+                - Register: 1
+                - Undefined
+            - NewMethod
+            - TypeOf
+            - Return
+          label_positions: {}
+        register_count: 2
+        preload_this: true
+        suppress_this: false
+        preload_arguments: false
+        suppress_arguments: true
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
     - Push:
         - Constant: 8
     - GetVariable
     - Push:
-        - Constant: 10
+        - Constant: 14
     - GetMember
     - Push:
-        - Constant: 11
-        - Constant: 11
+        - Constant: 15
+        - Constant: 15
     - SetMember
     - Push:
         - Constant: 8
     - GetVariable
     - Push:
-        - Constant: 10
+        - Constant: 14
     - GetMember
     - Push:
-        - Constant: 12
+        - Constant: 16
     - DefineFunction2:
         name: ""
         params: []
@@ -319,10 +537,10 @@ Ok:
         - Constant: 8
     - GetVariable
     - Push:
-        - Constant: 10
+        - Constant: 14
     - GetMember
     - Push:
-        - Constant: 13
+        - Constant: 17
     - DefineFunction2:
         name: ""
         params:
@@ -331,11 +549,11 @@ Ok:
         actions:
           actions:
             - Push:
-                - Constant: 14
+                - Constant: 18
                 - Register: 1
             - Add2
             - Push:
-                - Constant: 15
+                - Constant: 19
             - Add2
             - Return
           label_positions: {}
@@ -351,12 +569,12 @@ Ok:
         preload_global: false
     - SetMember
     - Push:
-        - Constant: 16
+        - Constant: 20
         - Float: 0
     - InitObject
     - DefineLocal
     - Push:
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
         - Constant: 9
@@ -364,26 +582,26 @@ Ok:
     - GetVariable
     - SetMember
     - Push:
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
-        - Constant: 17
+        - Constant: 21
         - Float: 0
     - InitObject
     - SetMember
     - Push:
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
-        - Constant: 17
+        - Constant: 21
     - GetMember
     - Push:
-        - Constant: 18
+        - Constant: 22
         - Constant: 8
     - GetVariable
     - SetMember
     - Push:
-        - Constant: 19
+        - Constant: 23
         - Constant: 8
     - GetVariable
     - Push:
@@ -391,27 +609,27 @@ Ok:
     - InitArray
     - DefineLocal
     - Push:
-        - Constant: 20
+        - Constant: 24
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 21
+        - Constant: 25
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 22
+        - Constant: 26
         - Float: 0
         - Constant: 8
     - NewObject
@@ -421,27 +639,27 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 23
+        - Constant: 27
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 24
+        - Constant: 28
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 25
+        - Constant: 29
         - Float: 0
         - Constant: 8
     - NewObject
@@ -449,17 +667,17 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 26
+        - Constant: 30
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 27
+        - Constant: 31
         - Integer: 2
         - Integer: 1
         - Integer: 2
@@ -471,7 +689,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 28
+        - Constant: 32
         - Integer: 4
         - Integer: 3
         - Integer: 1
@@ -490,8 +708,8 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 29
-        - Constant: 30
+        - Constant: 33
+        - Constant: 34
         - Integer: 1
         - Constant: 8
     - NewObject
@@ -501,123 +719,67 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 31
+        - Constant: 35
         - Integer: 5
         - Integer: 1
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 13
+        - Constant: 17
     - CallMethod
     - Add2
     - Trace
     - Push:
-        - Constant: 32
+        - Constant: 36
         - Float: 0
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 12
+        - Constant: 16
     - CallMethod
     - Push:
         - Constant: 5
     - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 33
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
-        - Constant: 11
-    - GetMember
-    - Push:
-        - Constant: 34
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 35
-        - Float: 0
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
-        - Constant: 11
-    - GetMember
-    - Push:
-        - Constant: 36
-    - CallMethod
     - Add2
     - Trace
     - Push:
         - Constant: 37
         - Float: 0
-        - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 12
-    - CallMethod
-    - Push:
-        - Constant: 5
+        - Constant: 15
     - GetMember
-    - Add2
-    - Trace
     - Push:
         - Constant: 38
-        - Float: 0
-        - Constant: 16
-    - GetVariable
-    - Push:
-        - Constant: 9
-    - NewMethod
-    - Push:
-        - Constant: 11
     - GetMember
     - Add2
     - Trace
     - Push:
         - Constant: 39
         - Float: 0
-        - Constant: 16
-    - GetVariable
+        - Float: 0
+        - Constant: 8
+    - NewObject
     - Push:
-        - Constant: 9
-    - NewMethod
-    - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
-    - Add2
-    - Trace
     - Push:
         - Constant: 40
-        - Integer: 6
-        - Integer: 1
-        - Constant: 16
-    - GetVariable
-    - Push:
-        - Constant: 17
-    - GetMember
-    - Push:
-        - Constant: 18
-    - NewMethod
-    - Push:
-        - Constant: 6
-    - GetMember
+    - CallMethod
     - Add2
     - Trace
     - Push:
         - Constant: 41
         - Float: 0
-        - Constant: 19
-    - GetVariable
-    - Push:
         - Float: 0
-    - NewMethod
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 16
+    - CallMethod
     - Push:
         - Constant: 5
     - GetMember
@@ -625,6 +787,62 @@ Ok:
     - Trace
     - Push:
         - Constant: 42
+        - Float: 0
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - NewMethod
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 43
+        - Float: 0
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - NewMethod
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 44
+        - Integer: 6
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 21
+    - GetMember
+    - Push:
+        - Constant: 22
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 45
+        - Float: 0
+        - Constant: 23
+    - GetVariable
+    - Push:
+        - Float: 0
+    - NewMethod
+    - Push:
+        - Constant: 5
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 46
         - Float: 0
         - Constant: 4
     - GetVariable
@@ -637,62 +855,62 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 43
-        - Float: 0
-        - Constant: 44
-    - GetVariable
-    - Push:
-        - Constant: 8
-    - NewMethod
-    - Push:
-        - Constant: 5
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 45
-        - Float: 0
-        - Constant: 16
-    - GetVariable
-    - Push:
-        - Constant: 9
-    - NewMethod
-    - Push:
-        - Constant: 11
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 46
-        - Float: 0
-        - Constant: 8
-    - GetVariable
-    - Push:
-        - Constant: 10
-    - GetMember
-    - Push:
         - Constant: 47
+        - Float: 0
+        - Constant: 48
+    - GetVariable
+    - Push:
+        - Constant: 8
     - NewMethod
     - Push:
         - Constant: 5
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 48
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
-        - Constant: 11
     - GetMember
     - Add2
     - Trace
     - Push:
         - Constant: 49
+        - Float: 0
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - NewMethod
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 50
+        - Float: 0
+        - Constant: 8
+    - GetVariable
+    - Push:
+        - Constant: 14
+    - GetMember
+    - Push:
+        - Constant: 51
+    - NewMethod
+    - Push:
+        - Constant: 5
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 52
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 53
         - Integer: 7
         - Integer: 1
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
         - Constant: 9
@@ -703,37 +921,37 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 50
+        - Constant: 54
         - Float: 0
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - CallFunction
     - Push:
         - Undefined
     - NewMethod
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 52
+        - Constant: 56
         - Float: 0
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
         - Constant: 9
     - NewMethod
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 53
+        - Constant: 57
         - Float: 0
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - NewObject
     - Push:
         - Undefined
@@ -742,7 +960,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 54
+        - Constant: 58
         - Float: 0
         - Constant: 8
     - NewObject
@@ -753,18 +971,18 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 55
+        - Constant: 59
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - TypeOf
     - Add2
     - Trace
     - Push:
-        - Constant: 56
+        - Constant: 60
         - Float: 0
         - Constant: 8
     - NewObject
@@ -772,7 +990,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 57
+        - Constant: 61
         - Float: 0
         - Constant: 8
     - NewObject
@@ -782,46 +1000,46 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 58
-        - "True"
-    - If: loc083e
-    - Push:
-        - Constant: 59
-    - Jump: loc0853
-    - Push:
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
-        - Constant: 5
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 60
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
-        - Constant: 11
-    - GetMember
-    - Add2
-    - Push:
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
-        - Constant: 5
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 61
-        - Float: 0
-        - Constant: 8
-    - NewObject
-    - Push:
         - Constant: 62
+        - "True"
+    - If: loc0b01
+    - Push:
+        - Constant: 63
+    - Jump: loc0b16
+    - Push:
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 5
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 64
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Push:
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 5
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 65
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 13
     - GetMember
     - Push:
         - Constant: 8
@@ -835,10 +1053,10 @@ Ok:
     - NewObject
     - Push:
         - Constant: 5
-        - Constant: 63
+        - Constant: 66
     - SetMember
     - Push:
-        - Constant: 64
+        - Constant: 67
         - Float: 0
         - Constant: 8
     - NewObject
@@ -862,7 +1080,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 65
+        - Constant: 68
         - Float: 0
         - Constant: 8
     - NewObject
@@ -872,49 +1090,38 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 66
+        - Constant: 69
         - Integer: 3
         - Integer: 1
-        - Constant: 67
+        - Constant: 70
     - NewObject
     - Push:
-        - Constant: 34
+        - Constant: 38
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 68
+        - Constant: 71
         - Integer: 3
         - Integer: 2
         - Integer: 1
         - Integer: 3
-        - Constant: 67
-    - NewObject
-    - Push:
-        - Integer: 1
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 69
         - Constant: 70
-        - Integer: 1
-        - Constant: 71
     - NewObject
     - Push:
-        - Constant: 34
+        - Integer: 1
     - GetMember
     - Add2
     - Trace
     - Push:
         - Constant: 72
-        - Float: 0
-        - Float: 0
         - Constant: 73
+        - Integer: 1
+        - Constant: 74
     - NewObject
     - Push:
-        - Constant: 74
-    - CallMethod
+        - Constant: 38
+    - GetMember
     - Add2
     - Trace
     - Push:
@@ -926,21 +1133,32 @@ Ok:
     - Push:
         - Constant: 77
     - CallMethod
-    - TypeOf
     - Add2
     - Trace
     - Push:
         - Constant: 78
         - Float: 0
+        - Float: 0
+        - Constant: 79
+    - NewObject
+    - Push:
+        - Constant: 80
+    - CallMethod
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 81
+        - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 79
+        - Constant: 82
         - Float: 0
         - Constant: 8
     - NewObject
@@ -950,97 +1168,53 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 80
+        - Constant: 83
         - Float: 0
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
         - Constant: 9
     - NewMethod
     - Push:
-        - Constant: 11
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 81
-        - Float: 0
-        - Float: 0
-        - Constant: 51
-    - NewObject
-    - Push:
-        - Undefined
-    - NewMethod
-    - TypeOf
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 82
-        - Float: 0
-        - Float: 0
-        - Constant: 51
-    - NewObject
-    - Push:
-        - Undefined
-    - NewMethod
-    - Push:
-        - Constant: 11
-    - GetMember
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 83
-        - Integer: 11
-        - Integer: 1
-        - Float: 0
-        - Constant: 51
-    - NewObject
-    - Push:
-        - Undefined
-    - NewMethod
-    - Push:
-        - Constant: 6
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
         - Constant: 84
         - Float: 0
-        - Constant: 8
+        - Float: 0
+        - Constant: 55
     - NewObject
     - Push:
-        - Constant: 5
-    - GetMember
+        - Undefined
+    - NewMethod
+    - TypeOf
     - Add2
     - Trace
     - Push:
         - Constant: 85
-        - Integer: 12
-        - Integer: 1
-        - Constant: 16
-    - GetVariable
+        - Float: 0
+        - Float: 0
+        - Constant: 55
+    - NewObject
     - Push:
-        - Constant: 17
-    - GetMember
-    - Push:
-        - Constant: 18
+        - Undefined
     - NewMethod
     - Push:
-        - Constant: 6
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
         - Constant: 86
-        - Integer: 13
+        - Integer: 11
         - Integer: 1
-        - Constant: 16
-    - GetVariable
+        - Float: 0
+        - Constant: 55
+    - NewObject
     - Push:
-        - Constant: 17
-    - GetMember
-    - Push:
-        - Constant: 18
+        - Undefined
     - NewMethod
     - Push:
         - Constant: 6
@@ -1050,31 +1224,24 @@ Ok:
     - Push:
         - Constant: 87
         - Float: 0
-        - Constant: 19
-    - GetVariable
+        - Constant: 8
+    - NewObject
     - Push:
-        - Float: 0
-    - NewMethod
-    - TypeOf
+        - Constant: 5
+    - GetMember
     - Add2
     - Trace
     - Push:
         - Constant: 88
-        - Integer: 14
+        - Integer: 12
         - Integer: 1
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
-        - Constant: 17
+        - Constant: 21
     - GetMember
     - Push:
-        - Constant: 18
-    - GetMember
-    - Push:
-        - Constant: 10
-    - GetMember
-    - Push:
-        - Constant: 62
+        - Constant: 22
     - NewMethod
     - Push:
         - Constant: 6
@@ -1083,15 +1250,66 @@ Ok:
     - Trace
     - Push:
         - Constant: 89
+        - Integer: 13
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 21
+    - GetMember
+    - Push:
+        - Constant: 22
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 90
+        - Float: 0
+        - Constant: 23
+    - GetVariable
+    - Push:
+        - Float: 0
+    - NewMethod
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 91
+        - Integer: 14
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 21
+    - GetMember
+    - Push:
+        - Constant: 22
+    - GetMember
+    - Push:
+        - Constant: 14
+    - GetMember
+    - Push:
+        - Constant: 13
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 92
         - Integer: 15
         - Integer: 1
-        - Constant: 19
+        - Constant: 23
     - GetVariable
     - Push:
-        - Constant: 19
+        - Constant: 23
     - GetVariable
     - Push:
-        - Constant: 34
+        - Constant: 38
     - GetMember
     - Push:
         - Integer: 1
@@ -1103,10 +1321,10 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 90
+        - Constant: 93
         - Integer: 16
         - Integer: 1
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
         - Constant: 9
@@ -1117,27 +1335,27 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 91
+        - Constant: 94
         - Float: 0
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - CallFunction
     - Push:
         - Undefined
     - NewMethod
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 92
+        - Constant: 95
         - Float: 0
         - Float: 0
         - Constant: 8
     - NewObject
     - Push:
-        - Constant: 12
+        - Constant: 16
     - NewMethod
     - Push:
         - Constant: 5
@@ -1145,12 +1363,12 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 93
+        - Constant: 96
         - Integer: 18
         - Integer: 17
         - Integer: 2
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - CallFunction
     - Push:
         - Undefined
@@ -1158,12 +1376,12 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 94
+        - Constant: 97
         - Integer: 20
         - Integer: 19
         - Integer: 2
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - CallFunction
     - Push:
         - Undefined
@@ -1171,7 +1389,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 95
+        - Constant: 98
         - Integer: 21
         - Integer: 1
         - Constant: 8
@@ -1181,7 +1399,7 @@ Ok:
     - GetMember
     - Push:
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - CallFunction
     - Push:
         - Integer: 2
@@ -1193,7 +1411,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 96
+        - Constant: 99
         - Integer: 22
         - Integer: 1
         - Constant: 8
@@ -1211,7 +1429,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 97
+        - Constant: 100
         - Float: 0
         - Constant: 8
     - NewObject
@@ -1228,7 +1446,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 98
+        - Constant: 101
         - Integer: 23
         - Integer: 1
         - Constant: 8
@@ -1239,10 +1457,10 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 99
+        - Constant: 102
         - Integer: 24
         - Integer: 1
-        - Constant: 16
+        - Constant: 20
     - GetVariable
     - Push:
         - Constant: 9
@@ -1253,10 +1471,10 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 100
+        - Constant: 103
         - Float: 0
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - NewObject
     - Push:
         - Undefined
@@ -1267,21 +1485,21 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 101
+        - Constant: 104
         - Float: 0
         - Float: 0
-        - Constant: 51
+        - Constant: 55
     - CallFunction
     - Push:
         - Undefined
     - NewMethod
     - Push:
-        - Constant: 11
+        - Constant: 15
     - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 102
+        - Constant: 105
         - Float: 0
         - Integer: 1
     - NewObject
@@ -1289,7 +1507,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 103
+        - Constant: 106
         - Integer: 2
         - Integer: 1
         - Float: 1.5
@@ -1298,7 +1516,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 104
+        - Constant: 107
         - Integer: 25
         - Integer: 1
     - DefineFunction2:
@@ -1331,7 +1549,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 105
+        - Constant: 108
         - Float: 0
     - DefineFunction2:
         name: ""
@@ -1340,7 +1558,7 @@ Ok:
           actions:
             - Push:
                 - Register: 1
-                - Constant: 106
+                - Constant: 109
                 - Integer: 1
             - SetMember
           label_positions: {}
@@ -1359,7 +1577,7 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 107
+        - Constant: 110
         - Integer: 26
         - Integer: 1
         - Constant: 8
@@ -1376,15 +1594,182 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 108
+        - Constant: 111
         - Integer: 27
         - Integer: 1
-        - Constant: 109
+        - Constant: 112
         - Constant: 8
     - GetVariable
     - Push:
         - Integer: 1
     - InitObject
+    - Push:
+        - Constant: 112
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 113
+        - Integer: 28
+        - Constant: 8
+    - GetVariable
+    - Push:
+        - Integer: 2
+        - Constant: 114
+    - CallFunction
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 115
+        - Integer: 29
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Integer: 2
+        - Constant: 116
+    - CallFunction
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 117
+        - Float: 0
+        - Undefined
+    - NewObject
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 118
+        - Float: 0
+        - "Null"
+    - NewObject
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 119
+        - Float: 0
+        - "True"
+    - NewObject
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 120
+        - Float: 0
+        - Float: 0
+        - Constant: 55
+    - CallFunction
+    - Push:
+        - Undefined
+    - NewMethod
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 121
+    - Trace
+    - Push:
+        - Integer: 30
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Pop
+    - Push:
+        - Constant: 122
+        - Integer: 31
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 123
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Undefined
+    - NewMethod
+    - Push:
+        - Undefined
+    - NewMethod
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 124
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Constant: 55
+    - NewObject
+    - Push:
+        - Undefined
+    - NewMethod
+    - Push:
+        - Undefined
+    - NewMethod
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 125
+        - Integer: 32
+        - Integer: 1
+        - Float: 0
+    - DefineFunction2:
+        name: ""
+        params: []
+        actions:
+          actions:
+            - Push:
+                - Register: 1
+                - Constant: 109
+                - Constant: 8
+            - GetVariable
+            - SetMember
+          label_positions: {}
+        register_count: 2
+        preload_this: true
+        suppress_this: false
+        preload_arguments: false
+        suppress_arguments: true
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
+    - NewObject
     - Push:
         - Constant: 109
     - NewMethod
@@ -1394,72 +1779,1100 @@ Ok:
     - Add2
     - Trace
     - Push:
-        - Constant: 110
-        - Integer: 28
+        - Constant: 126
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Constant: 55
+    - NewObject
+    - Push:
+        - Undefined
+    - CallMethod
+    - Push:
+        - Undefined
+    - CallMethod
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 127
+        - Integer: 33
+        - Integer: 1
+        - Constant: 23
+    - GetVariable
+    - Push:
+        - Float: 0
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 128
+        - Integer: 34
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 129
+        - Integer: 35
+        - Integer: 1
         - Constant: 8
     - GetVariable
     - Push:
-        - Integer: 2
-        - Constant: 111
-    - CallFunction
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 112
-        - Integer: 29
+        - Constant: 130
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
         - Constant: 16
+    - CallMethod
+    - Push:
+        - Undefined
+    - NewMethod
+    - Push:
+        - Constant: 5
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 131
+        - Integer: 36
+        - Integer: 1
+        - "True"
+    - If: loc1387
+    - Push:
+        - Constant: 20
     - GetVariable
     - Push:
-        - Integer: 2
-        - Constant: 113
-    - CallFunction
+        - Constant: 9
+    - GetMember
+    - Jump: loc138d
+    - Push:
+        - Constant: 8
+    - GetVariable
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 114
+        - Constant: 132
+        - Integer: 37
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+        - Constant: 8
+    - GetVariable
+    - StoreRegister: 0
+    - SetMember
+    - Push:
+        - Register: 0
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 133
+        - Integer: 38
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - GetMember
+    - PushDuplicate
+    - If: loc13e8
+    - Pop
+    - Push:
+        - Constant: 8
+    - GetVariable
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 134
         - Float: 0
-        - Undefined
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 5
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 135
+        - Float: 0
+        - Integer: 1
     - NewObject
     - TypeOf
     - Add2
     - Trace
     - Push:
-        - Constant: 115
-        - Float: 0
-        - "Null"
+        - Constant: 136
+        - Integer: 39
+        - Integer: 1
+    - DefineFunction2:
+        name: ""
+        params:
+          - name: a
+            register: 2
+        actions:
+          actions:
+            - Push:
+                - Register: 1
+                - Constant: 6
+                - Register: 2
+            - SetMember
+          label_positions: {}
+        register_count: 3
+        preload_this: true
+        suppress_this: false
+        preload_arguments: false
+        suppress_arguments: true
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
     - NewObject
-    - TypeOf
+    - Push:
+        - Constant: 6
+    - GetMember
     - Add2
     - Trace
     - Push:
-        - Constant: 116
+        - Constant: 137
         - Float: 0
-        - "True"
-    - NewObject
-    - TypeOf
-    - Add2
-    - Trace
-    - Push:
-        - Constant: 117
-        - Float: 0
-        - Float: 0
-        - Constant: 51
-    - CallFunction
-    - Push:
-        - Undefined
+        - Constant: 8
+        - Constant: 138
     - NewMethod
     - TypeOf
     - Add2
     - Trace
     - Push:
-        - Constant: 118
+        - Constant: 139
+        - Float: 0
+        - Constant: 8
+        - Constant: 38
+    - NewMethod
+    - TypeOf
+    - Add2
     - Trace
     - Push:
-        - Integer: 30
+        - Constant: 140
+        - Float: 0
+        - Float: 0
+    - InitObject
+    - NewObject
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 141
+        - Float: 0
+        - Float: 0
+    - InitArray
+    - NewObject
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 142
+        - Integer: 40
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - GetMember
+    - Push:
+        - Constant: 8
+    - GetVariable
+    - Push:
+        - Integer: 2
+    - InitArray
+    - Push:
+        - Integer: 1
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 143
+        - Integer: 41
+        - Integer: 1
+        - Constant: 144
+        - Constant: 145
+        - Constant: 8
+    - GetVariable
+    - Push:
+        - Integer: 1
+    - InitObject
+    - Push:
+        - Integer: 1
+    - InitObject
+    - Push:
+        - Constant: 144
+    - GetMember
+    - Push:
+        - Constant: 145
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 146
+        - Integer: 42
+        - Integer: 1
+        - Constant: 144
+        - Constant: 8
+    - GetVariable
+    - Push:
+        - Integer: 1
+    - InitArray
+    - Push:
+        - Integer: 1
+    - InitObject
+    - Push:
+        - Constant: 144
+    - GetMember
+    - Push:
+        - Float: 0
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 147
+        - Float: 0
+    - DefineFunction:
+        name: ""
+        params: []
+        actions:
+          actions: []
+          label_positions: {}
+    - Push:
+        - Constant: 14
+    - GetMember
+    - Push:
+        - Constant: 109
+    - NewMethod
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 148
+        - Integer: 43
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - GetMember
+    - Push:
+        - Constant: 14
+    - GetMember
+    - Push:
+        - Constant: 13
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 149
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 16
+    - CallMethod
+    - Push:
+        - Constant: 16
+    - CallMethod
+    - Push:
+        - Constant: 16
+    - CallMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 150
+        - Float: 0
+        - Float: 0
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 16
+    - CallMethod
+    - Push:
+        - Constant: 16
+    - CallMethod
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 151
+        - Integer: 44
+        - Integer: 1
+        - Constant: 4
+    - GetVariable
+    - Push:
+        - Constant: 8
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 152
+        - Integer: 45
+        - Integer: 1
+        - Constant: 48
+    - GetVariable
+    - Push:
+        - Constant: 8
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 153
+        - Integer: 3
+        - Integer: 1
+        - Constant: 154
+    - GetVariable
+    - Push:
+        - Constant: 70
+    - NewMethod
+    - Push:
+        - Constant: 38
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 155
+        - Float: 0
+        - Integer: 46
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Subtract
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 156
+        - Integer: 47
         - Integer: 1
         - Constant: 8
     - NewObject
     - Pop
+    - Push:
+        - Undefined
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 157
+        - Integer: 48
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - PushDuplicate
+    - Not
+    - If: loc16ff
+    - Pop
+    - Push:
+        - Integer: 49
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 158
+        - Integer: 50
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - PushDuplicate
+    - If: loc172c
+    - Pop
+    - Push:
+        - Float: 0
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 159
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 13
+    - GetMember
+    - InstanceOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 160
+        - Integer: 51
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 52
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 53
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Multiply
+    - Add2
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 161
+        - Integer: 54
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+        - Integer: 54
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Increment
+    - StoreRegister: 0
+    - SetMember
+    - Push:
+        - Register: 0
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 162
+        - Integer: 55
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+        - Integer: 55
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 5
+    - Add2
+    - StoreRegister: 0
+    - SetMember
+    - Push:
+        - Register: 0
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 163
+        - Integer: 56
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 56
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+        - Integer: 56
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Decrement
+    - SetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 164
+        - Float: 0
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - NewMethod
+    - Push:
+        - Constant: 5
+    - Delete
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 165
+        - Integer: 57
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 57
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Equals2
+    - If: loc18cd
+    - Push:
+        - Integer: 59
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Jump: loc18e3
+    - Push:
+        - Integer: 58
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 166
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Not
+    - Not
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 167
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - TypeOf
+    - TypeOf
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 168
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 109
+        - Integer: 60
+    - StoreRegister: 0
+    - SetMember
+    - Push:
+        - Register: 0
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 169
+        - Float: 0
+    - DefineFunction:
+        name: ""
+        params: []
+        actions:
+          actions:
+            - Push:
+                - Integer: 61
+            - Return
+          label_positions: {}
+    - Push:
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - CallMethod
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 170
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Integer: 2
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 171
+        - Constant: 172
+        - Integer: 64
+        - Integer: 1
+    - InitObject
+    - Push:
+        - Integer: 63
+        - Integer: 62
+        - Integer: 2
+    - InitArray
+    - Push:
+        - Integer: 2
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Push:
+        - Integer: 1
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 173
+        - Integer: 66
+        - Integer: 65
+        - Integer: 2
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 174
+        - Integer: 67
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - TypeOf
+    - Push:
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 175
+        - Integer: 68
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 176
+        - Integer: 69
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 177
+        - Integer: 70
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 178
+        - Integer: 71
+        - Integer: 1
+        - Constant: 23
+    - GetVariable
+    - Push:
+        - Float: 0
+    - NewMethod
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 179
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 180
+        - Integer: 2
+        - Integer: 1
+        - Constant: 181
+    - NewObject
+    - Push:
+        - Constant: 11
+    - GetMember
+    - Push:
+        - Constant: 11
+    - GetMember
+    - Push:
+        - Constant: 10
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 182
+        - Integer: 72
+        - Constant: 8
+    - GetVariable
+    - Push:
+        - Integer: 2
+        - Constant: 183
+    - CallFunction
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 184
+        - Float: 0
+        - Constant: 185
+    - CallFunction
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 186
+    - DefineFunction2:
+        name: ""
+        params:
+          - name: x
+            register: 2
+        actions:
+          actions:
+            - Push:
+                - Register: 2
+                - Integer: 1
+                - Register: 1
+                - Constant: 9
+            - NewMethod
+            - Push:
+                - Constant: 6
+            - GetMember
+            - Return
+          label_positions: {}
+        register_count: 3
+        preload_this: true
+        suppress_this: false
+        preload_arguments: false
+        suppress_arguments: true
+        preload_super: false
+        suppress_super: true
+        preload_root: false
+        preload_parent: false
+        preload_global: false
+    - SetMember
+    - Push:
+        - Constant: 187
+        - Integer: 75
+        - Integer: 1
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 186
+    - CallMethod
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 188
+        - Float: 0
+        - Constant: 189
+    - CallFunction
+    - Add2
+    - Trace
+    - Push:
+        - Integer: 76
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Not
+    - If: loc1b92
+    - Push:
+        - Constant: 190
+    - Trace
+    - Push:
+        - Integer: 77
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Enumerate2
+    - StoreRegister: 0
+    - Push:
+        - "Null"
+    - Equals2
+    - If: loc1bc8
+    - Push:
+        - Constant: 172
+        - Register: 0
+    - DefineLocal
+    - Push:
+        - Constant: 191
+        - Constant: 172
+    - GetVariable
+    - Add2
+    - Trace
+    - Jump: loc1ba3
+    - Push:
+        - Integer: 78
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - With:
+        actions:
+          - Push:
+              - Constant: 192
+              - Constant: 6
+          - GetVariable
+          - Add2
+          - Trace
+        label_positions: {}
+    - Push:
+        - Constant: 193
+        - Integer: 79
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - DefineLocal
+    - Push:
+        - Constant: 194
+        - Float: 0
+        - Constant: 20
+    - GetVariable
+    - Push:
+        - Constant: 9
+    - NewMethod
+    - DefineLocal
+    - Push:
+        - Constant: 195
+        - Constant: 193
+    - GetVariable
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Push:
+        - Constant: 194
+    - GetVariable
+    - Push:
+        - Constant: 15
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 196
+        - Constant: 193
+        - Integer: 80
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - StoreRegister: 0
+    - SetVariable
+    - Push:
+        - Register: 0
+        - Constant: 6
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Integer: 81
+        - Integer: 1
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 17
+    - CallMethod
+    - Pop
+    - Push:
+        - Integer: 82
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+        - Integer: 82
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - GetMember
+    - Increment
+    - SetMember
+    - Push:
+        - Integer: 83
+        - Integer: 1
+        - Constant: 8
+    - NewObject
+    - Push:
+        - Constant: 6
+    - Delete
+    - Pop
+    - Push:
+        - Float: 0
+        - Float: 0
+        - Constant: 55
+    - NewObject
+    - Push:
+        - Undefined
+    - NewMethod
+    - Pop
+    - Push:
+        - Float: 0
+        - Constant: 8
+    - NewObject
+    - Pop
   label_positions:
-    loc083e: 285
-    loc0853: 289
+    loc0597: 6
+    loc0b01: 289
+    loc0b16: 293
+    loc1387: 756
+    loc138d: 758
+    loc13e8: 784
+    loc16ff: 959
+    loc172c: 969
+    loc18cd: 1060
+    loc18e3: 1064
+    loc1b92: 1213
+    loc1ba3: 1216
+    loc1bc8: 1227

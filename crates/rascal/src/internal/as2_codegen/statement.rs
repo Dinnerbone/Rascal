@@ -471,7 +471,11 @@ pub fn gen_expr(
         ExprKind::Delete(expr) => {
             VariableAccess::for_expr(context, builder, expr).delete(builder);
         }
-        ExprKind::Void(_) => {}
+        ExprKind::Void(value) => {
+            gen_expr(context, builder, value, false);
+            builder.action(Action::Pop);
+            builder.push(PushValue::Undefined);
+        }
         ExprKind::Function(function) => gen_function(context, builder, function, true),
         ExprKind::GetVariable(name) => {
             gen_expr(context, builder, name, false);
@@ -1071,12 +1075,17 @@ fn gen_new(context: &mut ScriptContext, builder: &mut CodeBuilder, name: &Expr, 
     }
     let num_args = args.len() as i32;
     builder.push(num_args);
-    if let ExprKind::Function(_) = &name.value {
-        // Flash treats a function expression as the constructor itself, not as a method
-        gen_expr(context, builder, name, false);
-        builder.action_with_stack_delta(Action::NewObject, -num_args - 1);
-        return;
-    }
-    let access = VariableAccess::for_expr(context, builder, name);
+    let access = match &name.value {
+        ExprKind::Constant(_)
+        | ExprKind::Field(_, _)
+        | ExprKind::Call { .. }
+        | ExprKind::New { .. } => VariableAccess::for_expr(context, builder, name),
+        _ => {
+            // Flash constructs most computed values directly, like a literal.
+            // Only call and new results go through NewMethod with an undefined name.
+            gen_expr(context, builder, name, false);
+            VariableAccess::Direct
+        }
+    };
     access.call_new(builder, num_args);
 }
