@@ -111,40 +111,9 @@ pub(crate) fn expression<'i>(i: &mut Tokens<'i>) -> ModalResult<Expr<'i>> {
                 .context(StrContext::Label("expression"))
                 .parse_next(i)
         }
-        TokenKind::OpenParen => {
-            TokenKind::OpenParen.parse_next(i)?;
-            let val = expression
-                .context(StrContext::Label("expression"))
-                .parse_next(i)?;
-            let end = TokenKind::CloseParen.parse_next(i)?.span;
-            expr_next(Expr::new(
-                Span::encompassing(start, end),
-                ExprKind::Parenthesis(Box::new(val)),
-            ))
-            .context(StrContext::Label("expression"))
-            .parse_next(i)
-        }
         TokenKind::Keyword(Keyword::New) => {
             TokenKind::Keyword(Keyword::New).parse_next(i)?;
-            let val = expression.parse_next(i)?;
-            let val = if let Expr {
-                value: ExprKind::Call { name, args },
-                ..
-            } = val
-            {
-                Expr::new(
-                    Span::encompassing(start, args.last().map(|e| e.span).unwrap_or(start)),
-                    ExprKind::New { name, args },
-                )
-            } else {
-                Expr::new(
-                    Span::encompassing(start, val.span),
-                    ExprKind::New {
-                        name: Box::new(val),
-                        args: vec![],
-                    },
-                )
-            };
+            let val = new_expression(start, i)?;
             expr_next(val)
                 .context(StrContext::Label("expression"))
                 .parse_next(i)
@@ -188,48 +157,18 @@ pub(crate) fn expression<'i>(i: &mut Tokens<'i>) -> ModalResult<Expr<'i>> {
                 .context(StrContext::Label("expression"))
                 .parse_next(i)
         }
-        TokenKind::String(_) | TokenKind::Identifier | TokenKind::Float | TokenKind::Integer => {
-            let val = constant
-                .context(StrContext::Label("constant"))
-                .parse_next(i)?;
-            expr_next(Expr::new(val.span, ExprKind::Constant(val.value)))
+        TokenKind::OpenParen
+        | TokenKind::String(_)
+        | TokenKind::Identifier
+        | TokenKind::Float
+        | TokenKind::Integer
+        | TokenKind::OpenBrace
+        | TokenKind::OpenBracket
+        | TokenKind::Keyword(Keyword::Function) => {
+            let val = primary_expression(i)?;
+            expr_next(val)
                 .context(StrContext::Label("expression"))
                 .parse_next(i)
-        }
-        TokenKind::OpenBrace => {
-            TokenKind::OpenBrace.parse_next(i)?;
-            let definition = object_definition
-                .context(StrContext::Label("object definition"))
-                .parse_next(i)?;
-            let end = TokenKind::CloseBrace.parse_next(i)?.span;
-            expr_next(Expr::new(
-                Span::encompassing(start, end),
-                ExprKind::InitObject(definition),
-            ))
-            .context(StrContext::Label("expression"))
-            .parse_next(i)
-        }
-        TokenKind::OpenBracket => {
-            TokenKind::OpenBracket.parse_next(i)?;
-            let definition = array_definition
-                .context(StrContext::Label("array definition"))
-                .parse_next(i)?;
-            let end = TokenKind::CloseBracket.parse_next(i)?.span;
-            expr_next(Expr::new(
-                Span::encompassing(start, end),
-                ExprKind::InitArray(definition),
-            ))
-            .context(StrContext::Label("expression"))
-            .parse_next(i)
-        }
-        TokenKind::Keyword(Keyword::Function) => {
-            let func = function.parse_next(i)?;
-            expr_next(Expr::new(
-                Span::encompassing(start, func.span),
-                ExprKind::Function(func.value),
-            ))
-            .context(StrContext::Label("expression"))
-            .parse_next(i)
         }
         TokenKind::Keyword(Keyword::Get) => {
             TokenKind::Keyword(Keyword::Get).parse_next(i)?;
@@ -259,6 +198,63 @@ pub(crate) fn expression<'i>(i: &mut Tokens<'i>) -> ModalResult<Expr<'i>> {
         }
         _ => fail.parse_next(i),
     }
+}
+
+/// Parses a parenthesised expression, constant, or object/array/function literal
+fn primary_expression<'i>(i: &mut Tokens<'i>) -> ModalResult<Expr<'i>> {
+    skip_newlines(i)?;
+    let token = peek(any).parse_next(i)?;
+    let start = token.span;
+    let expr = match token.kind {
+        TokenKind::OpenParen => {
+            TokenKind::OpenParen.parse_next(i)?;
+            let val = expression
+                .context(StrContext::Label("expression"))
+                .parse_next(i)?;
+            let end = TokenKind::CloseParen.parse_next(i)?.span;
+            Expr::new(
+                Span::encompassing(start, end),
+                ExprKind::Parenthesis(Box::new(val)),
+            )
+        }
+        TokenKind::String(_) | TokenKind::Identifier | TokenKind::Float | TokenKind::Integer => {
+            let val = constant
+                .context(StrContext::Label("constant"))
+                .parse_next(i)?;
+            Expr::new(val.span, ExprKind::Constant(val.value))
+        }
+        TokenKind::OpenBrace => {
+            TokenKind::OpenBrace.parse_next(i)?;
+            let definition = object_definition
+                .context(StrContext::Label("object definition"))
+                .parse_next(i)?;
+            let end = TokenKind::CloseBrace.parse_next(i)?.span;
+            Expr::new(
+                Span::encompassing(start, end),
+                ExprKind::InitObject(definition),
+            )
+        }
+        TokenKind::OpenBracket => {
+            TokenKind::OpenBracket.parse_next(i)?;
+            let definition = array_definition
+                .context(StrContext::Label("array definition"))
+                .parse_next(i)?;
+            let end = TokenKind::CloseBracket.parse_next(i)?.span;
+            Expr::new(
+                Span::encompassing(start, end),
+                ExprKind::InitArray(definition),
+            )
+        }
+        TokenKind::Keyword(Keyword::Function) => {
+            let func = function.parse_next(i)?;
+            Expr::new(
+                Span::encompassing(start, func.span),
+                ExprKind::Function(func.value),
+            )
+        }
+        _ => return fail.parse_next(i),
+    };
+    Ok(expr)
 }
 
 fn object_definition<'i>(i: &mut Tokens<'i>) -> ModalResult<Vec<(&'i str, Expr<'i>)>> {
@@ -340,6 +336,72 @@ fn integer(i: &mut Tokens<'_>) -> ModalResult<Spanned<i32>> {
             token.raw.parse::<i32>()
         }
         .map_err(|_| ParserError::from_input(&token.raw))?,
+    ))
+}
+
+fn new_expression<'i>(start: Span, i: &mut Tokens<'i>) -> ModalResult<Expr<'i>> {
+    skip_newlines(i)?;
+    let token = peek(any).parse_next(i)?;
+    let mut name = if token.kind == TokenKind::Keyword(Keyword::New) {
+        let nested_start = TokenKind::Keyword(Keyword::New).parse_next(i)?.span;
+        new_expression(nested_start, i)?
+    } else {
+        primary_expression(i)?
+    };
+
+    loop {
+        skip_newlines(i)?;
+        if i.is_empty() {
+            break;
+        }
+        let token = peek(any).parse_next(i)?;
+        let member_start = token.span;
+        match token.kind {
+            TokenKind::Period => {
+                TokenKind::Period.parse_next(i)?;
+                let member = identifier.parse_next(i)?;
+                name = Expr::new(
+                    Span::encompassing(member_start, member.span),
+                    ExprKind::Field(
+                        Box::new(name),
+                        Box::new(Expr::new(
+                            member.span,
+                            ExprKind::Constant(ConstantKind::String(Cow::Borrowed(member.value))),
+                        )),
+                    ),
+                );
+            }
+            TokenKind::OpenBracket => {
+                TokenKind::OpenBracket.parse_next(i)?;
+                let member = expression.parse_next(i)?;
+                let end = TokenKind::CloseBracket.parse_next(i)?.span;
+                name = Expr::new(
+                    Span::encompassing(member_start, end),
+                    ExprKind::Field(Box::new(name), Box::new(member)),
+                );
+            }
+            _ => break,
+        }
+    }
+
+    skip_newlines(i)?;
+    let (args, end) = if !i.is_empty() && peek(any).parse_next(i)?.kind == TokenKind::OpenParen {
+        TokenKind::OpenParen.parse_next(i)?;
+        let args = expr_list
+            .context(StrContext::Label("arguments"))
+            .parse_next(i)?;
+        let end = TokenKind::CloseParen.parse_next(i)?.span;
+        (args, end)
+    } else {
+        (vec![], name.span)
+    };
+
+    Ok(Expr::new(
+        Span::encompassing(start, end),
+        ExprKind::New {
+            name: Box::new(name),
+            args,
+        },
     ))
 }
 
@@ -1501,6 +1563,71 @@ mod tests {
                 name: Box::new(id("a")),
                 args: vec![],
             }))
+        )
+    }
+
+    #[test]
+    fn test_new_call_then_field_access() {
+        let tokens = build_tokens(&[
+            (TokenKind::Keyword(Keyword::New), "new"),
+            (TokenKind::Identifier, "a"),
+            (TokenKind::OpenParen, "("),
+            (TokenKind::CloseParen, ")"),
+            (TokenKind::Period, "."),
+            (TokenKind::Identifier, "b"),
+        ]);
+        assert_eq!(
+            parse_expr(&tokens),
+            Ok(ex(ExprKind::Field(
+                Box::new(ex(ExprKind::New {
+                    name: Box::new(id("a")),
+                    args: vec![],
+                })),
+                Box::new(s("b")),
+            )))
+        )
+    }
+
+    #[test]
+    fn test_new_member_call() {
+        let tokens = build_tokens(&[
+            (TokenKind::Keyword(Keyword::New), "new"),
+            (TokenKind::Identifier, "a"),
+            (TokenKind::Period, "."),
+            (TokenKind::Identifier, "b"),
+            (TokenKind::OpenParen, "("),
+            (TokenKind::Identifier, "c"),
+            (TokenKind::CloseParen, ")"),
+        ]);
+        assert_eq!(
+            parse_expr(&tokens),
+            Ok(ex(ExprKind::New {
+                name: Box::new(ex(ExprKind::Field(Box::new(id("a")), Box::new(s("b"))))),
+                args: vec![id("c")],
+            }))
+        )
+    }
+
+    #[test]
+    fn test_new_then_binary_operator() {
+        let tokens = build_tokens(&[
+            (TokenKind::Keyword(Keyword::New), "new"),
+            (TokenKind::Identifier, "a"),
+            (TokenKind::OpenParen, "("),
+            (TokenKind::CloseParen, ")"),
+            (TokenKind::Operator(Operator::Add), "+"),
+            (TokenKind::Identifier, "b"),
+        ]);
+        assert_eq!(
+            parse_expr(&tokens),
+            Ok(ex(ExprKind::BinaryOperator(
+                BinaryOperator::Add,
+                Box::new(ex(ExprKind::New {
+                    name: Box::new(id("a")),
+                    args: vec![],
+                })),
+                Box::new(id("b")),
+            )))
         )
     }
 
