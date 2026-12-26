@@ -55,7 +55,7 @@ struct Opt {
     /// Adds a directory to be searched for classes.
     ///
     /// If no classpaths are specified, the current working directory will be used instead.
-    #[arg(long, long, help_heading = "Inputs")]
+    #[arg(long, help_heading = "Inputs")]
     classpath: Vec<PathBuf>,
 
     /// SWF version to use.
