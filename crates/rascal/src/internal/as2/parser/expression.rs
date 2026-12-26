@@ -48,7 +48,7 @@ where
 
 impl ExprKind<'_> {
     pub(crate) fn can_postfix(&self) -> bool {
-        matches!(self, ExprKind::Constant(_))
+        matches!(self, ExprKind::Constant(_) | ExprKind::Field(..))
     }
 }
 
@@ -1066,6 +1066,23 @@ mod tests {
     }
 
     #[test]
+    fn test_postfix_increment_field() {
+        let tokens = build_tokens(&[
+            (TokenKind::Identifier, "a"),
+            (TokenKind::Period, "."),
+            (TokenKind::Identifier, "b"),
+            (TokenKind::Operator(Operator::Increment), "++"),
+        ]);
+        assert_eq!(
+            parse_expr(&tokens),
+            Ok(ex(ExprKind::UnaryOperator(
+                UnaryOperator::Increment(Affix::Postfix),
+                Box::new(ex(ExprKind::Field(Box::new(id("a")), Box::new(s("b")))))
+            )))
+        );
+    }
+
+    #[test]
     fn test_unary_decrement() {
         let tokens = build_tokens(&[
             (TokenKind::Operator(Operator::Decrement), "--"),
@@ -1086,6 +1103,23 @@ mod tests {
                     UnaryOperator::Decrement(Affix::Postfix),
                     Box::new(id("a"))
                 )))
+            )))
+        );
+    }
+
+    #[test]
+    fn test_postfix_decrement_field() {
+        let tokens = build_tokens(&[
+            (TokenKind::Identifier, "a"),
+            (TokenKind::Period, "."),
+            (TokenKind::Identifier, "b"),
+            (TokenKind::Operator(Operator::Decrement), "--"),
+        ]);
+        assert_eq!(
+            parse_expr(&tokens),
+            Ok(ex(ExprKind::UnaryOperator(
+                UnaryOperator::Decrement(Affix::Postfix),
+                Box::new(ex(ExprKind::Field(Box::new(id("a")), Box::new(s("b")))))
             )))
         );
     }

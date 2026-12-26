@@ -1,0 +1,634 @@
+---
+source: crates/rascal/src/program.rs
+expression: parsed
+input_file: samples/as2/postfix_field.as
+---
+Ok:
+  initial_script:
+    - Declare:
+        name:
+          span:
+            start: 4
+            end: 5
+            file: 0
+          value: a
+        value:
+          span:
+            start: 8
+            end: 11
+            file: 0
+          value:
+            New:
+              name:
+                span:
+                  start: 12
+                  end: 18
+                  file: 0
+                value:
+                  Constant:
+                    Identifier: Object
+              args: []
+        type_name: ~
+    - Expr:
+        span:
+          start: 23
+          end: 29
+          file: 0
+        value:
+          BinaryOperator:
+            - Assign
+            - span:
+                start: 23
+                end: 25
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 22
+                      end: 23
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 24
+                      end: 25
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+            - span:
+                start: 28
+                end: 29
+                file: 0
+              value:
+                Constant:
+                  Integer: 0
+    - Expr:
+        span:
+          start: 31
+          end: 55
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 37
+              end: 54
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 37
+                    end: 48
+                    file: 0
+                  value:
+                    Constant:
+                      String: "initial: "
+                - span:
+                    start: 52
+                    end: 54
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 51
+                          end: 52
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 53
+                          end: 54
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Expr:
+        span:
+          start: 60
+          end: 62
+          file: 0
+        value:
+          UnaryOperator:
+            - Increment: Postfix
+            - span:
+                start: 58
+                end: 60
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 57
+                      end: 58
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 59
+                      end: 60
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+    - Expr:
+        span:
+          start: 64
+          end: 96
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 70
+              end: 95
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 70
+                    end: 89
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after increment: "
+                - span:
+                    start: 93
+                    end: 95
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 92
+                          end: 93
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 94
+                          end: 95
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Expr:
+        span:
+          start: 101
+          end: 103
+          file: 0
+        value:
+          UnaryOperator:
+            - Decrement: Postfix
+            - span:
+                start: 99
+                end: 101
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 98
+                      end: 99
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 100
+                      end: 101
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+    - Expr:
+        span:
+          start: 105
+          end: 137
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 111
+              end: 136
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 111
+                    end: 130
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after decrement: "
+                - span:
+                    start: 134
+                    end: 136
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 133
+                          end: 134
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 135
+                          end: 136
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Expr:
+        span:
+          start: 145
+          end: 147
+          file: 0
+        value:
+          UnaryOperator:
+            - Increment: Postfix
+            - span:
+                start: 140
+                end: 145
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 139
+                      end: 140
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 141
+                      end: 144
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+    - Expr:
+        span:
+          start: 149
+          end: 189
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 155
+              end: 188
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 155
+                    end: 182
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after indexed increment: "
+                - span:
+                    start: 186
+                    end: 188
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 185
+                          end: 186
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 187
+                          end: 188
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Expr:
+        span:
+          start: 191
+          end: 196
+          file: 0
+        value:
+          UnaryOperator:
+            - Increment: Prefix
+            - span:
+                start: 194
+                end: 196
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 193
+                      end: 194
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 195
+                      end: 196
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+    - Expr:
+        span:
+          start: 198
+          end: 230
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 204
+              end: 229
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 204
+                    end: 223
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after increment: "
+                - span:
+                    start: 227
+                    end: 229
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 226
+                          end: 227
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 228
+                          end: 229
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Expr:
+        span:
+          start: 232
+          end: 237
+          file: 0
+        value:
+          UnaryOperator:
+            - Decrement: Prefix
+            - span:
+                start: 235
+                end: 237
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 234
+                      end: 235
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 236
+                      end: 237
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+    - Expr:
+        span:
+          start: 239
+          end: 271
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 245
+              end: 270
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 245
+                    end: 264
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after decrement: "
+                - span:
+                    start: 268
+                    end: 270
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 267
+                          end: 268
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 269
+                          end: 270
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Expr:
+        span:
+          start: 273
+          end: 281
+          file: 0
+        value:
+          UnaryOperator:
+            - Decrement: Prefix
+            - span:
+                start: 276
+                end: 281
+                file: 0
+              value:
+                Field:
+                  - span:
+                      start: 275
+                      end: 276
+                      file: 0
+                    value:
+                      Constant:
+                        Identifier: a
+                  - span:
+                      start: 277
+                      end: 280
+                      file: 0
+                    value:
+                      Constant:
+                        String: b
+    - Expr:
+        span:
+          start: 283
+          end: 323
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 289
+              end: 322
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 289
+                    end: 316
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after indexed increment: "
+                - span:
+                    start: 320
+                    end: 322
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 319
+                          end: 320
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 321
+                          end: 322
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+    - Declare:
+        name:
+          span:
+            start: 329
+            end: 330
+            file: 0
+          value: x
+        value:
+          span:
+            start: 336
+            end: 338
+            file: 0
+          value:
+            UnaryOperator:
+              - Increment: Postfix
+              - span:
+                  start: 334
+                  end: 336
+                  file: 0
+                value:
+                  Field:
+                    - span:
+                        start: 333
+                        end: 334
+                        file: 0
+                      value:
+                        Constant:
+                          Identifier: a
+                    - span:
+                        start: 335
+                        end: 336
+                        file: 0
+                      value:
+                        Constant:
+                          String: b
+        type_name: ~
+    - Expr:
+        span:
+          start: 340
+          end: 369
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 346
+              end: 368
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 346
+                    end: 364
+                    file: 0
+                  value:
+                    Constant:
+                      String: "postfix result: "
+                - span:
+                    start: 367
+                    end: 368
+                    file: 0
+                  value:
+                    Constant:
+                      Identifier: x
+    - Expr:
+        span:
+          start: 371
+          end: 416
+          file: 0
+        value:
+          Trace:
+            span:
+              start: 377
+              end: 415
+              file: 0
+            value:
+              BinaryOperator:
+                - Add
+                - span:
+                    start: 377
+                    end: 409
+                    file: 0
+                  value:
+                    Constant:
+                      String: "after used postfix increment: "
+                - span:
+                    start: 413
+                    end: 415
+                    file: 0
+                  value:
+                    Field:
+                      - span:
+                          start: 412
+                          end: 413
+                          file: 0
+                        value:
+                          Constant:
+                            Identifier: a
+                      - span:
+                          start: 414
+                          end: 415
+                          file: 0
+                        value:
+                          Constant:
+                            String: b
+  interfaces: []
+  classes: []
+  custom_pcodes: []
+  compile_options:
+    swf_version: 15
+    optimizations:
+      fold_constants: true
+      promote_variables_to_registers: true

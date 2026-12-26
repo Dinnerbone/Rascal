@@ -1,0 +1,18 @@
+var a = new Object();
+a.b = 0;
+trace("initial: " + a.b);
+a.b++;
+trace("after increment: " + a.b);
+a.b--;
+trace("after decrement: " + a.b);
+a["b"]++;
+trace("after indexed increment: " + a.b);
+++a.b;
+trace("after increment: " + a.b);
+--a.b;
+trace("after decrement: " + a.b);
+--a["b"];
+trace("after indexed increment: " + a.b);
+var x = a.b++;
+trace("postfix result: " + x);
+trace("after used postfix increment: " + a.b);

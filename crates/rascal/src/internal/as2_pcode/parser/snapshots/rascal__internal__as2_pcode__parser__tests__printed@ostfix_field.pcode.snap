@@ -1,0 +1,84 @@
+---
+source: crates/rascal/src/internal/as2_pcode/parser/tests.rs
+expression: "parsed.unwrap_or_else(|_| Actions::empty())"
+input_file: samples/as2_pcode/ostfix_field.pcode
+---
+ConstantPool "a", "Object", "b", "initial: ", "after increment: ", "after decrement: ", "after indexed increment: ", "x", "postfix result: ", "after used postfix increment: "
+Push constant0, 0.0, constant1
+NewObject
+DefineLocal
+Push constant0
+GetVariable
+Push constant2, 0.0
+SetMember
+Push constant3, constant0
+GetVariable
+Push constant2
+GetMember
+Add2
+Trace
+Push constant0
+GetVariable
+Push constant2, constant0
+GetVariable
+Push constant2
+GetMember
+Increment
+SetMember
+Push constant4, constant0
+GetVariable
+Push constant2
+GetMember
+Add2
+Trace
+Push constant0
+GetVariable
+Push constant2, constant0
+GetVariable
+Push constant2
+GetMember
+Decrement
+SetMember
+Push constant5, constant0
+GetVariable
+Push constant2
+GetMember
+Add2
+Trace
+Push constant0
+GetVariable
+Push constant2, constant0
+GetVariable
+Push constant2
+GetMember
+Increment
+SetMember
+Push constant6, constant0
+GetVariable
+Push constant2
+GetMember
+Add2
+Trace
+Push constant7, constant0
+GetVariable
+Push constant2
+GetMember
+Push constant0
+GetVariable
+Push constant2, constant0
+GetVariable
+Push constant2
+GetMember
+Increment
+SetMember
+DefineLocal
+Push constant8, constant7
+GetVariable
+Add2
+Trace
+Push constant9, constant0
+GetVariable
+Push constant2
+GetMember
+Add2
+Trace
