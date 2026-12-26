@@ -322,12 +322,28 @@ extra_modules:
         - GetMember
         - Push:
             - String: ANestedClass
-        - DefineFunction:
+        - DefineFunction2:
             name: ""
             params: []
             actions:
-              actions: []
+              actions:
+                - Push:
+                    - Integer: 0
+                    - Register: 1
+                    - Undefined
+                - CallMethod
+                - Pop
               label_positions: {}
+            register_count: 2
+            preload_this: false
+            suppress_this: true
+            preload_arguments: false
+            suppress_arguments: true
+            preload_super: true
+            suppress_super: false
+            preload_root: false
+            preload_parent: false
+            preload_global: false
         - StoreRegister: 1
         - SetMember
         - Push:

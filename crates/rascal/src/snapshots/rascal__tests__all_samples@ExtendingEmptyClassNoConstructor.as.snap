@@ -1,0 +1,128 @@
+---
+source: crates/rascal/src/tests.rs
+expression: result
+input_file: samples/as2_classes/ExtendingEmptyClassNoConstructor.as
+---
+initializer: ~
+extra_modules:
+  - - EmptyClass
+    - actions:
+        - ConstantPool: []
+        - Push:
+            - String: _global
+        - GetVariable
+        - Push:
+            - String: EmptyClass
+        - GetMember
+        - Not
+        - Not
+        - If: loc0000
+        - Push:
+            - String: _global
+        - GetVariable
+        - Push:
+            - String: EmptyClass
+        - DefineFunction:
+            name: ""
+            params: []
+            actions:
+              actions: []
+              label_positions: {}
+        - StoreRegister: 1
+        - SetMember
+        - Push:
+            - Register: 1
+            - String: prototype
+        - GetMember
+        - StoreRegister: 2
+        - Pop
+        - Push:
+            - Integer: 1
+            - "Null"
+            - String: EmptyClass
+        - GetVariable
+        - Push:
+            - String: prototype
+        - GetMember
+        - Push:
+            - Integer: 3
+            - String: ASSetPropFlags
+        - CallFunction
+        - Pop
+      label_positions:
+        loc0000: 24
+  - - ExtendingEmptyClassNoConstructor
+    - actions:
+        - ConstantPool: []
+        - Push:
+            - String: _global
+        - GetVariable
+        - Push:
+            - String: ExtendingEmptyClassNoConstructor
+        - GetMember
+        - Not
+        - Not
+        - If: loc0000
+        - Push:
+            - String: _global
+        - GetVariable
+        - Push:
+            - String: ExtendingEmptyClassNoConstructor
+        - DefineFunction2:
+            name: ""
+            params: []
+            actions:
+              actions:
+                - Push:
+                    - Integer: 0
+                    - Register: 1
+                    - Undefined
+                - CallMethod
+                - Pop
+              label_positions: {}
+            register_count: 2
+            preload_this: false
+            suppress_this: true
+            preload_arguments: false
+            suppress_arguments: true
+            preload_super: true
+            suppress_super: false
+            preload_root: false
+            preload_parent: false
+            preload_global: false
+        - StoreRegister: 1
+        - SetMember
+        - Push:
+            - String: ExtendingEmptyClassNoConstructor
+        - GetVariable
+        - Push:
+            - String: EmptyClass
+        - GetVariable
+        - Extends
+        - Push:
+            - Register: 1
+            - String: prototype
+        - GetMember
+        - StoreRegister: 2
+        - Pop
+        - Push:
+            - Integer: 1
+            - "Null"
+            - String: ExtendingEmptyClassNoConstructor
+        - GetVariable
+        - Push:
+            - String: prototype
+        - GetMember
+        - Push:
+            - Integer: 3
+            - String: ASSetPropFlags
+        - CallFunction
+        - Pop
+      label_positions:
+        loc0000: 29
+compile_options:
+  swf_version: 15
+  optimizations:
+    fold_constants: true
+    promote_variables_to_registers: true
+custom_pcodes: []

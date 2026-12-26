@@ -537,13 +537,38 @@ fn resolve_class(
     }
     let resolved_constructor = constructor
         .map(|function| resolve_function(context, function, false))
-        .unwrap_or_else(|| hir::Function {
-            signature: hir::FunctionSignature {
-                name: Some(class_name.clone()),
-                ..Default::default()
-            },
-            body: vec![], // TODO super()
-            ..Default::default()
+        .unwrap_or_else(|| {
+            let constructor_body = if extends.is_some() {
+                // If there's a superclass, the default constructor consists of just `super()`, regardless of the actual super constructor's signature
+                vec![ast::Statement::new(
+                    class_name.span,
+                    ast::StatementKind::Expr(ast::Expr::new(
+                        class_name.span,
+                        ast::ExprKind::Call {
+                            name: Box::new(Spanned::new(
+                                class_name.span,
+                                ast::ExprKind::Constant(ast::ConstantKind::Identifier("super")),
+                            )),
+                            args: vec![],
+                        },
+                    )),
+                )]
+            } else {
+                vec![]
+            };
+            resolve_function(
+                context,
+                &ast::Function {
+                    signature: ast::FunctionSignature {
+                        name: Some(Spanned::new(class_name.span, &class_name.value)),
+                        args: vec![],
+                        return_type: None,
+                        function_type: ast::FunctionType::Regular,
+                    },
+                    body: constructor_body,
+                },
+                false,
+            )
         });
 
     hir::Class {

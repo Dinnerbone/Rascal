@@ -1,0 +1,3 @@
+class ExtendingComplexConstructorClassNoConstructor extends ComplexConstructorClass {
+
+}
