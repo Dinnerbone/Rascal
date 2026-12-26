@@ -153,3 +153,132 @@ trace("78: " + typeof new (getCtor()));
 // New as a statement
 trace("79:");
 new F(30);
+
+// Absolutely crazy: deep nesting
+trace("80: " + new F(new F(new F(new F(31).arg).arg).arg).arg);
+trace("81: " + typeof new new new F);                         // new (new (new F))
+trace("82: " + typeof new new new getCtor()()());             // new (new (new getCtor())())()
+trace("83: " + new new function() { this.x = F; }().x(32).arg); // new ((new function(){...}()).x)(32)
+trace("84: " + typeof new getCtor()()());                     // ((new getCtor())())()
+
+// Absolutely crazy: new inside the constructor expression
+trace("85: " + new ctors[new F(0).arg](33).arg);
+trace("86: " + new ns[new F("G").arg](34).arg);
+trace("87: " + new (new F(F).arg)(35).arg);
+trace("88: " + new (new F().getSelf())().prop);
+
+// Absolutely crazy: expressions inside parenthesised constructors
+trace("89: " + new (true ? F : ns.G)(36).arg);
+trace("90: " + new (ns.G = F)(37).arg);
+trace("91: " + new (ns.G || F)(38).arg);
+trace("92: " + new ("F")().prop);                             // parenthesised string
+trace("93: " + typeof new (1)());                             // parenthesised number
+trace("94: " + new (function(a) { this.arg = a; })(39).arg);  // parenthesised function
+
+// Absolutely crazy: literal callees with member chains
+trace("95: " + typeof new "F".substr());
+trace("96: " + typeof new "F"["length"]);
+trace("97: " + typeof new {});
+trace("98: " + typeof new []);
+trace("99: " + new [F, ns.G][1](40).arg);
+trace("100: " + new {a: {b: F}}.a.b(41).arg);
+trace("101: " + new {a: [F]}["a"][0](42).arg);
+trace("102: " + new function() {}.prototype.x);
+
+// Absolutely crazy: long member chains
+trace("103: " + new ns["G"]["prototype"]["constructor"](43).arg);
+trace("104: " + new F().getSelf().getSelf().getSelf().arg);
+trace("105: " + new F()["get" + "Self"]()["get" + "Self"]().proto);
+trace("106: " + new _root["F"](44).arg);
+trace("107: " + new this["F"](45).arg);
+trace("108: " + new _global.Array(3).length);
+
+// Absolutely crazy: operators wrapped around new
+trace("109: " + -new F(46).arg);
+trace("110: " + typeof void new F(47));
+trace("111: " + (new F(48) && new F(49)).arg);
+trace("112: " + (new F(50) || 0).arg);
+trace("113: " + (new F() instanceof new F().constructor));
+trace("114: " + (new F(51).arg + new F(52).arg * new F(53).arg));
+trace("115: " + ++new F(54).arg);
+trace("116: " + (new F(55).arg += 5));
+trace("117: " + new F(56)["arg"]--);
+trace("118: " + delete new ns.G().prop);
+trace("119: " + (new F(57).arg == new F(57).arg ? new F(58).arg : new F(59).arg));
+trace("120: " + !!new F);
+trace("121: " + typeof typeof new F);
+
+// Absolutely crazy: arguments
+trace("122: " + new F(ns.x = 60).arg);
+trace("123: " + new F(function() { return 61; }).arg());
+trace("124: " + new F(new F, new F).arg.proto);
+trace("125: " + new F([62, 63], {k: 64}).arg[1]);
+trace("126: " + new F(
+    65
+    ,
+    66
+).arg);
+trace("127: " + new F(typeof new F(67)).arg);
+
+// Absolutely crazy: comments and whitespace
+trace("128: " + new /* comment */ F(68).arg);
+trace("129: " + new // comment
+    F(69).arg);
+trace("130: " + new
+    ns
+    .
+    G
+    (
+    70
+    )
+    .
+    arg);
+trace("131: " + new ctors
+    [
+    0
+    ]
+    (71).arg);
+trace("132: " + new F() . proto);
+
+// Absolutely crazy: inside functions
+function Rec(n) {
+    this.n = n;
+    if (n > 0) {
+        this.child = new arguments.callee(n - 1);
+    }
+}
+trace("133: " + new Rec(2).child.child.n);
+function argCtor() { return new arguments[0](arguments[1]).arg; }
+trace("134: " + argCtor(F, 72));
+function localCtor() {
+    var C = F;
+    var o = new C(73);
+    var p = new o.constructor(74);
+    return o.arg + p.arg;
+}
+trace("135: " + localCtor());
+ns.make = function(x) { return new this.G(x).arg; };
+trace("136: " + ns.make(75));
+function thisCtor() { return typeof new this; }
+trace("137: " + thisCtor());
+
+// Absolutely crazy: control flow
+if (new F(76).arg) {
+    trace("138: if");
+}
+for (var k in new F(77)) {
+    trace("139: " + k);
+}
+with (new F(78)) {
+    trace("140: " + arg);
+}
+var made = new F(79), made2 = new ns.G;
+trace("141: " + made.arg + made2.proto);
+trace("142: " + (made = new F(80)).arg);
+
+// Absolutely crazy: statements
+new F().method(81);
+new F(82).arg++;
+delete new F(83).arg;
+new new getCtor()();
+new F;
