@@ -19,8 +19,6 @@ Ok:
         - trace
         - "delete obj.trace: "
         - "delete obj.trace(): "
-        - "delete(nonexistent, obj): "
-        - nonexistent
     - Push:
         - Constant: 0
     - Push:
@@ -111,10 +109,10 @@ Ok:
     - Push:
         - Constant: 0
     - Delete
-    - If: loc01dc
+    - If: loc01b5
     - Push:
         - Constant: 7
-    - Jump: loc01e1
+    - Jump: loc01ba
     - Push:
         - Constant: 8
     - Add2
@@ -189,7 +187,7 @@ Ok:
     - Push:
         - Constant: 12
     - Push:
-        - Integer: 0
+        - Float: 0
     - Push:
         - Constant: 1
     - GetVariable
@@ -199,18 +197,6 @@ Ok:
     - Delete2
     - Add2
     - Trace
-    - Push:
-        - Constant: 13
-    - Push:
-        - Constant: 14
-    - GetVariable
-    - Pop
-    - Push:
-        - Constant: 1
-    - GetVariable
-    - Delete2
-    - Add2
-    - Trace
   label_positions:
-    loc01dc: 62
-    loc01e1: 63
+    loc01b5: 62
+    loc01ba: 63

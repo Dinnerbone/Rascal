@@ -1,4 +1,4 @@
-ConstantPool "num", "obj", "delete num: ", "delete obj: ", "delete obj.num: ", "delete obj.num + 1: ", "delete obj.num == \"number\" ? \":)\" : \":(\": ", ":(", ":)", "delete obj.num + delete obj.num: ", "trace", "delete obj.trace: ", "delete obj.trace(): ", "delete(nonexistent, obj): ", "nonexistent"
+ConstantPool "num", "obj", "delete num: ", "delete obj: ", "delete obj.num: ", "delete obj.num + 1: ", "delete obj.num == \"number\" ? \":)\" : \":(\": ", ":(", ":)", "delete obj.num + delete obj.num: ", "trace", "delete obj.trace: ", "delete obj.trace(): "
 Push constant0
 Push 1
 DefineLocal
@@ -57,11 +57,11 @@ Push constant1
 GetVariable
 Push constant0
 Delete
-If loc01dc
+If loc01b5
 Push constant7
-Jump loc01e1
-loc01dc:Push constant8
-loc01e1:Add2
+Jump loc01ba
+loc01b5:Push constant8
+loc01ba:Add2
 Trace
 Push constant1
 Push constant0
@@ -107,20 +107,11 @@ Push 2
 InitObject
 DefineLocal
 Push constant12
-Push 0
+Push 0.0
 Push constant1
 GetVariable
 Push constant10
 CallMethod
-Delete2
-Add2
-Trace
-Push constant13
-Push constant14
-GetVariable
-Pop
-Push constant1
-GetVariable
 Delete2
 Add2
 Trace

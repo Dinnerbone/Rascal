@@ -160,141 +160,182 @@ input_file: samples/as2_pcode/delete.pcode
     end: 257
     file: 0
   raw: "delete obj.trace(): "
-- kind: Comma
+- kind: Newline
   span:
     start: 257
     end: 258
-    file: 0
-  raw: ","
-- kind: String
-  span:
-    start: 259
-    end: 287
-    file: 0
-  raw: "delete(nonexistent, obj): "
-- kind: Comma
-  span:
-    start: 287
-    end: 288
-    file: 0
-  raw: ","
-- kind: String
-  span:
-    start: 289
-    end: 302
-    file: 0
-  raw: nonexistent
-- kind: Newline
-  span:
-    start: 302
-    end: 303
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 303
-    end: 307
+    start: 258
+    end: 262
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 308
-    end: 317
+    start: 263
+    end: 272
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 317
-    end: 318
+    start: 272
+    end: 273
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 318
-    end: 322
+    start: 273
+    end: 277
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 323
-    end: 324
+    start: 278
+    end: 279
     file: 0
   raw: "1"
 - kind: Newline
   span:
-    start: 324
-    end: 325
+    start: 279
+    end: 280
     file: 0
   raw: "\n"
 - kind:
     ActionName: DefineLocal
   span:
-    start: 325
-    end: 336
+    start: 280
+    end: 291
     file: 0
   raw: DefineLocal
 - kind: Newline
   span:
-    start: 336
-    end: 337
+    start: 291
+    end: 292
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 337
-    end: 341
+    start: 292
+    end: 296
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 342
-    end: 351
+    start: 297
+    end: 306
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 351
-    end: 352
+    start: 306
+    end: 307
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 352
-    end: 356
+    start: 307
+    end: 311
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 357
-    end: 366
+    start: 312
+    end: 321
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 366
-    end: 367
+    start: 321
+    end: 322
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 367
-    end: 371
+    start: 322
+    end: 326
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 372
-    end: 373
+    start: 327
+    end: 328
     file: 0
   raw: "1"
+- kind: Newline
+  span:
+    start: 328
+    end: 329
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 329
+    end: 333
+    file: 0
+  raw: Push
+- kind: Integer
+  span:
+    start: 334
+    end: 335
+    file: 0
+  raw: "1"
+- kind: Newline
+  span:
+    start: 335
+    end: 336
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: InitObject
+  span:
+    start: 336
+    end: 346
+    file: 0
+  raw: InitObject
+- kind: Newline
+  span:
+    start: 346
+    end: 347
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: DefineLocal
+  span:
+    start: 347
+    end: 358
+    file: 0
+  raw: DefineLocal
+- kind: Newline
+  span:
+    start: 358
+    end: 359
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 359
+    end: 363
+    file: 0
+  raw: Push
+- kind:
+    Constant: 2
+  span:
+    start: 364
+    end: 373
+    file: 0
+  raw: constant2
 - kind: Newline
   span:
     start: 373
@@ -308,255 +349,255 @@ input_file: samples/as2_pcode/delete.pcode
     end: 378
     file: 0
   raw: Push
-- kind: Integer
-  span:
-    start: 379
-    end: 380
-    file: 0
-  raw: "1"
-- kind: Newline
-  span:
-    start: 380
-    end: 381
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: InitObject
-  span:
-    start: 381
-    end: 391
-    file: 0
-  raw: InitObject
-- kind: Newline
-  span:
-    start: 391
-    end: 392
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: DefineLocal
-  span:
-    start: 392
-    end: 403
-    file: 0
-  raw: DefineLocal
-- kind: Newline
-  span:
-    start: 403
-    end: 404
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 404
-    end: 408
-    file: 0
-  raw: Push
-- kind:
-    Constant: 2
-  span:
-    start: 409
-    end: 418
-    file: 0
-  raw: constant2
-- kind: Newline
-  span:
-    start: 418
-    end: 419
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 419
-    end: 423
-    file: 0
-  raw: Push
 - kind:
     Constant: 0
   span:
-    start: 424
-    end: 433
+    start: 379
+    end: 388
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 433
-    end: 434
+    start: 388
+    end: 389
     file: 0
   raw: "\n"
 - kind:
     ActionName: Delete2
   span:
-    start: 434
-    end: 441
+    start: 389
+    end: 396
     file: 0
   raw: Delete2
 - kind: Newline
   span:
-    start: 441
-    end: 442
+    start: 396
+    end: 397
     file: 0
   raw: "\n"
 - kind:
     ActionName: Add2
   span:
-    start: 442
-    end: 446
+    start: 397
+    end: 401
     file: 0
   raw: Add2
 - kind: Newline
   span:
-    start: 446
-    end: 447
+    start: 401
+    end: 402
     file: 0
   raw: "\n"
 - kind:
     ActionName: Trace
   span:
-    start: 447
-    end: 452
+    start: 402
+    end: 407
     file: 0
   raw: Trace
 - kind: Newline
   span:
-    start: 452
-    end: 453
+    start: 407
+    end: 408
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 453
-    end: 457
+    start: 408
+    end: 412
     file: 0
   raw: Push
 - kind:
     Constant: 3
   span:
-    start: 458
-    end: 467
+    start: 413
+    end: 422
     file: 0
   raw: constant3
 - kind: Newline
   span:
-    start: 467
-    end: 468
+    start: 422
+    end: 423
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 468
-    end: 472
+    start: 423
+    end: 427
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 473
-    end: 482
+    start: 428
+    end: 437
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 482
-    end: 483
+    start: 437
+    end: 438
     file: 0
   raw: "\n"
 - kind:
     ActionName: Delete2
   span:
-    start: 483
-    end: 490
+    start: 438
+    end: 445
     file: 0
   raw: Delete2
 - kind: Newline
   span:
-    start: 490
-    end: 491
+    start: 445
+    end: 446
     file: 0
   raw: "\n"
 - kind:
     ActionName: Add2
   span:
-    start: 491
-    end: 495
+    start: 446
+    end: 450
     file: 0
   raw: Add2
 - kind: Newline
   span:
-    start: 495
-    end: 496
+    start: 450
+    end: 451
     file: 0
   raw: "\n"
 - kind:
     ActionName: Trace
   span:
-    start: 496
-    end: 501
+    start: 451
+    end: 456
     file: 0
   raw: Trace
 - kind: Newline
   span:
-    start: 501
-    end: 502
+    start: 456
+    end: 457
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 502
-    end: 506
+    start: 457
+    end: 461
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 507
-    end: 516
+    start: 462
+    end: 471
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 516
-    end: 517
+    start: 471
+    end: 472
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 517
-    end: 521
+    start: 472
+    end: 476
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 522
-    end: 531
+    start: 477
+    end: 486
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 531
-    end: 532
+    start: 486
+    end: 487
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 532
-    end: 536
+    start: 487
+    end: 491
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 537
-    end: 538
+    start: 492
+    end: 493
     file: 0
   raw: "1"
+- kind: Newline
+  span:
+    start: 493
+    end: 494
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 494
+    end: 498
+    file: 0
+  raw: Push
+- kind: Integer
+  span:
+    start: 499
+    end: 500
+    file: 0
+  raw: "1"
+- kind: Newline
+  span:
+    start: 500
+    end: 501
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: InitObject
+  span:
+    start: 501
+    end: 511
+    file: 0
+  raw: InitObject
+- kind: Newline
+  span:
+    start: 511
+    end: 512
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: DefineLocal
+  span:
+    start: 512
+    end: 523
+    file: 0
+  raw: DefineLocal
+- kind: Newline
+  span:
+    start: 523
+    end: 524
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 524
+    end: 528
+    file: 0
+  raw: Push
+- kind:
+    Constant: 4
+  span:
+    start: 529
+    end: 538
+    file: 0
+  raw: constant4
 - kind: Newline
   span:
     start: 538
@@ -570,78 +611,85 @@ input_file: samples/as2_pcode/delete.pcode
     end: 543
     file: 0
   raw: Push
-- kind: Integer
-  span:
-    start: 544
-    end: 545
-    file: 0
-  raw: "1"
-- kind: Newline
-  span:
-    start: 545
-    end: 546
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: InitObject
-  span:
-    start: 546
-    end: 556
-    file: 0
-  raw: InitObject
-- kind: Newline
-  span:
-    start: 556
-    end: 557
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: DefineLocal
-  span:
-    start: 557
-    end: 568
-    file: 0
-  raw: DefineLocal
-- kind: Newline
-  span:
-    start: 568
-    end: 569
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 569
-    end: 573
-    file: 0
-  raw: Push
-- kind:
-    Constant: 4
-  span:
-    start: 574
-    end: 583
-    file: 0
-  raw: constant4
-- kind: Newline
-  span:
-    start: 583
-    end: 584
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 584
-    end: 588
-    file: 0
-  raw: Push
 - kind:
     Constant: 1
   span:
-    start: 589
-    end: 598
+    start: 544
+    end: 553
     file: 0
   raw: constant1
+- kind: Newline
+  span:
+    start: 553
+    end: 554
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: GetVariable
+  span:
+    start: 554
+    end: 565
+    file: 0
+  raw: GetVariable
+- kind: Newline
+  span:
+    start: 565
+    end: 566
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 566
+    end: 570
+    file: 0
+  raw: Push
+- kind:
+    Constant: 0
+  span:
+    start: 571
+    end: 580
+    file: 0
+  raw: constant0
+- kind: Newline
+  span:
+    start: 580
+    end: 581
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Delete
+  span:
+    start: 581
+    end: 587
+    file: 0
+  raw: Delete
+- kind: Newline
+  span:
+    start: 587
+    end: 588
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Add2
+  span:
+    start: 588
+    end: 592
+    file: 0
+  raw: Add2
+- kind: Newline
+  span:
+    start: 592
+    end: 593
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Trace
+  span:
+    start: 593
+    end: 598
+    file: 0
+  raw: Trace
 - kind: Newline
   span:
     start: 598
@@ -649,130 +697,123 @@ input_file: samples/as2_pcode/delete.pcode
     file: 0
   raw: "\n"
 - kind:
-    ActionName: GetVariable
+    ActionName: Push
   span:
     start: 599
-    end: 610
-    file: 0
-  raw: GetVariable
-- kind: Newline
-  span:
-    start: 610
-    end: 611
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 611
-    end: 615
-    file: 0
-  raw: Push
-- kind:
-    Constant: 0
-  span:
-    start: 616
-    end: 625
-    file: 0
-  raw: constant0
-- kind: Newline
-  span:
-    start: 625
-    end: 626
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Delete
-  span:
-    start: 626
-    end: 632
-    file: 0
-  raw: Delete
-- kind: Newline
-  span:
-    start: 632
-    end: 633
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Add2
-  span:
-    start: 633
-    end: 637
-    file: 0
-  raw: Add2
-- kind: Newline
-  span:
-    start: 637
-    end: 638
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Trace
-  span:
-    start: 638
-    end: 643
-    file: 0
-  raw: Trace
-- kind: Newline
-  span:
-    start: 643
-    end: 644
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 644
-    end: 648
+    end: 603
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 649
-    end: 658
+    start: 604
+    end: 613
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 658
-    end: 659
+    start: 613
+    end: 614
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 659
-    end: 663
+    start: 614
+    end: 618
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 664
-    end: 673
+    start: 619
+    end: 628
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 673
-    end: 674
+    start: 628
+    end: 629
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 674
-    end: 678
+    start: 629
+    end: 633
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 679
-    end: 680
+    start: 634
+    end: 635
     file: 0
   raw: "1"
+- kind: Newline
+  span:
+    start: 635
+    end: 636
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 636
+    end: 640
+    file: 0
+  raw: Push
+- kind: Integer
+  span:
+    start: 641
+    end: 642
+    file: 0
+  raw: "1"
+- kind: Newline
+  span:
+    start: 642
+    end: 643
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: InitObject
+  span:
+    start: 643
+    end: 653
+    file: 0
+  raw: InitObject
+- kind: Newline
+  span:
+    start: 653
+    end: 654
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: DefineLocal
+  span:
+    start: 654
+    end: 665
+    file: 0
+  raw: DefineLocal
+- kind: Newline
+  span:
+    start: 665
+    end: 666
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 666
+    end: 670
+    file: 0
+  raw: Push
+- kind:
+    Constant: 5
+  span:
+    start: 671
+    end: 680
+    file: 0
+  raw: constant5
 - kind: Newline
   span:
     start: 680
@@ -786,91 +827,117 @@ input_file: samples/as2_pcode/delete.pcode
     end: 685
     file: 0
   raw: Push
-- kind: Integer
-  span:
-    start: 686
-    end: 687
-    file: 0
-  raw: "1"
-- kind: Newline
-  span:
-    start: 687
-    end: 688
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: InitObject
-  span:
-    start: 688
-    end: 698
-    file: 0
-  raw: InitObject
-- kind: Newline
-  span:
-    start: 698
-    end: 699
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: DefineLocal
-  span:
-    start: 699
-    end: 710
-    file: 0
-  raw: DefineLocal
-- kind: Newline
-  span:
-    start: 710
-    end: 711
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 711
-    end: 715
-    file: 0
-  raw: Push
-- kind:
-    Constant: 5
-  span:
-    start: 716
-    end: 725
-    file: 0
-  raw: constant5
-- kind: Newline
-  span:
-    start: 725
-    end: 726
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 726
-    end: 730
-    file: 0
-  raw: Push
 - kind:
     Constant: 1
   span:
-    start: 731
-    end: 740
+    start: 686
+    end: 695
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 740
-    end: 741
+    start: 695
+    end: 696
     file: 0
   raw: "\n"
 - kind:
     ActionName: GetVariable
   span:
-    start: 741
-    end: 752
+    start: 696
+    end: 707
     file: 0
   raw: GetVariable
+- kind: Newline
+  span:
+    start: 707
+    end: 708
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 708
+    end: 712
+    file: 0
+  raw: Push
+- kind:
+    Constant: 0
+  span:
+    start: 713
+    end: 722
+    file: 0
+  raw: constant0
+- kind: Newline
+  span:
+    start: 722
+    end: 723
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Delete
+  span:
+    start: 723
+    end: 729
+    file: 0
+  raw: Delete
+- kind: Newline
+  span:
+    start: 729
+    end: 730
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 730
+    end: 734
+    file: 0
+  raw: Push
+- kind: Integer
+  span:
+    start: 735
+    end: 736
+    file: 0
+  raw: "1"
+- kind: Newline
+  span:
+    start: 736
+    end: 737
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Add2
+  span:
+    start: 737
+    end: 741
+    file: 0
+  raw: Add2
+- kind: Newline
+  span:
+    start: 741
+    end: 742
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Add2
+  span:
+    start: 742
+    end: 746
+    file: 0
+  raw: Add2
+- kind: Newline
+  span:
+    start: 746
+    end: 747
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Trace
+  span:
+    start: 747
+    end: 752
+    file: 0
+  raw: Trace
 - kind: Newline
   span:
     start: 752
@@ -885,12 +952,12 @@ input_file: samples/as2_pcode/delete.pcode
     file: 0
   raw: Push
 - kind:
-    Constant: 0
+    Constant: 1
   span:
     start: 758
     end: 767
     file: 0
-  raw: constant0
+  raw: constant1
 - kind: Newline
   span:
     start: 767
@@ -898,129 +965,103 @@ input_file: samples/as2_pcode/delete.pcode
     file: 0
   raw: "\n"
 - kind:
-    ActionName: Delete
+    ActionName: Push
   span:
     start: 768
-    end: 774
-    file: 0
-  raw: Delete
-- kind: Newline
-  span:
-    start: 774
-    end: 775
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 775
-    end: 779
-    file: 0
-  raw: Push
-- kind: Integer
-  span:
-    start: 780
-    end: 781
-    file: 0
-  raw: "1"
-- kind: Newline
-  span:
-    start: 781
-    end: 782
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Add2
-  span:
-    start: 782
-    end: 786
-    file: 0
-  raw: Add2
-- kind: Newline
-  span:
-    start: 786
-    end: 787
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Add2
-  span:
-    start: 787
-    end: 791
-    file: 0
-  raw: Add2
-- kind: Newline
-  span:
-    start: 791
-    end: 792
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Trace
-  span:
-    start: 792
-    end: 797
-    file: 0
-  raw: Trace
-- kind: Newline
-  span:
-    start: 797
-    end: 798
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 798
-    end: 802
-    file: 0
-  raw: Push
-- kind:
-    Constant: 1
-  span:
-    start: 803
-    end: 812
-    file: 0
-  raw: constant1
-- kind: Newline
-  span:
-    start: 812
-    end: 813
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 813
-    end: 817
+    end: 772
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 818
-    end: 827
+    start: 773
+    end: 782
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 827
-    end: 828
+    start: 782
+    end: 783
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 828
-    end: 832
+    start: 783
+    end: 787
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 833
-    end: 834
+    start: 788
+    end: 789
     file: 0
   raw: "1"
+- kind: Newline
+  span:
+    start: 789
+    end: 790
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 790
+    end: 794
+    file: 0
+  raw: Push
+- kind: Integer
+  span:
+    start: 795
+    end: 796
+    file: 0
+  raw: "1"
+- kind: Newline
+  span:
+    start: 796
+    end: 797
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: InitObject
+  span:
+    start: 797
+    end: 807
+    file: 0
+  raw: InitObject
+- kind: Newline
+  span:
+    start: 807
+    end: 808
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: DefineLocal
+  span:
+    start: 808
+    end: 819
+    file: 0
+  raw: DefineLocal
+- kind: Newline
+  span:
+    start: 819
+    end: 820
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 820
+    end: 824
+    file: 0
+  raw: Push
+- kind:
+    Constant: 6
+  span:
+    start: 825
+    end: 834
+    file: 0
+  raw: constant6
 - kind: Newline
   span:
     start: 834
@@ -1034,78 +1075,78 @@ input_file: samples/as2_pcode/delete.pcode
     end: 839
     file: 0
   raw: Push
-- kind: Integer
-  span:
-    start: 840
-    end: 841
-    file: 0
-  raw: "1"
-- kind: Newline
-  span:
-    start: 841
-    end: 842
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: InitObject
-  span:
-    start: 842
-    end: 852
-    file: 0
-  raw: InitObject
-- kind: Newline
-  span:
-    start: 852
-    end: 853
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: DefineLocal
-  span:
-    start: 853
-    end: 864
-    file: 0
-  raw: DefineLocal
-- kind: Newline
-  span:
-    start: 864
-    end: 865
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 865
-    end: 869
-    file: 0
-  raw: Push
-- kind:
-    Constant: 6
-  span:
-    start: 870
-    end: 879
-    file: 0
-  raw: constant6
-- kind: Newline
-  span:
-    start: 879
-    end: 880
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 880
-    end: 884
-    file: 0
-  raw: Push
 - kind:
     Constant: 1
   span:
-    start: 885
-    end: 894
+    start: 840
+    end: 849
     file: 0
   raw: constant1
+- kind: Newline
+  span:
+    start: 849
+    end: 850
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: GetVariable
+  span:
+    start: 850
+    end: 861
+    file: 0
+  raw: GetVariable
+- kind: Newline
+  span:
+    start: 861
+    end: 862
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 862
+    end: 866
+    file: 0
+  raw: Push
+- kind:
+    Constant: 0
+  span:
+    start: 867
+    end: 876
+    file: 0
+  raw: constant0
+- kind: Newline
+  span:
+    start: 876
+    end: 877
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Delete
+  span:
+    start: 877
+    end: 883
+    file: 0
+  raw: Delete
+- kind: Newline
+  span:
+    start: 883
+    end: 884
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: If
+  span:
+    start: 884
+    end: 886
+    file: 0
+  raw: If
+- kind: Identifier
+  span:
+    start: 887
+    end: 894
+    file: 0
+  raw: loc01b5
 - kind: Newline
   span:
     start: 894
@@ -1113,232 +1154,232 @@ input_file: samples/as2_pcode/delete.pcode
     file: 0
   raw: "\n"
 - kind:
-    ActionName: GetVariable
+    ActionName: Push
   span:
     start: 895
-    end: 906
-    file: 0
-  raw: GetVariable
-- kind: Newline
-  span:
-    start: 906
-    end: 907
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 907
-    end: 911
-    file: 0
-  raw: Push
-- kind:
-    Constant: 0
-  span:
-    start: 912
-    end: 921
-    file: 0
-  raw: constant0
-- kind: Newline
-  span:
-    start: 921
-    end: 922
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Delete
-  span:
-    start: 922
-    end: 928
-    file: 0
-  raw: Delete
-- kind: Newline
-  span:
-    start: 928
-    end: 929
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: If
-  span:
-    start: 929
-    end: 931
-    file: 0
-  raw: If
-- kind: Identifier
-  span:
-    start: 932
-    end: 939
-    file: 0
-  raw: loc01dc
-- kind: Newline
-  span:
-    start: 939
-    end: 940
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 940
-    end: 944
+    end: 899
     file: 0
   raw: Push
 - kind:
     Constant: 7
   span:
-    start: 945
-    end: 954
+    start: 900
+    end: 909
     file: 0
   raw: constant7
 - kind: Newline
   span:
-    start: 954
-    end: 955
+    start: 909
+    end: 910
     file: 0
   raw: "\n"
 - kind:
     ActionName: Jump
   span:
-    start: 955
-    end: 959
+    start: 910
+    end: 914
     file: 0
   raw: Jump
 - kind: Identifier
   span:
-    start: 960
-    end: 967
+    start: 915
+    end: 922
     file: 0
-  raw: loc01e1
+  raw: loc01ba
 - kind: Newline
   span:
-    start: 967
-    end: 968
+    start: 922
+    end: 923
     file: 0
   raw: "\n"
 - kind: Identifier
   span:
-    start: 968
-    end: 975
+    start: 923
+    end: 930
     file: 0
-  raw: loc01dc
+  raw: loc01b5
 - kind: Colon
   span:
-    start: 975
-    end: 976
+    start: 930
+    end: 931
     file: 0
   raw: ":"
 - kind:
     ActionName: Push
   span:
-    start: 976
-    end: 980
+    start: 931
+    end: 935
     file: 0
   raw: Push
 - kind:
     Constant: 8
   span:
-    start: 981
-    end: 990
+    start: 936
+    end: 945
     file: 0
   raw: constant8
 - kind: Newline
   span:
-    start: 990
-    end: 991
+    start: 945
+    end: 946
     file: 0
   raw: "\n"
 - kind: Identifier
   span:
-    start: 991
-    end: 998
+    start: 946
+    end: 953
     file: 0
-  raw: loc01e1
+  raw: loc01ba
 - kind: Colon
   span:
-    start: 998
-    end: 999
+    start: 953
+    end: 954
     file: 0
   raw: ":"
 - kind:
     ActionName: Add2
   span:
-    start: 999
-    end: 1003
+    start: 954
+    end: 958
     file: 0
   raw: Add2
 - kind: Newline
   span:
-    start: 1003
-    end: 1004
+    start: 958
+    end: 959
     file: 0
   raw: "\n"
 - kind:
     ActionName: Trace
   span:
-    start: 1004
-    end: 1009
+    start: 959
+    end: 964
     file: 0
   raw: Trace
 - kind: Newline
   span:
-    start: 1009
-    end: 1010
+    start: 964
+    end: 965
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1010
-    end: 1014
+    start: 965
+    end: 969
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 1015
-    end: 1024
+    start: 970
+    end: 979
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 1024
-    end: 1025
+    start: 979
+    end: 980
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1025
-    end: 1029
+    start: 980
+    end: 984
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 1030
-    end: 1039
+    start: 985
+    end: 994
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 1039
-    end: 1040
+    start: 994
+    end: 995
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1040
-    end: 1044
+    start: 995
+    end: 999
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 1045
-    end: 1046
+    start: 1000
+    end: 1001
     file: 0
   raw: "1"
+- kind: Newline
+  span:
+    start: 1001
+    end: 1002
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 1002
+    end: 1006
+    file: 0
+  raw: Push
+- kind: Integer
+  span:
+    start: 1007
+    end: 1008
+    file: 0
+  raw: "1"
+- kind: Newline
+  span:
+    start: 1008
+    end: 1009
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: InitObject
+  span:
+    start: 1009
+    end: 1019
+    file: 0
+  raw: InitObject
+- kind: Newline
+  span:
+    start: 1019
+    end: 1020
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: DefineLocal
+  span:
+    start: 1020
+    end: 1031
+    file: 0
+  raw: DefineLocal
+- kind: Newline
+  span:
+    start: 1031
+    end: 1032
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 1032
+    end: 1036
+    file: 0
+  raw: Push
+- kind:
+    Constant: 9
+  span:
+    start: 1037
+    end: 1046
+    file: 0
+  raw: constant9
 - kind: Newline
   span:
     start: 1046
@@ -1352,694 +1393,682 @@ input_file: samples/as2_pcode/delete.pcode
     end: 1051
     file: 0
   raw: Push
-- kind: Integer
+- kind:
+    Constant: 1
   span:
     start: 1052
-    end: 1053
+    end: 1061
     file: 0
-  raw: "1"
+  raw: constant1
 - kind: Newline
   span:
-    start: 1053
-    end: 1054
+    start: 1061
+    end: 1062
     file: 0
   raw: "\n"
 - kind:
-    ActionName: InitObject
+    ActionName: GetVariable
   span:
-    start: 1054
-    end: 1064
+    start: 1062
+    end: 1073
     file: 0
-  raw: InitObject
+  raw: GetVariable
 - kind: Newline
   span:
-    start: 1064
-    end: 1065
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: DefineLocal
-  span:
-    start: 1065
-    end: 1076
-    file: 0
-  raw: DefineLocal
-- kind: Newline
-  span:
-    start: 1076
-    end: 1077
+    start: 1073
+    end: 1074
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1077
-    end: 1081
+    start: 1074
+    end: 1078
     file: 0
   raw: Push
 - kind:
-    Constant: 9
+    Constant: 0
   span:
-    start: 1082
-    end: 1091
+    start: 1079
+    end: 1088
     file: 0
-  raw: constant9
+  raw: constant0
 - kind: Newline
   span:
-    start: 1091
-    end: 1092
+    start: 1088
+    end: 1089
     file: 0
   raw: "\n"
 - kind:
-    ActionName: Push
+    ActionName: Delete
   span:
-    start: 1092
+    start: 1089
+    end: 1095
+    file: 0
+  raw: Delete
+- kind: Newline
+  span:
+    start: 1095
     end: 1096
     file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 1096
+    end: 1100
+    file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 1097
-    end: 1106
+    start: 1101
+    end: 1110
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 1106
-    end: 1107
+    start: 1110
+    end: 1111
     file: 0
   raw: "\n"
 - kind:
     ActionName: GetVariable
   span:
-    start: 1107
-    end: 1118
+    start: 1111
+    end: 1122
     file: 0
   raw: GetVariable
 - kind: Newline
   span:
-    start: 1118
-    end: 1119
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1119
+    start: 1122
     end: 1123
     file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 1123
+    end: 1127
+    file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 1124
-    end: 1133
+    start: 1128
+    end: 1137
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 1133
-    end: 1134
+    start: 1137
+    end: 1138
     file: 0
   raw: "\n"
 - kind:
     ActionName: Delete
   span:
-    start: 1134
-    end: 1140
+    start: 1138
+    end: 1144
     file: 0
   raw: Delete
 - kind: Newline
   span:
-    start: 1140
-    end: 1141
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1141
+    start: 1144
     end: 1145
     file: 0
-  raw: Push
+  raw: "\n"
 - kind:
-    Constant: 1
+    ActionName: Add2
   span:
-    start: 1146
+    start: 1145
+    end: 1149
+    file: 0
+  raw: Add2
+- kind: Newline
+  span:
+    start: 1149
+    end: 1150
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Add2
+  span:
+    start: 1150
+    end: 1154
+    file: 0
+  raw: Add2
+- kind: Newline
+  span:
+    start: 1154
     end: 1155
-    file: 0
-  raw: constant1
-- kind: Newline
-  span:
-    start: 1155
-    end: 1156
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: GetVariable
-  span:
-    start: 1156
-    end: 1167
-    file: 0
-  raw: GetVariable
-- kind: Newline
-  span:
-    start: 1167
-    end: 1168
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1168
-    end: 1172
-    file: 0
-  raw: Push
-- kind:
-    Constant: 0
-  span:
-    start: 1173
-    end: 1182
-    file: 0
-  raw: constant0
-- kind: Newline
-  span:
-    start: 1182
-    end: 1183
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Delete
-  span:
-    start: 1183
-    end: 1189
-    file: 0
-  raw: Delete
-- kind: Newline
-  span:
-    start: 1189
-    end: 1190
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Add2
-  span:
-    start: 1190
-    end: 1194
-    file: 0
-  raw: Add2
-- kind: Newline
-  span:
-    start: 1194
-    end: 1195
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Add2
-  span:
-    start: 1195
-    end: 1199
-    file: 0
-  raw: Add2
-- kind: Newline
-  span:
-    start: 1199
-    end: 1200
     file: 0
   raw: "\n"
 - kind:
     ActionName: Trace
   span:
-    start: 1200
-    end: 1205
+    start: 1155
+    end: 1160
     file: 0
   raw: Trace
 - kind: Newline
   span:
-    start: 1205
-    end: 1206
+    start: 1160
+    end: 1161
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1206
-    end: 1210
+    start: 1161
+    end: 1165
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 1211
-    end: 1220
+    start: 1166
+    end: 1175
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 1220
-    end: 1221
+    start: 1175
+    end: 1176
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1221
-    end: 1225
+    start: 1176
+    end: 1180
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 1226
-    end: 1235
+    start: 1181
+    end: 1190
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 1235
-    end: 1236
+    start: 1190
+    end: 1191
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1236
-    end: 1240
+    start: 1191
+    end: 1195
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 1241
-    end: 1242
+    start: 1196
+    end: 1197
     file: 0
   raw: "1"
 - kind: Newline
   span:
-    start: 1242
-    end: 1243
+    start: 1197
+    end: 1198
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1243
-    end: 1247
+    start: 1198
+    end: 1202
     file: 0
   raw: Push
 - kind:
     Constant: 10
   span:
-    start: 1248
-    end: 1258
+    start: 1203
+    end: 1213
     file: 0
   raw: constant10
 - kind: Newline
   span:
-    start: 1258
-    end: 1259
+    start: 1213
+    end: 1214
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1259
-    end: 1263
+    start: 1214
+    end: 1218
     file: 0
   raw: Push
 - kind:
     Constant: 10
   span:
-    start: 1264
-    end: 1274
+    start: 1219
+    end: 1229
     file: 0
   raw: constant10
 - kind: Newline
   span:
-    start: 1274
-    end: 1275
+    start: 1229
+    end: 1230
     file: 0
   raw: "\n"
 - kind:
     ActionName: GetVariable
   span:
-    start: 1275
-    end: 1286
+    start: 1230
+    end: 1241
     file: 0
   raw: GetVariable
 - kind: Newline
   span:
-    start: 1286
-    end: 1287
+    start: 1241
+    end: 1242
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1287
-    end: 1291
+    start: 1242
+    end: 1246
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 1292
-    end: 1293
+    start: 1247
+    end: 1248
     file: 0
   raw: "2"
 - kind: Newline
   span:
-    start: 1293
-    end: 1294
+    start: 1248
+    end: 1249
     file: 0
   raw: "\n"
 - kind:
     ActionName: InitObject
   span:
-    start: 1294
-    end: 1304
+    start: 1249
+    end: 1259
     file: 0
   raw: InitObject
 - kind: Newline
   span:
-    start: 1304
-    end: 1305
+    start: 1259
+    end: 1260
     file: 0
   raw: "\n"
 - kind:
     ActionName: DefineLocal
   span:
-    start: 1305
-    end: 1316
+    start: 1260
+    end: 1271
     file: 0
   raw: DefineLocal
 - kind: Newline
   span:
-    start: 1316
-    end: 1317
+    start: 1271
+    end: 1272
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1317
-    end: 1321
+    start: 1272
+    end: 1276
     file: 0
   raw: Push
 - kind:
     Constant: 11
   span:
-    start: 1322
-    end: 1332
+    start: 1277
+    end: 1287
     file: 0
   raw: constant11
 - kind: Newline
   span:
-    start: 1332
-    end: 1333
+    start: 1287
+    end: 1288
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1333
-    end: 1337
+    start: 1288
+    end: 1292
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 1338
-    end: 1347
+    start: 1293
+    end: 1302
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 1347
-    end: 1348
+    start: 1302
+    end: 1303
     file: 0
   raw: "\n"
 - kind:
     ActionName: GetVariable
   span:
-    start: 1348
-    end: 1359
+    start: 1303
+    end: 1314
     file: 0
   raw: GetVariable
 - kind: Newline
   span:
-    start: 1359
-    end: 1360
+    start: 1314
+    end: 1315
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1360
-    end: 1364
+    start: 1315
+    end: 1319
     file: 0
   raw: Push
 - kind:
     Constant: 10
   span:
-    start: 1365
-    end: 1375
+    start: 1320
+    end: 1330
     file: 0
   raw: constant10
 - kind: Newline
   span:
-    start: 1375
-    end: 1376
+    start: 1330
+    end: 1331
     file: 0
   raw: "\n"
 - kind:
     ActionName: Delete
   span:
-    start: 1376
-    end: 1382
+    start: 1331
+    end: 1337
     file: 0
   raw: Delete
 - kind: Newline
   span:
-    start: 1382
-    end: 1383
+    start: 1337
+    end: 1338
     file: 0
   raw: "\n"
 - kind:
     ActionName: Add2
   span:
-    start: 1383
-    end: 1387
+    start: 1338
+    end: 1342
     file: 0
   raw: Add2
 - kind: Newline
   span:
-    start: 1387
-    end: 1388
+    start: 1342
+    end: 1343
     file: 0
   raw: "\n"
 - kind:
     ActionName: Trace
   span:
-    start: 1388
-    end: 1393
+    start: 1343
+    end: 1348
     file: 0
   raw: Trace
 - kind: Newline
   span:
-    start: 1393
-    end: 1394
+    start: 1348
+    end: 1349
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1394
-    end: 1398
+    start: 1349
+    end: 1353
     file: 0
   raw: Push
 - kind:
     Constant: 1
   span:
-    start: 1399
-    end: 1408
+    start: 1354
+    end: 1363
     file: 0
   raw: constant1
 - kind: Newline
   span:
-    start: 1408
-    end: 1409
+    start: 1363
+    end: 1364
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1409
-    end: 1413
+    start: 1364
+    end: 1368
     file: 0
   raw: Push
 - kind:
     Constant: 0
   span:
-    start: 1414
-    end: 1423
+    start: 1369
+    end: 1378
     file: 0
   raw: constant0
 - kind: Newline
   span:
-    start: 1423
-    end: 1424
+    start: 1378
+    end: 1379
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1424
-    end: 1428
+    start: 1379
+    end: 1383
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 1429
-    end: 1430
+    start: 1384
+    end: 1385
     file: 0
   raw: "1"
 - kind: Newline
   span:
-    start: 1430
-    end: 1431
+    start: 1385
+    end: 1386
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1431
-    end: 1435
+    start: 1386
+    end: 1390
     file: 0
   raw: Push
 - kind:
     Constant: 10
   span:
-    start: 1436
-    end: 1446
+    start: 1391
+    end: 1401
     file: 0
   raw: constant10
 - kind: Newline
   span:
-    start: 1446
-    end: 1447
+    start: 1401
+    end: 1402
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1447
-    end: 1451
+    start: 1402
+    end: 1406
     file: 0
   raw: Push
 - kind:
     Constant: 10
   span:
-    start: 1452
-    end: 1462
+    start: 1407
+    end: 1417
     file: 0
   raw: constant10
 - kind: Newline
   span:
-    start: 1462
-    end: 1463
+    start: 1417
+    end: 1418
     file: 0
   raw: "\n"
 - kind:
     ActionName: GetVariable
   span:
-    start: 1463
-    end: 1474
+    start: 1418
+    end: 1429
     file: 0
   raw: GetVariable
 - kind: Newline
   span:
-    start: 1474
-    end: 1475
+    start: 1429
+    end: 1430
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1475
-    end: 1479
+    start: 1430
+    end: 1434
     file: 0
   raw: Push
 - kind: Integer
   span:
-    start: 1480
-    end: 1481
+    start: 1435
+    end: 1436
     file: 0
   raw: "2"
 - kind: Newline
   span:
-    start: 1481
-    end: 1482
+    start: 1436
+    end: 1437
     file: 0
   raw: "\n"
 - kind:
     ActionName: InitObject
   span:
-    start: 1482
-    end: 1492
+    start: 1437
+    end: 1447
     file: 0
   raw: InitObject
 - kind: Newline
   span:
-    start: 1492
-    end: 1493
+    start: 1447
+    end: 1448
     file: 0
   raw: "\n"
 - kind:
     ActionName: DefineLocal
   span:
-    start: 1493
-    end: 1504
+    start: 1448
+    end: 1459
     file: 0
   raw: DefineLocal
 - kind: Newline
   span:
-    start: 1504
-    end: 1505
+    start: 1459
+    end: 1460
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1505
-    end: 1509
+    start: 1460
+    end: 1464
     file: 0
   raw: Push
 - kind:
     Constant: 12
   span:
-    start: 1510
-    end: 1520
+    start: 1465
+    end: 1475
     file: 0
   raw: constant12
 - kind: Newline
   span:
-    start: 1520
-    end: 1521
+    start: 1475
+    end: 1476
     file: 0
   raw: "\n"
 - kind:
     ActionName: Push
   span:
-    start: 1521
-    end: 1525
+    start: 1476
+    end: 1480
     file: 0
   raw: Push
-- kind: Integer
+- kind: Float
   span:
-    start: 1526
+    start: 1481
+    end: 1484
+    file: 0
+  raw: "0.0"
+- kind: Newline
+  span:
+    start: 1484
+    end: 1485
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 1485
+    end: 1489
+    file: 0
+  raw: Push
+- kind:
+    Constant: 1
+  span:
+    start: 1490
+    end: 1499
+    file: 0
+  raw: constant1
+- kind: Newline
+  span:
+    start: 1499
+    end: 1500
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: GetVariable
+  span:
+    start: 1500
+    end: 1511
+    file: 0
+  raw: GetVariable
+- kind: Newline
+  span:
+    start: 1511
+    end: 1512
+    file: 0
+  raw: "\n"
+- kind:
+    ActionName: Push
+  span:
+    start: 1512
+    end: 1516
+    file: 0
+  raw: Push
+- kind:
+    Constant: 10
+  span:
+    start: 1517
     end: 1527
     file: 0
-  raw: "0"
+  raw: constant10
 - kind: Newline
   span:
     start: 1527
@@ -2047,245 +2076,54 @@ input_file: samples/as2_pcode/delete.pcode
     file: 0
   raw: "\n"
 - kind:
-    ActionName: Push
-  span:
-    start: 1528
-    end: 1532
-    file: 0
-  raw: Push
-- kind:
-    Constant: 1
-  span:
-    start: 1533
-    end: 1542
-    file: 0
-  raw: constant1
-- kind: Newline
-  span:
-    start: 1542
-    end: 1543
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: GetVariable
-  span:
-    start: 1543
-    end: 1554
-    file: 0
-  raw: GetVariable
-- kind: Newline
-  span:
-    start: 1554
-    end: 1555
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1555
-    end: 1559
-    file: 0
-  raw: Push
-- kind:
-    Constant: 10
-  span:
-    start: 1560
-    end: 1570
-    file: 0
-  raw: constant10
-- kind: Newline
-  span:
-    start: 1570
-    end: 1571
-    file: 0
-  raw: "\n"
-- kind:
     ActionName: CallMethod
   span:
-    start: 1571
-    end: 1581
+    start: 1528
+    end: 1538
     file: 0
   raw: CallMethod
 - kind: Newline
   span:
-    start: 1581
-    end: 1582
+    start: 1538
+    end: 1539
     file: 0
   raw: "\n"
 - kind:
     ActionName: Delete2
   span:
-    start: 1582
-    end: 1589
+    start: 1539
+    end: 1546
     file: 0
   raw: Delete2
 - kind: Newline
   span:
-    start: 1589
-    end: 1590
+    start: 1546
+    end: 1547
     file: 0
   raw: "\n"
 - kind:
     ActionName: Add2
   span:
-    start: 1590
-    end: 1594
+    start: 1547
+    end: 1551
     file: 0
   raw: Add2
 - kind: Newline
   span:
-    start: 1594
-    end: 1595
+    start: 1551
+    end: 1552
     file: 0
   raw: "\n"
 - kind:
     ActionName: Trace
   span:
-    start: 1595
-    end: 1600
+    start: 1552
+    end: 1557
     file: 0
   raw: Trace
 - kind: Newline
   span:
-    start: 1600
-    end: 1601
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1601
-    end: 1605
-    file: 0
-  raw: Push
-- kind:
-    Constant: 13
-  span:
-    start: 1606
-    end: 1616
-    file: 0
-  raw: constant13
-- kind: Newline
-  span:
-    start: 1616
-    end: 1617
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1617
-    end: 1621
-    file: 0
-  raw: Push
-- kind:
-    Constant: 14
-  span:
-    start: 1622
-    end: 1632
-    file: 0
-  raw: constant14
-- kind: Newline
-  span:
-    start: 1632
-    end: 1633
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: GetVariable
-  span:
-    start: 1633
-    end: 1644
-    file: 0
-  raw: GetVariable
-- kind: Newline
-  span:
-    start: 1644
-    end: 1645
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Pop
-  span:
-    start: 1645
-    end: 1648
-    file: 0
-  raw: Pop
-- kind: Newline
-  span:
-    start: 1648
-    end: 1649
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Push
-  span:
-    start: 1649
-    end: 1653
-    file: 0
-  raw: Push
-- kind:
-    Constant: 1
-  span:
-    start: 1654
-    end: 1663
-    file: 0
-  raw: constant1
-- kind: Newline
-  span:
-    start: 1663
-    end: 1664
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: GetVariable
-  span:
-    start: 1664
-    end: 1675
-    file: 0
-  raw: GetVariable
-- kind: Newline
-  span:
-    start: 1675
-    end: 1676
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Delete2
-  span:
-    start: 1676
-    end: 1683
-    file: 0
-  raw: Delete2
-- kind: Newline
-  span:
-    start: 1683
-    end: 1684
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Add2
-  span:
-    start: 1684
-    end: 1688
-    file: 0
-  raw: Add2
-- kind: Newline
-  span:
-    start: 1688
-    end: 1689
-    file: 0
-  raw: "\n"
-- kind:
-    ActionName: Trace
-  span:
-    start: 1689
-    end: 1694
-    file: 0
-  raw: Trace
-- kind: Newline
-  span:
-    start: 1694
-    end: 1695
+    start: 1557
+    end: 1558
     file: 0
   raw: "\n"
