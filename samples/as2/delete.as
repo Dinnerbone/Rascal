@@ -14,3 +14,6 @@ var obj = {num: 1, trace: trace};
 trace("delete obj.trace: " + (delete obj.trace)); // true
 var obj = {num: 1, trace: trace};
 trace("delete obj.trace(): " + (delete obj.trace())); // false
+
+delete obj.num;
+delete obj;

@@ -164,6 +164,15 @@ initializer:
     - Delete2
     - Add2
     - Trace
+    - Push:
+        - Constant: 1
+    - GetVariable
+    - Push:
+        - Constant: 0
+    - Delete
+    - Push:
+        - Constant: 1
+    - Delete2
   label_positions:
     loc0001: 44
     loc0000: 45
