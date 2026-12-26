@@ -1,0 +1,9261 @@
+---
+source: crates/rascal/src/internal/as2/lexer/tests.rs
+expression: tokens
+input_file: samples/as2/op_precedence/new.as
+---
+- kind:
+    Keyword: Function
+  span:
+    start: 0
+    end: 8
+    file: 0
+  raw: function
+- kind: Identifier
+  span:
+    start: 9
+    end: 10
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 10
+    end: 11
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 11
+    end: 12
+    file: 0
+  raw: a
+- kind: Comma
+  span:
+    start: 12
+    end: 13
+    file: 0
+  raw: ","
+- kind: Identifier
+  span:
+    start: 14
+    end: 15
+    file: 0
+  raw: b
+- kind: CloseParen
+  span:
+    start: 15
+    end: 16
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 17
+    end: 18
+    file: 0
+  raw: "{"
+- kind: Newline
+  span:
+    start: 18
+    end: 19
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 23
+    end: 28
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 28
+    end: 29
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 29
+    end: 45
+    file: 0
+  raw: "F called with "
+- kind:
+    Operator: Add
+  span:
+    start: 46
+    end: 47
+    file: 0
+  raw: +
+- kind: Identifier
+  span:
+    start: 48
+    end: 49
+    file: 0
+  raw: a
+- kind:
+    Operator: Add
+  span:
+    start: 50
+    end: 51
+    file: 0
+  raw: +
+- kind:
+    String: Double
+  span:
+    start: 52
+    end: 56
+    file: 0
+  raw: ", "
+- kind:
+    Operator: Add
+  span:
+    start: 57
+    end: 58
+    file: 0
+  raw: +
+- kind: Identifier
+  span:
+    start: 59
+    end: 60
+    file: 0
+  raw: b
+- kind:
+    Operator: Add
+  span:
+    start: 61
+    end: 62
+    file: 0
+  raw: +
+- kind:
+    String: Double
+  span:
+    start: 63
+    end: 75
+    file: 0
+  raw: ", this is "
+- kind:
+    Operator: Add
+  span:
+    start: 76
+    end: 77
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 78
+    end: 79
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 79
+    end: 83
+    file: 0
+  raw: this
+- kind:
+    Operator: Equal
+  span:
+    start: 84
+    end: 86
+    file: 0
+  raw: "=="
+- kind: Identifier
+  span:
+    start: 87
+    end: 92
+    file: 0
+  raw: _root
+- kind: Question
+  span:
+    start: 93
+    end: 94
+    file: 0
+  raw: "?"
+- kind:
+    String: Double
+  span:
+    start: 95
+    end: 102
+    file: 0
+  raw: _root
+- kind: Colon
+  span:
+    start: 103
+    end: 104
+    file: 0
+  raw: ":"
+- kind:
+    String: Double
+  span:
+    start: 105
+    end: 117
+    file: 0
+  raw: new object
+- kind: CloseParen
+  span:
+    start: 117
+    end: 118
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 118
+    end: 119
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 119
+    end: 120
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 120
+    end: 121
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 125
+    end: 129
+    file: 0
+  raw: this
+- kind: Period
+  span:
+    start: 129
+    end: 130
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 130
+    end: 134
+    file: 0
+  raw: prop
+- kind:
+    Operator: Assign
+  span:
+    start: 135
+    end: 136
+    file: 0
+  raw: "="
+- kind:
+    String: Double
+  span:
+    start: 137
+    end: 143
+    file: 0
+  raw: prop
+- kind: Semicolon
+  span:
+    start: 143
+    end: 144
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 144
+    end: 145
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 149
+    end: 153
+    file: 0
+  raw: this
+- kind: Period
+  span:
+    start: 153
+    end: 154
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 154
+    end: 157
+    file: 0
+  raw: arg
+- kind:
+    Operator: Assign
+  span:
+    start: 158
+    end: 159
+    file: 0
+  raw: "="
+- kind: Identifier
+  span:
+    start: 160
+    end: 161
+    file: 0
+  raw: a
+- kind: Semicolon
+  span:
+    start: 161
+    end: 162
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 162
+    end: 163
+    file: 0
+  raw: "\n"
+- kind: CloseBrace
+  span:
+    start: 163
+    end: 164
+    file: 0
+  raw: "}"
+- kind: Newline
+  span:
+    start: 164
+    end: 165
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 165
+    end: 166
+    file: 0
+  raw: F
+- kind: Period
+  span:
+    start: 166
+    end: 167
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 167
+    end: 176
+    file: 0
+  raw: prototype
+- kind: Period
+  span:
+    start: 176
+    end: 177
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 177
+    end: 182
+    file: 0
+  raw: proto
+- kind:
+    Operator: Assign
+  span:
+    start: 183
+    end: 184
+    file: 0
+  raw: "="
+- kind:
+    String: Double
+  span:
+    start: 185
+    end: 192
+    file: 0
+  raw: proto
+- kind: Semicolon
+  span:
+    start: 192
+    end: 193
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 193
+    end: 194
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 194
+    end: 195
+    file: 0
+  raw: F
+- kind: Period
+  span:
+    start: 195
+    end: 196
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 196
+    end: 205
+    file: 0
+  raw: prototype
+- kind: Period
+  span:
+    start: 205
+    end: 206
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 206
+    end: 213
+    file: 0
+  raw: getSelf
+- kind:
+    Operator: Assign
+  span:
+    start: 214
+    end: 215
+    file: 0
+  raw: "="
+- kind:
+    Keyword: Function
+  span:
+    start: 216
+    end: 224
+    file: 0
+  raw: function
+- kind: OpenParen
+  span:
+    start: 224
+    end: 225
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 225
+    end: 226
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 227
+    end: 228
+    file: 0
+  raw: "{"
+- kind:
+    Keyword: Return
+  span:
+    start: 229
+    end: 235
+    file: 0
+  raw: return
+- kind: Identifier
+  span:
+    start: 236
+    end: 240
+    file: 0
+  raw: this
+- kind: Semicolon
+  span:
+    start: 240
+    end: 241
+    file: 0
+  raw: ;
+- kind: CloseBrace
+  span:
+    start: 242
+    end: 243
+    file: 0
+  raw: "}"
+- kind: Semicolon
+  span:
+    start: 243
+    end: 244
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 244
+    end: 245
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 245
+    end: 246
+    file: 0
+  raw: F
+- kind: Period
+  span:
+    start: 246
+    end: 247
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 247
+    end: 256
+    file: 0
+  raw: prototype
+- kind: Period
+  span:
+    start: 256
+    end: 257
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 257
+    end: 263
+    file: 0
+  raw: method
+- kind:
+    Operator: Assign
+  span:
+    start: 264
+    end: 265
+    file: 0
+  raw: "="
+- kind:
+    Keyword: Function
+  span:
+    start: 266
+    end: 274
+    file: 0
+  raw: function
+- kind: OpenParen
+  span:
+    start: 274
+    end: 275
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 275
+    end: 276
+    file: 0
+  raw: x
+- kind: CloseParen
+  span:
+    start: 276
+    end: 277
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 278
+    end: 279
+    file: 0
+  raw: "{"
+- kind:
+    Keyword: Return
+  span:
+    start: 280
+    end: 286
+    file: 0
+  raw: return
+- kind:
+    String: Double
+  span:
+    start: 287
+    end: 296
+    file: 0
+  raw: method(
+- kind:
+    Operator: Add
+  span:
+    start: 297
+    end: 298
+    file: 0
+  raw: +
+- kind: Identifier
+  span:
+    start: 299
+    end: 300
+    file: 0
+  raw: x
+- kind:
+    Operator: Add
+  span:
+    start: 301
+    end: 302
+    file: 0
+  raw: +
+- kind:
+    String: Double
+  span:
+    start: 303
+    end: 306
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 306
+    end: 307
+    file: 0
+  raw: ;
+- kind: CloseBrace
+  span:
+    start: 308
+    end: 309
+    file: 0
+  raw: "}"
+- kind: Semicolon
+  span:
+    start: 309
+    end: 310
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 310
+    end: 311
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 311
+    end: 312
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: Var
+  span:
+    start: 312
+    end: 315
+    file: 0
+  raw: var
+- kind: Identifier
+  span:
+    start: 316
+    end: 318
+    file: 0
+  raw: ns
+- kind:
+    Operator: Assign
+  span:
+    start: 319
+    end: 320
+    file: 0
+  raw: "="
+- kind: OpenBrace
+  span:
+    start: 321
+    end: 322
+    file: 0
+  raw: "{"
+- kind: CloseBrace
+  span:
+    start: 322
+    end: 323
+    file: 0
+  raw: "}"
+- kind: Semicolon
+  span:
+    start: 323
+    end: 324
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 324
+    end: 325
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 325
+    end: 327
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 327
+    end: 328
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 328
+    end: 329
+    file: 0
+  raw: G
+- kind:
+    Operator: Assign
+  span:
+    start: 330
+    end: 331
+    file: 0
+  raw: "="
+- kind: Identifier
+  span:
+    start: 332
+    end: 333
+    file: 0
+  raw: F
+- kind: Semicolon
+  span:
+    start: 333
+    end: 334
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 334
+    end: 335
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 335
+    end: 337
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 337
+    end: 338
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 338
+    end: 343
+    file: 0
+  raw: inner
+- kind:
+    Operator: Assign
+  span:
+    start: 344
+    end: 345
+    file: 0
+  raw: "="
+- kind: OpenBrace
+  span:
+    start: 346
+    end: 347
+    file: 0
+  raw: "{"
+- kind: CloseBrace
+  span:
+    start: 347
+    end: 348
+    file: 0
+  raw: "}"
+- kind: Semicolon
+  span:
+    start: 348
+    end: 349
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 349
+    end: 350
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 350
+    end: 352
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 352
+    end: 353
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 353
+    end: 358
+    file: 0
+  raw: inner
+- kind: Period
+  span:
+    start: 358
+    end: 359
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 359
+    end: 360
+    file: 0
+  raw: H
+- kind:
+    Operator: Assign
+  span:
+    start: 361
+    end: 362
+    file: 0
+  raw: "="
+- kind: Identifier
+  span:
+    start: 363
+    end: 364
+    file: 0
+  raw: F
+- kind: Semicolon
+  span:
+    start: 364
+    end: 365
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 365
+    end: 366
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: Var
+  span:
+    start: 366
+    end: 369
+    file: 0
+  raw: var
+- kind: Identifier
+  span:
+    start: 370
+    end: 375
+    file: 0
+  raw: ctors
+- kind:
+    Operator: Assign
+  span:
+    start: 376
+    end: 377
+    file: 0
+  raw: "="
+- kind: OpenBracket
+  span:
+    start: 378
+    end: 379
+    file: 0
+  raw: "["
+- kind: Identifier
+  span:
+    start: 379
+    end: 380
+    file: 0
+  raw: F
+- kind: CloseBracket
+  span:
+    start: 380
+    end: 381
+    file: 0
+  raw: "]"
+- kind: Semicolon
+  span:
+    start: 381
+    end: 382
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 382
+    end: 383
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: Function
+  span:
+    start: 383
+    end: 391
+    file: 0
+  raw: function
+- kind: Identifier
+  span:
+    start: 392
+    end: 399
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 399
+    end: 400
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 400
+    end: 401
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 402
+    end: 403
+    file: 0
+  raw: "{"
+- kind: Newline
+  span:
+    start: 403
+    end: 404
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 408
+    end: 413
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 413
+    end: 414
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 414
+    end: 440
+    file: 0
+  raw: "getCtor called, this is "
+- kind:
+    Operator: Add
+  span:
+    start: 441
+    end: 442
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 443
+    end: 444
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 444
+    end: 448
+    file: 0
+  raw: this
+- kind:
+    Operator: Equal
+  span:
+    start: 449
+    end: 451
+    file: 0
+  raw: "=="
+- kind: Identifier
+  span:
+    start: 452
+    end: 457
+    file: 0
+  raw: _root
+- kind: Question
+  span:
+    start: 458
+    end: 459
+    file: 0
+  raw: "?"
+- kind:
+    String: Double
+  span:
+    start: 460
+    end: 467
+    file: 0
+  raw: _root
+- kind: Colon
+  span:
+    start: 468
+    end: 469
+    file: 0
+  raw: ":"
+- kind:
+    String: Double
+  span:
+    start: 470
+    end: 482
+    file: 0
+  raw: new object
+- kind: CloseParen
+  span:
+    start: 482
+    end: 483
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 483
+    end: 484
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 484
+    end: 485
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 485
+    end: 486
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: Return
+  span:
+    start: 490
+    end: 496
+    file: 0
+  raw: return
+- kind: Identifier
+  span:
+    start: 497
+    end: 498
+    file: 0
+  raw: F
+- kind: Semicolon
+  span:
+    start: 498
+    end: 499
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 499
+    end: 500
+    file: 0
+  raw: "\n"
+- kind: CloseBrace
+  span:
+    start: 500
+    end: 501
+    file: 0
+  raw: "}"
+- kind: Newline
+  span:
+    start: 501
+    end: 502
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 502
+    end: 503
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 512
+    end: 517
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 517
+    end: 518
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 518
+    end: 523
+    file: 0
+  raw: "1: "
+- kind:
+    Operator: Add
+  span:
+    start: 524
+    end: 525
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 526
+    end: 529
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 530
+    end: 531
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 531
+    end: 532
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 532
+    end: 533
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 533
+    end: 534
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 534
+    end: 539
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 539
+    end: 540
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 540
+    end: 541
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 572
+    end: 577
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 577
+    end: 578
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 578
+    end: 583
+    file: 0
+  raw: "2: "
+- kind:
+    Operator: Add
+  span:
+    start: 584
+    end: 585
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 586
+    end: 587
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 587
+    end: 590
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 591
+    end: 592
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 592
+    end: 593
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 593
+    end: 594
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 594
+    end: 595
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 595
+    end: 596
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 596
+    end: 601
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 601
+    end: 602
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 602
+    end: 603
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 603
+    end: 604
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 604
+    end: 609
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 609
+    end: 610
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 610
+    end: 615
+    file: 0
+  raw: "3: "
+- kind:
+    Operator: Add
+  span:
+    start: 616
+    end: 617
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 618
+    end: 621
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 622
+    end: 623
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 623
+    end: 624
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 624
+    end: 625
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 625
+    end: 626
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 626
+    end: 630
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 630
+    end: 631
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 631
+    end: 632
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 632
+    end: 633
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 633
+    end: 638
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 638
+    end: 639
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 639
+    end: 644
+    file: 0
+  raw: "4: "
+- kind:
+    Operator: Add
+  span:
+    start: 645
+    end: 646
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 647
+    end: 650
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 651
+    end: 652
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 652
+    end: 653
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 653
+    end: 654
+    file: 0
+  raw: )
+- kind: OpenBracket
+  span:
+    start: 654
+    end: 655
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 655
+    end: 662
+    file: 0
+  raw: proto
+- kind: CloseBracket
+  span:
+    start: 662
+    end: 663
+    file: 0
+  raw: "]"
+- kind: CloseParen
+  span:
+    start: 663
+    end: 664
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 664
+    end: 665
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 665
+    end: 666
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 666
+    end: 671
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 671
+    end: 672
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 672
+    end: 677
+    file: 0
+  raw: "5: "
+- kind:
+    Operator: Add
+  span:
+    start: 678
+    end: 679
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 680
+    end: 683
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 684
+    end: 685
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 685
+    end: 686
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 686
+    end: 687
+    file: 0
+  raw: )
+- kind: OpenBracket
+  span:
+    start: 687
+    end: 688
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 688
+    end: 692
+    file: 0
+  raw: pr
+- kind:
+    Operator: Add
+  span:
+    start: 693
+    end: 694
+    file: 0
+  raw: +
+- kind:
+    String: Double
+  span:
+    start: 695
+    end: 700
+    file: 0
+  raw: oto
+- kind: CloseBracket
+  span:
+    start: 700
+    end: 701
+    file: 0
+  raw: "]"
+- kind: CloseParen
+  span:
+    start: 701
+    end: 702
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 702
+    end: 703
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 703
+    end: 704
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 704
+    end: 709
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 709
+    end: 710
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 710
+    end: 715
+    file: 0
+  raw: "6: "
+- kind:
+    Operator: Add
+  span:
+    start: 716
+    end: 717
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 718
+    end: 724
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 725
+    end: 728
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 729
+    end: 730
+    file: 0
+  raw: F
+- kind: CloseParen
+  span:
+    start: 730
+    end: 731
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 731
+    end: 732
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 765
+    end: 770
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 770
+    end: 771
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 771
+    end: 776
+    file: 0
+  raw: "7: "
+- kind:
+    Operator: Add
+  span:
+    start: 777
+    end: 778
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 779
+    end: 780
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 780
+    end: 783
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 784
+    end: 785
+    file: 0
+  raw: F
+- kind: CloseParen
+  span:
+    start: 785
+    end: 786
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 786
+    end: 787
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 787
+    end: 792
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 792
+    end: 793
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 793
+    end: 794
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 794
+    end: 795
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 795
+    end: 796
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 809
+    end: 814
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 814
+    end: 815
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 815
+    end: 820
+    file: 0
+  raw: "8: "
+- kind:
+    Operator: Add
+  span:
+    start: 821
+    end: 822
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 823
+    end: 826
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 827
+    end: 828
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 828
+    end: 829
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 829
+    end: 830
+    file: 0
+  raw: "1"
+- kind: Comma
+  span:
+    start: 830
+    end: 831
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 832
+    end: 833
+    file: 0
+  raw: "2"
+- kind: CloseParen
+  span:
+    start: 833
+    end: 834
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 834
+    end: 835
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 835
+    end: 838
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 838
+    end: 839
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 839
+    end: 840
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 840
+    end: 841
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 841
+    end: 846
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 846
+    end: 847
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 847
+    end: 852
+    file: 0
+  raw: "9: "
+- kind:
+    Operator: Add
+  span:
+    start: 853
+    end: 854
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 855
+    end: 858
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 859
+    end: 860
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 860
+    end: 861
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 861
+    end: 864
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 865
+    end: 866
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 866
+    end: 867
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 867
+    end: 868
+    file: 0
+  raw: "3"
+- kind: CloseParen
+  span:
+    start: 868
+    end: 869
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 869
+    end: 870
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 870
+    end: 873
+    file: 0
+  raw: arg
+- kind: Comma
+  span:
+    start: 873
+    end: 874
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 875
+    end: 876
+    file: 0
+  raw: "4"
+- kind: CloseParen
+  span:
+    start: 876
+    end: 877
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 877
+    end: 878
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 878
+    end: 881
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 881
+    end: 882
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 882
+    end: 883
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 883
+    end: 884
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 884
+    end: 889
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 889
+    end: 890
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 890
+    end: 896
+    file: 0
+  raw: "10: "
+- kind:
+    Operator: Add
+  span:
+    start: 897
+    end: 898
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 899
+    end: 902
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 903
+    end: 904
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 904
+    end: 905
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 905
+    end: 908
+    file: 0
+  raw: a
+- kind:
+    Operator: Add
+  span:
+    start: 909
+    end: 910
+    file: 0
+  raw: +
+- kind:
+    String: Double
+  span:
+    start: 911
+    end: 914
+    file: 0
+  raw: b
+- kind: CloseParen
+  span:
+    start: 914
+    end: 915
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 915
+    end: 916
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 916
+    end: 919
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 919
+    end: 920
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 920
+    end: 921
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 921
+    end: 922
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 922
+    end: 923
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 953
+    end: 958
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 958
+    end: 959
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 959
+    end: 965
+    file: 0
+  raw: "11: "
+- kind:
+    Operator: Add
+  span:
+    start: 966
+    end: 967
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 968
+    end: 971
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 972
+    end: 973
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 973
+    end: 974
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 974
+    end: 975
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 975
+    end: 976
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 976
+    end: 982
+    file: 0
+  raw: method
+- kind: OpenParen
+  span:
+    start: 982
+    end: 983
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 983
+    end: 984
+    file: 0
+  raw: "5"
+- kind: CloseParen
+  span:
+    start: 984
+    end: 985
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 985
+    end: 986
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 986
+    end: 987
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 987
+    end: 988
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 988
+    end: 993
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 993
+    end: 994
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 994
+    end: 1000
+    file: 0
+  raw: "12: "
+- kind:
+    Operator: Add
+  span:
+    start: 1001
+    end: 1002
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1003
+    end: 1006
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1007
+    end: 1008
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1008
+    end: 1009
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1009
+    end: 1010
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1010
+    end: 1011
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1011
+    end: 1018
+    file: 0
+  raw: getSelf
+- kind: OpenParen
+  span:
+    start: 1018
+    end: 1019
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1019
+    end: 1020
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1020
+    end: 1021
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1021
+    end: 1025
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 1025
+    end: 1026
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1026
+    end: 1027
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1027
+    end: 1028
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1028
+    end: 1033
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1033
+    end: 1034
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1034
+    end: 1040
+    file: 0
+  raw: "13: "
+- kind:
+    Operator: Add
+  span:
+    start: 1041
+    end: 1042
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1043
+    end: 1046
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1047
+    end: 1048
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1048
+    end: 1049
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1049
+    end: 1050
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1050
+    end: 1051
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1051
+    end: 1056
+    file: 0
+  raw: proto
+- kind: Period
+  span:
+    start: 1056
+    end: 1057
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1057
+    end: 1063
+    file: 0
+  raw: length
+- kind: CloseParen
+  span:
+    start: 1063
+    end: 1064
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1064
+    end: 1065
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1065
+    end: 1066
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1066
+    end: 1071
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1071
+    end: 1072
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1072
+    end: 1078
+    file: 0
+  raw: "14: "
+- kind:
+    Operator: Add
+  span:
+    start: 1079
+    end: 1080
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1081
+    end: 1084
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1085
+    end: 1086
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1086
+    end: 1087
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1087
+    end: 1088
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1088
+    end: 1089
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1089
+    end: 1094
+    file: 0
+  raw: proto
+- kind: Period
+  span:
+    start: 1094
+    end: 1095
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1095
+    end: 1106
+    file: 0
+  raw: toUpperCase
+- kind: OpenParen
+  span:
+    start: 1106
+    end: 1107
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1107
+    end: 1108
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 1108
+    end: 1109
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1109
+    end: 1110
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1110
+    end: 1111
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1111
+    end: 1116
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1116
+    end: 1117
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1117
+    end: 1123
+    file: 0
+  raw: "15: "
+- kind:
+    Operator: Add
+  span:
+    start: 1124
+    end: 1125
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1126
+    end: 1129
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1130
+    end: 1131
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1131
+    end: 1132
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1132
+    end: 1133
+    file: 0
+  raw: )
+- kind: OpenBracket
+  span:
+    start: 1133
+    end: 1134
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 1134
+    end: 1143
+    file: 0
+  raw: getSelf
+- kind: CloseBracket
+  span:
+    start: 1143
+    end: 1144
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 1144
+    end: 1145
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1145
+    end: 1146
+    file: 0
+  raw: )
+- kind: OpenBracket
+  span:
+    start: 1146
+    end: 1147
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 1147
+    end: 1153
+    file: 0
+  raw: prop
+- kind: CloseBracket
+  span:
+    start: 1153
+    end: 1154
+    file: 0
+  raw: "]"
+- kind: CloseParen
+  span:
+    start: 1154
+    end: 1155
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1155
+    end: 1156
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1156
+    end: 1157
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 1157
+    end: 1158
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1199
+    end: 1204
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1204
+    end: 1205
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1205
+    end: 1211
+    file: 0
+  raw: "16: "
+- kind:
+    Operator: Add
+  span:
+    start: 1212
+    end: 1213
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1214
+    end: 1217
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1218
+    end: 1220
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 1220
+    end: 1221
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1221
+    end: 1222
+    file: 0
+  raw: G
+- kind: OpenParen
+  span:
+    start: 1222
+    end: 1223
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1223
+    end: 1224
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1224
+    end: 1225
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1225
+    end: 1230
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1230
+    end: 1231
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1231
+    end: 1232
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 1262
+    end: 1267
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1267
+    end: 1268
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1268
+    end: 1274
+    file: 0
+  raw: "17: "
+- kind:
+    Operator: Add
+  span:
+    start: 1275
+    end: 1276
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1277
+    end: 1280
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1281
+    end: 1283
+    file: 0
+  raw: ns
+- kind: OpenBracket
+  span:
+    start: 1283
+    end: 1284
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 1284
+    end: 1287
+    file: 0
+  raw: G
+- kind: CloseBracket
+  span:
+    start: 1287
+    end: 1288
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 1288
+    end: 1289
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1289
+    end: 1290
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1290
+    end: 1291
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1291
+    end: 1296
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1296
+    end: 1297
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1297
+    end: 1298
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1298
+    end: 1299
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1299
+    end: 1304
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1304
+    end: 1305
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1305
+    end: 1311
+    file: 0
+  raw: "18: "
+- kind:
+    Operator: Add
+  span:
+    start: 1312
+    end: 1313
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1314
+    end: 1317
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1318
+    end: 1320
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 1320
+    end: 1321
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1321
+    end: 1326
+    file: 0
+  raw: inner
+- kind: Period
+  span:
+    start: 1326
+    end: 1327
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1327
+    end: 1328
+    file: 0
+  raw: H
+- kind: OpenParen
+  span:
+    start: 1328
+    end: 1329
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 1329
+    end: 1330
+    file: 0
+  raw: "6"
+- kind: CloseParen
+  span:
+    start: 1330
+    end: 1331
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1331
+    end: 1332
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1332
+    end: 1335
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 1335
+    end: 1336
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1336
+    end: 1337
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1337
+    end: 1338
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1338
+    end: 1343
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1343
+    end: 1344
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1344
+    end: 1350
+    file: 0
+  raw: "19: "
+- kind:
+    Operator: Add
+  span:
+    start: 1351
+    end: 1352
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1353
+    end: 1356
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1357
+    end: 1362
+    file: 0
+  raw: ctors
+- kind: OpenBracket
+  span:
+    start: 1362
+    end: 1363
+    file: 0
+  raw: "["
+- kind: Integer
+  span:
+    start: 1363
+    end: 1364
+    file: 0
+  raw: "0"
+- kind: CloseBracket
+  span:
+    start: 1364
+    end: 1365
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 1365
+    end: 1366
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1366
+    end: 1367
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1367
+    end: 1368
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1368
+    end: 1372
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 1372
+    end: 1373
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1373
+    end: 1374
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1374
+    end: 1375
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1375
+    end: 1380
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1380
+    end: 1381
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1381
+    end: 1387
+    file: 0
+  raw: "20: "
+- kind:
+    Operator: Add
+  span:
+    start: 1388
+    end: 1389
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1390
+    end: 1393
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1394
+    end: 1399
+    file: 0
+  raw: _root
+- kind: Period
+  span:
+    start: 1399
+    end: 1400
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1400
+    end: 1401
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1401
+    end: 1402
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1402
+    end: 1403
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1403
+    end: 1404
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1404
+    end: 1408
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 1408
+    end: 1409
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1409
+    end: 1410
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1410
+    end: 1411
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1411
+    end: 1416
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1416
+    end: 1417
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1417
+    end: 1423
+    file: 0
+  raw: "21: "
+- kind:
+    Operator: Add
+  span:
+    start: 1424
+    end: 1425
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1426
+    end: 1429
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1430
+    end: 1434
+    file: 0
+  raw: this
+- kind: Period
+  span:
+    start: 1434
+    end: 1435
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1435
+    end: 1436
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1436
+    end: 1437
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1437
+    end: 1438
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1438
+    end: 1439
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1439
+    end: 1443
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 1443
+    end: 1444
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1444
+    end: 1445
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1445
+    end: 1446
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1446
+    end: 1451
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1451
+    end: 1452
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1452
+    end: 1458
+    file: 0
+  raw: "22: "
+- kind:
+    Operator: Add
+  span:
+    start: 1459
+    end: 1460
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 1461
+    end: 1462
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 1462
+    end: 1465
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1466
+    end: 1468
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 1468
+    end: 1469
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1469
+    end: 1470
+    file: 0
+  raw: G
+- kind: CloseParen
+  span:
+    start: 1470
+    end: 1471
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1471
+    end: 1472
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1472
+    end: 1477
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1477
+    end: 1478
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1478
+    end: 1479
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1479
+    end: 1480
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1480
+    end: 1485
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1485
+    end: 1486
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1486
+    end: 1492
+    file: 0
+  raw: "23: "
+- kind:
+    Operator: Add
+  span:
+    start: 1493
+    end: 1494
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1495
+    end: 1498
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1499
+    end: 1500
+    file: 0
+  raw: F
+- kind: Period
+  span:
+    start: 1500
+    end: 1501
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1501
+    end: 1510
+    file: 0
+  raw: prototype
+- kind: Period
+  span:
+    start: 1510
+    end: 1511
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1511
+    end: 1514
+    file: 0
+  raw: xxx
+- kind: OpenParen
+  span:
+    start: 1514
+    end: 1515
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1515
+    end: 1516
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1516
+    end: 1517
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1517
+    end: 1521
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 1521
+    end: 1522
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1522
+    end: 1523
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1523
+    end: 1524
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 1524
+    end: 1525
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1555
+    end: 1560
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1560
+    end: 1561
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1561
+    end: 1567
+    file: 0
+  raw: "24: "
+- kind:
+    Operator: Add
+  span:
+    start: 1568
+    end: 1569
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1570
+    end: 1573
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 1574
+    end: 1575
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 1575
+    end: 1576
+    file: 0
+  raw: F
+- kind: CloseParen
+  span:
+    start: 1576
+    end: 1577
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 1577
+    end: 1578
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1578
+    end: 1579
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1579
+    end: 1580
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1580
+    end: 1585
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1585
+    end: 1586
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1586
+    end: 1587
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1587
+    end: 1588
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1588
+    end: 1593
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1593
+    end: 1594
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1594
+    end: 1600
+    file: 0
+  raw: "25: "
+- kind:
+    Operator: Add
+  span:
+    start: 1601
+    end: 1602
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1603
+    end: 1606
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 1607
+    end: 1608
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 1608
+    end: 1610
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 1610
+    end: 1611
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1611
+    end: 1612
+    file: 0
+  raw: G
+- kind: CloseParen
+  span:
+    start: 1612
+    end: 1613
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 1613
+    end: 1614
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 1614
+    end: 1615
+    file: 0
+  raw: "7"
+- kind: CloseParen
+  span:
+    start: 1615
+    end: 1616
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1616
+    end: 1617
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1617
+    end: 1620
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 1620
+    end: 1621
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1621
+    end: 1622
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1622
+    end: 1623
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1623
+    end: 1628
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1628
+    end: 1629
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1629
+    end: 1635
+    file: 0
+  raw: "26: "
+- kind:
+    Operator: Add
+  span:
+    start: 1636
+    end: 1637
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1638
+    end: 1641
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 1642
+    end: 1643
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 1643
+    end: 1650
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 1650
+    end: 1651
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1651
+    end: 1652
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 1652
+    end: 1653
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 1653
+    end: 1654
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1654
+    end: 1655
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1655
+    end: 1656
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1656
+    end: 1661
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1661
+    end: 1662
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1662
+    end: 1663
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 1695
+    end: 1700
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1700
+    end: 1701
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1701
+    end: 1707
+    file: 0
+  raw: "27: "
+- kind:
+    Operator: Add
+  span:
+    start: 1708
+    end: 1709
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 1710
+    end: 1713
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 1714
+    end: 1715
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 1715
+    end: 1717
+    file: 0
+  raw: ns
+- kind: CloseParen
+  span:
+    start: 1717
+    end: 1718
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1718
+    end: 1719
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1719
+    end: 1720
+    file: 0
+  raw: G
+- kind: OpenParen
+  span:
+    start: 1720
+    end: 1721
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1721
+    end: 1722
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1722
+    end: 1723
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1723
+    end: 1728
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1728
+    end: 1729
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1729
+    end: 1730
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1744
+    end: 1745
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1769
+    end: 1774
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1774
+    end: 1775
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1775
+    end: 1781
+    file: 0
+  raw: "28: "
+- kind:
+    Operator: Add
+  span:
+    start: 1782
+    end: 1783
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 1784
+    end: 1790
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 1791
+    end: 1794
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1795
+    end: 1802
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 1802
+    end: 1803
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1803
+    end: 1804
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 1804
+    end: 1805
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1805
+    end: 1806
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 1806
+    end: 1807
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1807
+    end: 1808
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1837
+    end: 1838
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1862
+    end: 1867
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1867
+    end: 1868
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1868
+    end: 1874
+    file: 0
+  raw: "29: "
+- kind:
+    Operator: Add
+  span:
+    start: 1875
+    end: 1876
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 1877
+    end: 1878
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 1878
+    end: 1881
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1882
+    end: 1883
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1883
+    end: 1884
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1884
+    end: 1885
+    file: 0
+  raw: )
+- kind:
+    Keyword: InstanceOf
+  span:
+    start: 1886
+    end: 1896
+    file: 0
+  raw: instanceof
+- kind: Identifier
+  span:
+    start: 1897
+    end: 1898
+    file: 0
+  raw: F
+- kind: CloseParen
+  span:
+    start: 1898
+    end: 1899
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 1899
+    end: 1900
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1900
+    end: 1901
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1901
+    end: 1902
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1902
+    end: 1907
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1907
+    end: 1908
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1908
+    end: 1914
+    file: 0
+  raw: "30: "
+- kind:
+    Operator: Add
+  span:
+    start: 1915
+    end: 1916
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 1917
+    end: 1923
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 1924
+    end: 1927
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1928
+    end: 1929
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1929
+    end: 1930
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1930
+    end: 1931
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 1931
+    end: 1932
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 1932
+    end: 1937
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 1937
+    end: 1938
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1938
+    end: 1939
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 1971
+    end: 1976
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 1976
+    end: 1977
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 1977
+    end: 1983
+    file: 0
+  raw: "31: "
+- kind:
+    Operator: Add
+  span:
+    start: 1984
+    end: 1985
+    file: 0
+  raw: +
+- kind:
+    Operator: LogicalNot
+  span:
+    start: 1986
+    end: 1987
+    file: 0
+  raw: "!"
+- kind:
+    Keyword: New
+  span:
+    start: 1987
+    end: 1990
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 1991
+    end: 1992
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 1992
+    end: 1993
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 1993
+    end: 1994
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 1994
+    end: 1995
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 1995
+    end: 1996
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 1996
+    end: 1997
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 1997
+    end: 2002
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2002
+    end: 2003
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2003
+    end: 2009
+    file: 0
+  raw: "32: "
+- kind:
+    Operator: Add
+  span:
+    start: 2010
+    end: 2011
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 2012
+    end: 2013
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 2013
+    end: 2016
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2017
+    end: 2018
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2018
+    end: 2019
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2019
+    end: 2020
+    file: 0
+  raw: )
+- kind:
+    Operator: Equal
+  span:
+    start: 2021
+    end: 2023
+    file: 0
+  raw: "=="
+- kind: Identifier
+  span:
+    start: 2024
+    end: 2028
+    file: 0
+  raw: "null"
+- kind: CloseParen
+  span:
+    start: 2028
+    end: 2029
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 2029
+    end: 2030
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2030
+    end: 2031
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2031
+    end: 2032
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2032
+    end: 2037
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2037
+    end: 2038
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2038
+    end: 2044
+    file: 0
+  raw: "33: "
+- kind:
+    Operator: Add
+  span:
+    start: 2045
+    end: 2046
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 2047
+    end: 2048
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 2048
+    end: 2052
+    file: 0
+  raw: "true"
+- kind: Question
+  span:
+    start: 2053
+    end: 2054
+    file: 0
+  raw: "?"
+- kind:
+    Keyword: New
+  span:
+    start: 2055
+    end: 2058
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2059
+    end: 2060
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2060
+    end: 2061
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2061
+    end: 2062
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2062
+    end: 2063
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2063
+    end: 2067
+    file: 0
+  raw: prop
+- kind: Colon
+  span:
+    start: 2068
+    end: 2069
+    file: 0
+  raw: ":"
+- kind:
+    String: Double
+  span:
+    start: 2070
+    end: 2074
+    file: 0
+  raw: "no"
+- kind: CloseParen
+  span:
+    start: 2074
+    end: 2075
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 2075
+    end: 2076
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2076
+    end: 2077
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2077
+    end: 2078
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2078
+    end: 2083
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2083
+    end: 2084
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2084
+    end: 2090
+    file: 0
+  raw: "34: "
+- kind:
+    Operator: Add
+  span:
+    start: 2091
+    end: 2092
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2093
+    end: 2096
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2097
+    end: 2098
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2098
+    end: 2099
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2099
+    end: 2100
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2100
+    end: 2101
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2101
+    end: 2106
+    file: 0
+  raw: proto
+- kind:
+    Operator: Add
+  span:
+    start: 2107
+    end: 2108
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2109
+    end: 2112
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2113
+    end: 2114
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2114
+    end: 2115
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2115
+    end: 2116
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2116
+    end: 2117
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2117
+    end: 2121
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 2121
+    end: 2122
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2122
+    end: 2123
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2123
+    end: 2124
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2124
+    end: 2129
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2129
+    end: 2130
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2130
+    end: 2136
+    file: 0
+  raw: "35: "
+- kind:
+    Operator: Add
+  span:
+    start: 2137
+    end: 2138
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 2139
+    end: 2140
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 2140
+    end: 2143
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2144
+    end: 2145
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2145
+    end: 2146
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2146
+    end: 2147
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2147
+    end: 2148
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2148
+    end: 2159
+    file: 0
+  raw: constructor
+- kind:
+    Operator: Equal
+  span:
+    start: 2160
+    end: 2162
+    file: 0
+  raw: "=="
+- kind: Identifier
+  span:
+    start: 2163
+    end: 2164
+    file: 0
+  raw: F
+- kind: CloseParen
+  span:
+    start: 2164
+    end: 2165
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 2165
+    end: 2166
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2166
+    end: 2167
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2167
+    end: 2168
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 2168
+    end: 2169
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: New
+  span:
+    start: 2209
+    end: 2212
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2213
+    end: 2214
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2214
+    end: 2215
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2215
+    end: 2216
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2216
+    end: 2217
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2217
+    end: 2221
+    file: 0
+  raw: prop
+- kind:
+    Operator: Assign
+  span:
+    start: 2222
+    end: 2223
+    file: 0
+  raw: "="
+- kind:
+    String: Double
+  span:
+    start: 2224
+    end: 2234
+    file: 0
+  raw: assigned
+- kind: Semicolon
+  span:
+    start: 2234
+    end: 2235
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 2277
+    end: 2282
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2282
+    end: 2283
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2283
+    end: 2289
+    file: 0
+  raw: "36: "
+- kind:
+    Operator: Add
+  span:
+    start: 2290
+    end: 2291
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2292
+    end: 2295
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2296
+    end: 2297
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2297
+    end: 2298
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2298
+    end: 2299
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2299
+    end: 2300
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2300
+    end: 2303
+    file: 0
+  raw: arg
+- kind:
+    Operator: Increment
+  span:
+    start: 2303
+    end: 2305
+    file: 0
+  raw: ++
+- kind: CloseParen
+  span:
+    start: 2305
+    end: 2306
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2306
+    end: 2307
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 2326
+    end: 2331
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2331
+    end: 2332
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2332
+    end: 2338
+    file: 0
+  raw: "37: "
+- kind:
+    Operator: Add
+  span:
+    start: 2339
+    end: 2340
+    file: 0
+  raw: +
+- kind:
+    Keyword: Delete
+  span:
+    start: 2341
+    end: 2347
+    file: 0
+  raw: delete
+- kind:
+    Keyword: New
+  span:
+    start: 2348
+    end: 2351
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2352
+    end: 2353
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2353
+    end: 2354
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2354
+    end: 2355
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2355
+    end: 2356
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2356
+    end: 2360
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 2360
+    end: 2361
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2361
+    end: 2362
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2375
+    end: 2376
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2388
+    end: 2393
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2393
+    end: 2394
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2394
+    end: 2400
+    file: 0
+  raw: "38: "
+- kind:
+    Operator: Add
+  span:
+    start: 2401
+    end: 2402
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2403
+    end: 2406
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2407
+    end: 2412
+    file: 0
+  raw: Array
+- kind: OpenParen
+  span:
+    start: 2412
+    end: 2413
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 2413
+    end: 2414
+    file: 0
+  raw: "3"
+- kind: CloseParen
+  span:
+    start: 2414
+    end: 2415
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2415
+    end: 2416
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2416
+    end: 2422
+    file: 0
+  raw: length
+- kind: CloseParen
+  span:
+    start: 2422
+    end: 2423
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2423
+    end: 2424
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2424
+    end: 2425
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2425
+    end: 2430
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2430
+    end: 2431
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2431
+    end: 2437
+    file: 0
+  raw: "39: "
+- kind:
+    Operator: Add
+  span:
+    start: 2438
+    end: 2439
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2440
+    end: 2443
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2444
+    end: 2449
+    file: 0
+  raw: Array
+- kind: OpenParen
+  span:
+    start: 2449
+    end: 2450
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 2450
+    end: 2451
+    file: 0
+  raw: "1"
+- kind: Comma
+  span:
+    start: 2451
+    end: 2452
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 2453
+    end: 2454
+    file: 0
+  raw: "2"
+- kind: Comma
+  span:
+    start: 2454
+    end: 2455
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 2456
+    end: 2457
+    file: 0
+  raw: "3"
+- kind: CloseParen
+  span:
+    start: 2457
+    end: 2458
+    file: 0
+  raw: )
+- kind: OpenBracket
+  span:
+    start: 2458
+    end: 2459
+    file: 0
+  raw: "["
+- kind: Integer
+  span:
+    start: 2459
+    end: 2460
+    file: 0
+  raw: "1"
+- kind: CloseBracket
+  span:
+    start: 2460
+    end: 2461
+    file: 0
+  raw: "]"
+- kind: CloseParen
+  span:
+    start: 2461
+    end: 2462
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2462
+    end: 2463
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2463
+    end: 2464
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2464
+    end: 2469
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2469
+    end: 2470
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2470
+    end: 2476
+    file: 0
+  raw: "40: "
+- kind:
+    Operator: Add
+  span:
+    start: 2477
+    end: 2478
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2479
+    end: 2482
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2483
+    end: 2489
+    file: 0
+  raw: String
+- kind: OpenParen
+  span:
+    start: 2489
+    end: 2490
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2490
+    end: 2495
+    file: 0
+  raw: abc
+- kind: CloseParen
+  span:
+    start: 2495
+    end: 2496
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2496
+    end: 2497
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2497
+    end: 2503
+    file: 0
+  raw: length
+- kind: CloseParen
+  span:
+    start: 2503
+    end: 2504
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2504
+    end: 2505
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2505
+    end: 2506
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2506
+    end: 2511
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2511
+    end: 2512
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2512
+    end: 2518
+    file: 0
+  raw: "41: "
+- kind:
+    Operator: Add
+  span:
+    start: 2519
+    end: 2520
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2521
+    end: 2524
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2525
+    end: 2531
+    file: 0
+  raw: Object
+- kind: OpenParen
+  span:
+    start: 2531
+    end: 2532
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2532
+    end: 2533
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2533
+    end: 2534
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2534
+    end: 2542
+    file: 0
+  raw: toString
+- kind: OpenParen
+  span:
+    start: 2542
+    end: 2543
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2543
+    end: 2544
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 2544
+    end: 2545
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2545
+    end: 2546
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2546
+    end: 2547
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2547
+    end: 2552
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2552
+    end: 2553
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2553
+    end: 2559
+    file: 0
+  raw: "42: "
+- kind:
+    Operator: Add
+  span:
+    start: 2560
+    end: 2561
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 2562
+    end: 2568
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 2569
+    end: 2572
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2573
+    end: 2577
+    file: 0
+  raw: Date
+- kind: OpenParen
+  span:
+    start: 2577
+    end: 2578
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2578
+    end: 2579
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2579
+    end: 2580
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2580
+    end: 2591
+    file: 0
+  raw: getFullYear
+- kind: OpenParen
+  span:
+    start: 2591
+    end: 2592
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2592
+    end: 2593
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 2593
+    end: 2594
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2594
+    end: 2595
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2595
+    end: 2596
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 2596
+    end: 2597
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2609
+    end: 2614
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2614
+    end: 2615
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2615
+    end: 2621
+    file: 0
+  raw: "43: "
+- kind:
+    Operator: Add
+  span:
+    start: 2622
+    end: 2623
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2624
+    end: 2627
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2628
+    end: 2629
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2629
+    end: 2630
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2630
+    end: 2631
+    file: 0
+  raw: )
+- kind: Newline
+  span:
+    start: 2631
+    end: 2632
+    file: 0
+  raw: "\n"
+- kind: Period
+  span:
+    start: 2636
+    end: 2637
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2637
+    end: 2642
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 2642
+    end: 2643
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2643
+    end: 2644
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2644
+    end: 2645
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2645
+    end: 2650
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2650
+    end: 2651
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2651
+    end: 2657
+    file: 0
+  raw: "44: "
+- kind:
+    Operator: Add
+  span:
+    start: 2658
+    end: 2659
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2660
+    end: 2663
+    file: 0
+  raw: new
+- kind: Newline
+  span:
+    start: 2663
+    end: 2664
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2668
+    end: 2669
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2669
+    end: 2670
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2670
+    end: 2671
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2671
+    end: 2672
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2672
+    end: 2676
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 2676
+    end: 2677
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2677
+    end: 2678
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2678
+    end: 2679
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2679
+    end: 2684
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2684
+    end: 2685
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2685
+    end: 2691
+    file: 0
+  raw: "45: "
+- kind:
+    Operator: Add
+  span:
+    start: 2692
+    end: 2693
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2694
+    end: 2697
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2698
+    end: 2700
+    file: 0
+  raw: ns
+- kind: Newline
+  span:
+    start: 2700
+    end: 2701
+    file: 0
+  raw: "\n"
+- kind: Period
+  span:
+    start: 2705
+    end: 2706
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2706
+    end: 2707
+    file: 0
+  raw: G
+- kind: OpenParen
+  span:
+    start: 2707
+    end: 2708
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2708
+    end: 2709
+    file: 0
+  raw: )
+- kind: Newline
+  span:
+    start: 2709
+    end: 2710
+    file: 0
+  raw: "\n"
+- kind: Period
+  span:
+    start: 2714
+    end: 2715
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2715
+    end: 2720
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 2720
+    end: 2721
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2721
+    end: 2722
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2722
+    end: 2723
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 2723
+    end: 2724
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2738
+    end: 2743
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2743
+    end: 2744
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2744
+    end: 2750
+    file: 0
+  raw: "46: "
+- kind:
+    Operator: Add
+  span:
+    start: 2751
+    end: 2752
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 2753
+    end: 2759
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 2760
+    end: 2763
+    file: 0
+  raw: new
+- kind:
+    Keyword: New
+  span:
+    start: 2764
+    end: 2767
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2768
+    end: 2775
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 2775
+    end: 2776
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2776
+    end: 2777
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 2777
+    end: 2778
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2778
+    end: 2779
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 2809
+    end: 2814
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2814
+    end: 2815
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2815
+    end: 2821
+    file: 0
+  raw: "47: "
+- kind:
+    Operator: Add
+  span:
+    start: 2822
+    end: 2823
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2824
+    end: 2827
+    file: 0
+  raw: new
+- kind:
+    Keyword: New
+  span:
+    start: 2828
+    end: 2831
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2832
+    end: 2839
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 2839
+    end: 2840
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2840
+    end: 2841
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 2841
+    end: 2842
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2842
+    end: 2843
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2843
+    end: 2844
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2844
+    end: 2849
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 2849
+    end: 2850
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2850
+    end: 2851
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 2890
+    end: 2895
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2895
+    end: 2896
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2896
+    end: 2902
+    file: 0
+  raw: "48: "
+- kind:
+    Operator: Add
+  span:
+    start: 2903
+    end: 2904
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2905
+    end: 2908
+    file: 0
+  raw: new
+- kind:
+    Keyword: New
+  span:
+    start: 2909
+    end: 2912
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 2913
+    end: 2920
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 2920
+    end: 2921
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2921
+    end: 2922
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 2922
+    end: 2923
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 2923
+    end: 2925
+    file: 0
+  raw: "11"
+- kind: CloseParen
+  span:
+    start: 2925
+    end: 2926
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2926
+    end: 2927
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2927
+    end: 2930
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 2930
+    end: 2931
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2931
+    end: 2932
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 2932
+    end: 2933
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 2933
+    end: 2934
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 2957
+    end: 2962
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 2962
+    end: 2963
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 2963
+    end: 2969
+    file: 0
+  raw: "49: "
+- kind:
+    Operator: Add
+  span:
+    start: 2970
+    end: 2971
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 2972
+    end: 2975
+    file: 0
+  raw: new
+- kind:
+    String: Double
+  span:
+    start: 2976
+    end: 2979
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 2979
+    end: 2980
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 2980
+    end: 2981
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 2981
+    end: 2982
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 2982
+    end: 2986
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 2986
+    end: 2987
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 2987
+    end: 2988
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3036
+    end: 3037
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3078
+    end: 3083
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3083
+    end: 3084
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3084
+    end: 3090
+    file: 0
+  raw: "50: "
+- kind:
+    Operator: Add
+  span:
+    start: 3091
+    end: 3092
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3093
+    end: 3096
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3097
+    end: 3099
+    file: 0
+  raw: ns
+- kind: OpenBracket
+  span:
+    start: 3099
+    end: 3100
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 3100
+    end: 3107
+    file: 0
+  raw: inner
+- kind: CloseBracket
+  span:
+    start: 3107
+    end: 3108
+    file: 0
+  raw: "]"
+- kind: Period
+  span:
+    start: 3108
+    end: 3109
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3109
+    end: 3110
+    file: 0
+  raw: H
+- kind: OpenParen
+  span:
+    start: 3110
+    end: 3111
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3111
+    end: 3113
+    file: 0
+  raw: "12"
+- kind: CloseParen
+  span:
+    start: 3113
+    end: 3114
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3114
+    end: 3115
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3115
+    end: 3118
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3118
+    end: 3119
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3119
+    end: 3120
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3120
+    end: 3121
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3121
+    end: 3126
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3126
+    end: 3127
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3127
+    end: 3133
+    file: 0
+  raw: "51: "
+- kind:
+    Operator: Add
+  span:
+    start: 3134
+    end: 3135
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3136
+    end: 3139
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3140
+    end: 3142
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 3142
+    end: 3143
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3143
+    end: 3148
+    file: 0
+  raw: inner
+- kind: OpenBracket
+  span:
+    start: 3148
+    end: 3149
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 3149
+    end: 3152
+    file: 0
+  raw: H
+- kind: CloseBracket
+  span:
+    start: 3152
+    end: 3153
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 3153
+    end: 3154
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3154
+    end: 3156
+    file: 0
+  raw: "13"
+- kind: CloseParen
+  span:
+    start: 3156
+    end: 3157
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3157
+    end: 3158
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3158
+    end: 3161
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3161
+    end: 3162
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3162
+    end: 3163
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3163
+    end: 3164
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3164
+    end: 3169
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3169
+    end: 3170
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3170
+    end: 3176
+    file: 0
+  raw: "52: "
+- kind:
+    Operator: Add
+  span:
+    start: 3177
+    end: 3178
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 3179
+    end: 3185
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 3186
+    end: 3189
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3190
+    end: 3195
+    file: 0
+  raw: ctors
+- kind: OpenBracket
+  span:
+    start: 3195
+    end: 3196
+    file: 0
+  raw: "["
+- kind: Integer
+  span:
+    start: 3196
+    end: 3197
+    file: 0
+  raw: "0"
+- kind: CloseBracket
+  span:
+    start: 3197
+    end: 3198
+    file: 0
+  raw: "]"
+- kind: CloseParen
+  span:
+    start: 3198
+    end: 3199
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3199
+    end: 3200
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 3248
+    end: 3253
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3253
+    end: 3254
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3254
+    end: 3260
+    file: 0
+  raw: "53: "
+- kind:
+    Operator: Add
+  span:
+    start: 3261
+    end: 3262
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3263
+    end: 3266
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3267
+    end: 3269
+    file: 0
+  raw: ns
+- kind: Period
+  span:
+    start: 3269
+    end: 3270
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3270
+    end: 3275
+    file: 0
+  raw: inner
+- kind: Period
+  span:
+    start: 3275
+    end: 3276
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3276
+    end: 3277
+    file: 0
+  raw: H
+- kind: Period
+  span:
+    start: 3277
+    end: 3278
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3278
+    end: 3287
+    file: 0
+  raw: prototype
+- kind: Period
+  span:
+    start: 3287
+    end: 3288
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3288
+    end: 3299
+    file: 0
+  raw: constructor
+- kind: OpenParen
+  span:
+    start: 3299
+    end: 3300
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3300
+    end: 3302
+    file: 0
+  raw: "14"
+- kind: CloseParen
+  span:
+    start: 3302
+    end: 3303
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3303
+    end: 3304
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3304
+    end: 3307
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3307
+    end: 3308
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3308
+    end: 3309
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3309
+    end: 3310
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3310
+    end: 3315
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3315
+    end: 3316
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3316
+    end: 3322
+    file: 0
+  raw: "54: "
+- kind:
+    Operator: Add
+  span:
+    start: 3323
+    end: 3324
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3325
+    end: 3328
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3329
+    end: 3334
+    file: 0
+  raw: ctors
+- kind: OpenBracket
+  span:
+    start: 3334
+    end: 3335
+    file: 0
+  raw: "["
+- kind: Identifier
+  span:
+    start: 3335
+    end: 3340
+    file: 0
+  raw: ctors
+- kind: Period
+  span:
+    start: 3340
+    end: 3341
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3341
+    end: 3347
+    file: 0
+  raw: length
+- kind:
+    Operator: Sub
+  span:
+    start: 3348
+    end: 3349
+    file: 0
+  raw: "-"
+- kind: Integer
+  span:
+    start: 3350
+    end: 3351
+    file: 0
+  raw: "1"
+- kind: CloseBracket
+  span:
+    start: 3351
+    end: 3352
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 3352
+    end: 3353
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3353
+    end: 3355
+    file: 0
+  raw: "15"
+- kind: CloseParen
+  span:
+    start: 3355
+    end: 3356
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3356
+    end: 3357
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3357
+    end: 3360
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3360
+    end: 3361
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3361
+    end: 3362
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3362
+    end: 3363
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 3363
+    end: 3364
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3399
+    end: 3404
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3404
+    end: 3405
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3405
+    end: 3411
+    file: 0
+  raw: "55: "
+- kind:
+    Operator: Add
+  span:
+    start: 3412
+    end: 3413
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3414
+    end: 3417
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 3418
+    end: 3419
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 3419
+    end: 3421
+    file: 0
+  raw: ns
+- kind: OpenBracket
+  span:
+    start: 3421
+    end: 3422
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 3422
+    end: 3425
+    file: 0
+  raw: G
+- kind: CloseBracket
+  span:
+    start: 3425
+    end: 3426
+    file: 0
+  raw: "]"
+- kind: CloseParen
+  span:
+    start: 3426
+    end: 3427
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 3427
+    end: 3428
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3428
+    end: 3430
+    file: 0
+  raw: "16"
+- kind: CloseParen
+  span:
+    start: 3430
+    end: 3431
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3431
+    end: 3432
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3432
+    end: 3435
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3435
+    end: 3436
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3436
+    end: 3437
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3437
+    end: 3438
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3438
+    end: 3443
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3443
+    end: 3444
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3444
+    end: 3450
+    file: 0
+  raw: "56: "
+- kind:
+    Operator: Add
+  span:
+    start: 3451
+    end: 3452
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3453
+    end: 3456
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 3457
+    end: 3458
+    file: 0
+  raw: (
+- kind: OpenParen
+  span:
+    start: 3458
+    end: 3459
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 3459
+    end: 3466
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 3466
+    end: 3467
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3467
+    end: 3468
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 3468
+    end: 3469
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 3469
+    end: 3470
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 3470
+    end: 3471
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3471
+    end: 3472
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3472
+    end: 3473
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3473
+    end: 3478
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 3478
+    end: 3479
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3479
+    end: 3480
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3480
+    end: 3481
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3481
+    end: 3486
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3486
+    end: 3487
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3487
+    end: 3493
+    file: 0
+  raw: "57: "
+- kind:
+    Operator: Add
+  span:
+    start: 3494
+    end: 3495
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3496
+    end: 3499
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 3500
+    end: 3501
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 3501
+    end: 3504
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3505
+    end: 3506
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 3506
+    end: 3507
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3507
+    end: 3508
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3508
+    end: 3509
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3509
+    end: 3516
+    file: 0
+  raw: getSelf
+- kind: CloseParen
+  span:
+    start: 3516
+    end: 3517
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 3517
+    end: 3518
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3518
+    end: 3519
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3519
+    end: 3520
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3520
+    end: 3524
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 3524
+    end: 3525
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3525
+    end: 3526
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3575
+    end: 3576
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3603
+    end: 3608
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3608
+    end: 3609
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3609
+    end: 3615
+    file: 0
+  raw: "58: "
+- kind:
+    Operator: Add
+  span:
+    start: 3616
+    end: 3617
+    file: 0
+  raw: +
+- kind: Identifier
+  span:
+    start: 3618
+    end: 3625
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 3625
+    end: 3626
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3626
+    end: 3627
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 3627
+    end: 3628
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3628
+    end: 3630
+    file: 0
+  raw: "17"
+- kind: Comma
+  span:
+    start: 3630
+    end: 3631
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 3632
+    end: 3634
+    file: 0
+  raw: "18"
+- kind: CloseParen
+  span:
+    start: 3634
+    end: 3635
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 3635
+    end: 3636
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3636
+    end: 3637
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 3689
+    end: 3694
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3694
+    end: 3695
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3695
+    end: 3701
+    file: 0
+  raw: "59: "
+- kind:
+    Operator: Add
+  span:
+    start: 3702
+    end: 3703
+    file: 0
+  raw: +
+- kind: OpenParen
+  span:
+    start: 3704
+    end: 3705
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 3705
+    end: 3712
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 3712
+    end: 3713
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3713
+    end: 3714
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 3714
+    end: 3715
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 3715
+    end: 3716
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3716
+    end: 3718
+    file: 0
+  raw: "19"
+- kind: Comma
+  span:
+    start: 3718
+    end: 3719
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 3720
+    end: 3722
+    file: 0
+  raw: "20"
+- kind: CloseParen
+  span:
+    start: 3722
+    end: 3723
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 3723
+    end: 3724
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3724
+    end: 3725
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3725
+    end: 3726
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 3726
+    end: 3727
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3748
+    end: 3753
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3753
+    end: 3754
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3754
+    end: 3760
+    file: 0
+  raw: "60: "
+- kind:
+    Operator: Add
+  span:
+    start: 3761
+    end: 3762
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3763
+    end: 3766
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3767
+    end: 3768
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 3768
+    end: 3769
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 3769
+    end: 3776
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 3776
+    end: 3777
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 3777
+    end: 3778
+    file: 0
+  raw: )
+- kind: Comma
+  span:
+    start: 3778
+    end: 3779
+    file: 0
+  raw: ","
+- kind:
+    Keyword: New
+  span:
+    start: 3780
+    end: 3783
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3784
+    end: 3785
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 3785
+    end: 3786
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3786
+    end: 3788
+    file: 0
+  raw: "21"
+- kind: CloseParen
+  span:
+    start: 3788
+    end: 3789
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3789
+    end: 3790
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3790
+    end: 3793
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3793
+    end: 3794
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3794
+    end: 3795
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3795
+    end: 3798
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3798
+    end: 3799
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3799
+    end: 3800
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3800
+    end: 3801
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3801
+    end: 3806
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3806
+    end: 3807
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3807
+    end: 3813
+    file: 0
+  raw: "61: "
+- kind:
+    Operator: Add
+  span:
+    start: 3814
+    end: 3815
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3816
+    end: 3819
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3820
+    end: 3821
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 3821
+    end: 3822
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 3822
+    end: 3825
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3826
+    end: 3827
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 3827
+    end: 3828
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3828
+    end: 3830
+    file: 0
+  raw: "22"
+- kind: CloseParen
+  span:
+    start: 3830
+    end: 3831
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 3831
+    end: 3832
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3832
+    end: 3833
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3833
+    end: 3836
+    file: 0
+  raw: arg
+- kind: Period
+  span:
+    start: 3836
+    end: 3837
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3837
+    end: 3840
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3840
+    end: 3841
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3841
+    end: 3842
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3842
+    end: 3843
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3843
+    end: 3848
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3848
+    end: 3849
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3849
+    end: 3855
+    file: 0
+  raw: "62: "
+- kind:
+    Operator: Add
+  span:
+    start: 3856
+    end: 3857
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3858
+    end: 3861
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3862
+    end: 3863
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 3863
+    end: 3864
+    file: 0
+  raw: (
+- kind:
+    Keyword: New
+  span:
+    start: 3864
+    end: 3867
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3868
+    end: 3869
+    file: 0
+  raw: F
+- kind: CloseParen
+  span:
+    start: 3869
+    end: 3870
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3870
+    end: 3871
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3871
+    end: 3874
+    file: 0
+  raw: arg
+- kind: Period
+  span:
+    start: 3874
+    end: 3875
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3875
+    end: 3879
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 3879
+    end: 3880
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3880
+    end: 3881
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3881
+    end: 3882
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 3882
+    end: 3883
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3900
+    end: 3905
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3905
+    end: 3906
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3906
+    end: 3912
+    file: 0
+  raw: "63: "
+- kind:
+    Operator: Add
+  span:
+    start: 3913
+    end: 3914
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3915
+    end: 3918
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3919
+    end: 3920
+    file: 0
+  raw: F
+- kind: Newline
+  span:
+    start: 3920
+    end: 3921
+    file: 0
+  raw: "\n"
+- kind: OpenParen
+  span:
+    start: 3925
+    end: 3926
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3926
+    end: 3928
+    file: 0
+  raw: "23"
+- kind: CloseParen
+  span:
+    start: 3928
+    end: 3929
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3929
+    end: 3930
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3930
+    end: 3933
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3933
+    end: 3934
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3934
+    end: 3935
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3935
+    end: 3936
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3936
+    end: 3941
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3941
+    end: 3942
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3942
+    end: 3948
+    file: 0
+  raw: "64: "
+- kind:
+    Operator: Add
+  span:
+    start: 3949
+    end: 3950
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3951
+    end: 3954
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 3955
+    end: 3957
+    file: 0
+  raw: ns
+- kind: Newline
+  span:
+    start: 3957
+    end: 3958
+    file: 0
+  raw: "\n"
+- kind: OpenBracket
+  span:
+    start: 3962
+    end: 3963
+    file: 0
+  raw: "["
+- kind:
+    String: Double
+  span:
+    start: 3963
+    end: 3966
+    file: 0
+  raw: G
+- kind: CloseBracket
+  span:
+    start: 3966
+    end: 3967
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 3967
+    end: 3968
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 3968
+    end: 3970
+    file: 0
+  raw: "24"
+- kind: CloseParen
+  span:
+    start: 3970
+    end: 3971
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 3971
+    end: 3972
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 3972
+    end: 3975
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 3975
+    end: 3976
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 3976
+    end: 3977
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 3977
+    end: 3978
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 3978
+    end: 3983
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 3983
+    end: 3984
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 3984
+    end: 3990
+    file: 0
+  raw: "65: "
+- kind:
+    Operator: Add
+  span:
+    start: 3991
+    end: 3992
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 3993
+    end: 3996
+    file: 0
+  raw: new
+- kind:
+    Keyword: New
+  span:
+    start: 3997
+    end: 4000
+    file: 0
+  raw: new
+- kind: Newline
+  span:
+    start: 4000
+    end: 4001
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4005
+    end: 4012
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 4012
+    end: 4013
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4013
+    end: 4014
+    file: 0
+  raw: )
+- kind: OpenParen
+  span:
+    start: 4014
+    end: 4015
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4015
+    end: 4016
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4016
+    end: 4017
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4017
+    end: 4021
+    file: 0
+  raw: prop
+- kind: CloseParen
+  span:
+    start: 4021
+    end: 4022
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4022
+    end: 4023
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4023
+    end: 4024
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4024
+    end: 4029
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4029
+    end: 4030
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4030
+    end: 4036
+    file: 0
+  raw: "66: "
+- kind:
+    Operator: Add
+  span:
+    start: 4037
+    end: 4038
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 4039
+    end: 4042
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 4043
+    end: 4044
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4044
+    end: 4051
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 4051
+    end: 4052
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4052
+    end: 4053
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4053
+    end: 4054
+    file: 0
+  raw: )
+- kind: Newline
+  span:
+    start: 4054
+    end: 4055
+    file: 0
+  raw: "\n"
+- kind: OpenParen
+  span:
+    start: 4059
+    end: 4060
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4060
+    end: 4061
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4061
+    end: 4062
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4062
+    end: 4067
+    file: 0
+  raw: proto
+- kind: CloseParen
+  span:
+    start: 4067
+    end: 4068
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4068
+    end: 4069
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4069
+    end: 4070
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 4070
+    end: 4071
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4103
+    end: 4108
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4108
+    end: 4109
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4109
+    end: 4115
+    file: 0
+  raw: "67: "
+- kind:
+    Operator: Add
+  span:
+    start: 4116
+    end: 4117
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4118
+    end: 4124
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4125
+    end: 4128
+    file: 0
+  raw: new
+- kind: Integer
+  span:
+    start: 4129
+    end: 4130
+    file: 0
+  raw: "1"
+- kind: CloseParen
+  span:
+    start: 4130
+    end: 4131
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4131
+    end: 4132
+    file: 0
+  raw: ;
+- kind: Identifier
+  span:
+    start: 4188
+    end: 4193
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4193
+    end: 4194
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4194
+    end: 4200
+    file: 0
+  raw: "68: "
+- kind:
+    Operator: Add
+  span:
+    start: 4201
+    end: 4202
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4203
+    end: 4209
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4210
+    end: 4213
+    file: 0
+  raw: new
+- kind: Float
+  span:
+    start: 4214
+    end: 4217
+    file: 0
+  raw: "1.5"
+- kind: OpenParen
+  span:
+    start: 4217
+    end: 4218
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 4218
+    end: 4219
+    file: 0
+  raw: "2"
+- kind: CloseParen
+  span:
+    start: 4219
+    end: 4220
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4220
+    end: 4221
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4221
+    end: 4222
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4275
+    end: 4276
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4318
+    end: 4323
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4323
+    end: 4324
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4324
+    end: 4330
+    file: 0
+  raw: "69: "
+- kind:
+    Operator: Add
+  span:
+    start: 4331
+    end: 4332
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 4333
+    end: 4336
+    file: 0
+  raw: new
+- kind:
+    Keyword: Function
+  span:
+    start: 4337
+    end: 4345
+    file: 0
+  raw: function
+- kind: OpenParen
+  span:
+    start: 4345
+    end: 4346
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4346
+    end: 4347
+    file: 0
+  raw: a
+- kind: CloseParen
+  span:
+    start: 4347
+    end: 4348
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 4349
+    end: 4350
+    file: 0
+  raw: "{"
+- kind: Identifier
+  span:
+    start: 4351
+    end: 4355
+    file: 0
+  raw: this
+- kind: Period
+  span:
+    start: 4355
+    end: 4356
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4356
+    end: 4359
+    file: 0
+  raw: arg
+- kind:
+    Operator: Assign
+  span:
+    start: 4360
+    end: 4361
+    file: 0
+  raw: "="
+- kind: Identifier
+  span:
+    start: 4362
+    end: 4363
+    file: 0
+  raw: a
+- kind: Semicolon
+  span:
+    start: 4363
+    end: 4364
+    file: 0
+  raw: ;
+- kind: CloseBrace
+  span:
+    start: 4365
+    end: 4366
+    file: 0
+  raw: "}"
+- kind: OpenParen
+  span:
+    start: 4366
+    end: 4367
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 4367
+    end: 4369
+    file: 0
+  raw: "25"
+- kind: CloseParen
+  span:
+    start: 4369
+    end: 4370
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4370
+    end: 4371
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4371
+    end: 4374
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 4374
+    end: 4375
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4375
+    end: 4376
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4376
+    end: 4377
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4377
+    end: 4382
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4382
+    end: 4383
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4383
+    end: 4389
+    file: 0
+  raw: "70: "
+- kind:
+    Operator: Add
+  span:
+    start: 4390
+    end: 4391
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4392
+    end: 4398
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4399
+    end: 4402
+    file: 0
+  raw: new
+- kind:
+    Keyword: Function
+  span:
+    start: 4403
+    end: 4411
+    file: 0
+  raw: function
+- kind: OpenParen
+  span:
+    start: 4411
+    end: 4412
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4412
+    end: 4413
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 4414
+    end: 4415
+    file: 0
+  raw: "{"
+- kind: Identifier
+  span:
+    start: 4416
+    end: 4420
+    file: 0
+  raw: this
+- kind: Period
+  span:
+    start: 4420
+    end: 4421
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4421
+    end: 4422
+    file: 0
+  raw: x
+- kind:
+    Operator: Assign
+  span:
+    start: 4423
+    end: 4424
+    file: 0
+  raw: "="
+- kind: Integer
+  span:
+    start: 4425
+    end: 4426
+    file: 0
+  raw: "1"
+- kind: Semicolon
+  span:
+    start: 4426
+    end: 4427
+    file: 0
+  raw: ;
+- kind: CloseBrace
+  span:
+    start: 4428
+    end: 4429
+    file: 0
+  raw: "}"
+- kind: CloseParen
+  span:
+    start: 4429
+    end: 4430
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4430
+    end: 4431
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4431
+    end: 4432
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4432
+    end: 4437
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4437
+    end: 4438
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4438
+    end: 4444
+    file: 0
+  raw: "71: "
+- kind:
+    Operator: Add
+  span:
+    start: 4445
+    end: 4446
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 4447
+    end: 4450
+    file: 0
+  raw: new
+- kind: OpenBracket
+  span:
+    start: 4451
+    end: 4452
+    file: 0
+  raw: "["
+- kind: Identifier
+  span:
+    start: 4452
+    end: 4453
+    file: 0
+  raw: F
+- kind: CloseBracket
+  span:
+    start: 4453
+    end: 4454
+    file: 0
+  raw: "]"
+- kind: OpenBracket
+  span:
+    start: 4454
+    end: 4455
+    file: 0
+  raw: "["
+- kind: Integer
+  span:
+    start: 4455
+    end: 4456
+    file: 0
+  raw: "0"
+- kind: CloseBracket
+  span:
+    start: 4456
+    end: 4457
+    file: 0
+  raw: "]"
+- kind: OpenParen
+  span:
+    start: 4457
+    end: 4458
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 4458
+    end: 4460
+    file: 0
+  raw: "26"
+- kind: CloseParen
+  span:
+    start: 4460
+    end: 4461
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4461
+    end: 4462
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4462
+    end: 4465
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 4465
+    end: 4466
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4466
+    end: 4467
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4467
+    end: 4468
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4468
+    end: 4473
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4473
+    end: 4474
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4474
+    end: 4480
+    file: 0
+  raw: "72: "
+- kind:
+    Operator: Add
+  span:
+    start: 4481
+    end: 4482
+    file: 0
+  raw: +
+- kind:
+    Keyword: New
+  span:
+    start: 4483
+    end: 4486
+    file: 0
+  raw: new
+- kind: OpenBrace
+  span:
+    start: 4487
+    end: 4488
+    file: 0
+  raw: "{"
+- kind: Identifier
+  span:
+    start: 4488
+    end: 4489
+    file: 0
+  raw: c
+- kind: Colon
+  span:
+    start: 4489
+    end: 4490
+    file: 0
+  raw: ":"
+- kind: Identifier
+  span:
+    start: 4491
+    end: 4492
+    file: 0
+  raw: F
+- kind: CloseBrace
+  span:
+    start: 4492
+    end: 4493
+    file: 0
+  raw: "}"
+- kind: Period
+  span:
+    start: 4493
+    end: 4494
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4494
+    end: 4495
+    file: 0
+  raw: c
+- kind: OpenParen
+  span:
+    start: 4495
+    end: 4496
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 4496
+    end: 4498
+    file: 0
+  raw: "27"
+- kind: CloseParen
+  span:
+    start: 4498
+    end: 4499
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4499
+    end: 4500
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4500
+    end: 4503
+    file: 0
+  raw: arg
+- kind: CloseParen
+  span:
+    start: 4503
+    end: 4504
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4504
+    end: 4505
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4505
+    end: 4506
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 4506
+    end: 4507
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: Function
+  span:
+    start: 4541
+    end: 4549
+    file: 0
+  raw: function
+- kind: Identifier
+  span:
+    start: 4550
+    end: 4558
+    file: 0
+  raw: makeWith
+- kind: OpenParen
+  span:
+    start: 4558
+    end: 4559
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4559
+    end: 4560
+    file: 0
+  raw: C
+- kind: Comma
+  span:
+    start: 4560
+    end: 4561
+    file: 0
+  raw: ","
+- kind: Identifier
+  span:
+    start: 4562
+    end: 4563
+    file: 0
+  raw: x
+- kind: CloseParen
+  span:
+    start: 4563
+    end: 4564
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 4565
+    end: 4566
+    file: 0
+  raw: "{"
+- kind:
+    Keyword: Return
+  span:
+    start: 4567
+    end: 4573
+    file: 0
+  raw: return
+- kind:
+    Keyword: New
+  span:
+    start: 4574
+    end: 4577
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 4578
+    end: 4579
+    file: 0
+  raw: C
+- kind: OpenParen
+  span:
+    start: 4579
+    end: 4580
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4580
+    end: 4581
+    file: 0
+  raw: x
+- kind: CloseParen
+  span:
+    start: 4581
+    end: 4582
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4582
+    end: 4583
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4583
+    end: 4586
+    file: 0
+  raw: arg
+- kind: Semicolon
+  span:
+    start: 4586
+    end: 4587
+    file: 0
+  raw: ;
+- kind: CloseBrace
+  span:
+    start: 4588
+    end: 4589
+    file: 0
+  raw: "}"
+- kind: Newline
+  span:
+    start: 4589
+    end: 4590
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: Function
+  span:
+    start: 4590
+    end: 4598
+    file: 0
+  raw: function
+- kind: Identifier
+  span:
+    start: 4599
+    end: 4607
+    file: 0
+  raw: makeFrom
+- kind: OpenParen
+  span:
+    start: 4607
+    end: 4608
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4608
+    end: 4609
+    file: 0
+  raw: o
+- kind: Comma
+  span:
+    start: 4609
+    end: 4610
+    file: 0
+  raw: ","
+- kind: Identifier
+  span:
+    start: 4611
+    end: 4612
+    file: 0
+  raw: x
+- kind: CloseParen
+  span:
+    start: 4612
+    end: 4613
+    file: 0
+  raw: )
+- kind: OpenBrace
+  span:
+    start: 4614
+    end: 4615
+    file: 0
+  raw: "{"
+- kind:
+    Keyword: Return
+  span:
+    start: 4616
+    end: 4622
+    file: 0
+  raw: return
+- kind:
+    Keyword: New
+  span:
+    start: 4623
+    end: 4626
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 4627
+    end: 4628
+    file: 0
+  raw: o
+- kind: Period
+  span:
+    start: 4628
+    end: 4629
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4629
+    end: 4630
+    file: 0
+  raw: G
+- kind: OpenParen
+  span:
+    start: 4630
+    end: 4631
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4631
+    end: 4632
+    file: 0
+  raw: x
+- kind: CloseParen
+  span:
+    start: 4632
+    end: 4633
+    file: 0
+  raw: )
+- kind: Period
+  span:
+    start: 4633
+    end: 4634
+    file: 0
+  raw: "."
+- kind: Identifier
+  span:
+    start: 4634
+    end: 4637
+    file: 0
+  raw: arg
+- kind: Semicolon
+  span:
+    start: 4637
+    end: 4638
+    file: 0
+  raw: ;
+- kind: CloseBrace
+  span:
+    start: 4639
+    end: 4640
+    file: 0
+  raw: "}"
+- kind: Newline
+  span:
+    start: 4640
+    end: 4641
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4641
+    end: 4646
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4646
+    end: 4647
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4647
+    end: 4653
+    file: 0
+  raw: "73: "
+- kind:
+    Operator: Add
+  span:
+    start: 4654
+    end: 4655
+    file: 0
+  raw: +
+- kind: Identifier
+  span:
+    start: 4656
+    end: 4664
+    file: 0
+  raw: makeWith
+- kind: OpenParen
+  span:
+    start: 4664
+    end: 4665
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4665
+    end: 4666
+    file: 0
+  raw: F
+- kind: Comma
+  span:
+    start: 4666
+    end: 4667
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 4668
+    end: 4670
+    file: 0
+  raw: "28"
+- kind: CloseParen
+  span:
+    start: 4670
+    end: 4671
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4671
+    end: 4672
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4672
+    end: 4673
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4673
+    end: 4674
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4674
+    end: 4679
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4679
+    end: 4680
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4680
+    end: 4686
+    file: 0
+  raw: "74: "
+- kind:
+    Operator: Add
+  span:
+    start: 4687
+    end: 4688
+    file: 0
+  raw: +
+- kind: Identifier
+  span:
+    start: 4689
+    end: 4697
+    file: 0
+  raw: makeFrom
+- kind: OpenParen
+  span:
+    start: 4697
+    end: 4698
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4698
+    end: 4700
+    file: 0
+  raw: ns
+- kind: Comma
+  span:
+    start: 4700
+    end: 4701
+    file: 0
+  raw: ","
+- kind: Integer
+  span:
+    start: 4702
+    end: 4704
+    file: 0
+  raw: "29"
+- kind: CloseParen
+  span:
+    start: 4704
+    end: 4705
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4705
+    end: 4706
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4706
+    end: 4707
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4707
+    end: 4708
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 4708
+    end: 4709
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4738
+    end: 4743
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4743
+    end: 4744
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4744
+    end: 4750
+    file: 0
+  raw: "75: "
+- kind:
+    Operator: Add
+  span:
+    start: 4751
+    end: 4752
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4753
+    end: 4759
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4760
+    end: 4763
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 4764
+    end: 4773
+    file: 0
+  raw: undefined
+- kind: OpenParen
+  span:
+    start: 4773
+    end: 4774
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4774
+    end: 4775
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4775
+    end: 4776
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4776
+    end: 4777
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4777
+    end: 4778
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4778
+    end: 4783
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4783
+    end: 4784
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4784
+    end: 4790
+    file: 0
+  raw: "76: "
+- kind:
+    Operator: Add
+  span:
+    start: 4791
+    end: 4792
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4793
+    end: 4799
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4800
+    end: 4803
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 4804
+    end: 4808
+    file: 0
+  raw: "null"
+- kind: CloseParen
+  span:
+    start: 4808
+    end: 4809
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4809
+    end: 4810
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4810
+    end: 4811
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4811
+    end: 4816
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4816
+    end: 4817
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4817
+    end: 4823
+    file: 0
+  raw: "77: "
+- kind:
+    Operator: Add
+  span:
+    start: 4824
+    end: 4825
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4826
+    end: 4832
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4833
+    end: 4836
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 4837
+    end: 4841
+    file: 0
+  raw: "true"
+- kind: OpenParen
+  span:
+    start: 4841
+    end: 4842
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4842
+    end: 4843
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4843
+    end: 4844
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4844
+    end: 4845
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4845
+    end: 4846
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 4846
+    end: 4847
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4896
+    end: 4901
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4901
+    end: 4902
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4902
+    end: 4908
+    file: 0
+  raw: "78: "
+- kind:
+    Operator: Add
+  span:
+    start: 4909
+    end: 4910
+    file: 0
+  raw: +
+- kind:
+    Keyword: TypeOf
+  span:
+    start: 4911
+    end: 4917
+    file: 0
+  raw: typeof
+- kind:
+    Keyword: New
+  span:
+    start: 4918
+    end: 4921
+    file: 0
+  raw: new
+- kind: OpenParen
+  span:
+    start: 4922
+    end: 4923
+    file: 0
+  raw: (
+- kind: Identifier
+  span:
+    start: 4923
+    end: 4930
+    file: 0
+  raw: getCtor
+- kind: OpenParen
+  span:
+    start: 4930
+    end: 4931
+    file: 0
+  raw: (
+- kind: CloseParen
+  span:
+    start: 4931
+    end: 4932
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4932
+    end: 4933
+    file: 0
+  raw: )
+- kind: CloseParen
+  span:
+    start: 4933
+    end: 4934
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4934
+    end: 4935
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4935
+    end: 4936
+    file: 0
+  raw: "\n"
+- kind: Newline
+  span:
+    start: 4936
+    end: 4937
+    file: 0
+  raw: "\n"
+- kind: Identifier
+  span:
+    start: 4959
+    end: 4964
+    file: 0
+  raw: trace
+- kind: OpenParen
+  span:
+    start: 4964
+    end: 4965
+    file: 0
+  raw: (
+- kind:
+    String: Double
+  span:
+    start: 4965
+    end: 4970
+    file: 0
+  raw: "79:"
+- kind: CloseParen
+  span:
+    start: 4970
+    end: 4971
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4971
+    end: 4972
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4972
+    end: 4973
+    file: 0
+  raw: "\n"
+- kind:
+    Keyword: New
+  span:
+    start: 4973
+    end: 4976
+    file: 0
+  raw: new
+- kind: Identifier
+  span:
+    start: 4977
+    end: 4978
+    file: 0
+  raw: F
+- kind: OpenParen
+  span:
+    start: 4978
+    end: 4979
+    file: 0
+  raw: (
+- kind: Integer
+  span:
+    start: 4979
+    end: 4981
+    file: 0
+  raw: "30"
+- kind: CloseParen
+  span:
+    start: 4981
+    end: 4982
+    file: 0
+  raw: )
+- kind: Semicolon
+  span:
+    start: 4982
+    end: 4983
+    file: 0
+  raw: ;
+- kind: Newline
+  span:
+    start: 4983
+    end: 4984
+    file: 0
+  raw: "\n"
