@@ -265,8 +265,8 @@ impl Action {
             }
             Action::DefineLocal => -2,
             Action::DefineLocal2 => -1,
-            Action::Delete => -2,
-            Action::Delete2 => -1,
+            Action::Delete => -1,
+            Action::Delete2 => 0,
             Action::Divide => -1,
             Action::End => 0,
             Action::EndDrag => 0,
