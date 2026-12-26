@@ -197,6 +197,17 @@ Ok:
     - Delete2
     - Add2
     - Trace
+    - Push:
+        - Constant: 1
+    - GetVariable
+    - Push:
+        - Constant: 0
+    - Delete
+    - Pop
+    - Push:
+        - Constant: 1
+    - Delete2
+    - Pop
   label_positions:
     loc01b5: 62
     loc01ba: 63

@@ -626,6 +626,47 @@ Ok:
                                     Constant:
                                       String: trace
                           args: []
+    - Expr:
+        span:
+          start: 691
+          end: 705
+          file: 0
+        value:
+          Delete:
+            span:
+              start: 701
+              end: 705
+              file: 0
+            value:
+              Field:
+                - span:
+                    start: 698
+                    end: 701
+                    file: 0
+                  value:
+                    Constant:
+                      Identifier: obj
+                - span:
+                    start: 702
+                    end: 705
+                    file: 0
+                  value:
+                    Constant:
+                      String: num
+    - Expr:
+        span:
+          start: 707
+          end: 717
+          file: 0
+        value:
+          Delete:
+            span:
+              start: 714
+              end: 717
+              file: 0
+            value:
+              Constant:
+                Identifier: obj
   interfaces: []
   classes: []
   custom_pcodes: []
