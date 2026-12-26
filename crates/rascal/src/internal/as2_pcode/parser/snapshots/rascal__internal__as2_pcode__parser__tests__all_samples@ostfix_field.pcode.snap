@@ -1,0 +1,139 @@
+---
+source: crates/rascal/src/internal/as2_pcode/parser/tests.rs
+expression: parsed
+input_file: samples/as2_pcode/ostfix_field.pcode
+---
+Ok:
+  actions:
+    - ConstantPool:
+        - a
+        - Object
+        - b
+        - "initial: "
+        - "after increment: "
+        - "after decrement: "
+        - "after indexed increment: "
+        - x
+        - "postfix result: "
+        - "after used postfix increment: "
+    - Push:
+        - Constant: 0
+        - Float: 0
+        - Constant: 1
+    - NewObject
+    - DefineLocal
+    - Push:
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+        - Float: 0
+    - SetMember
+    - Push:
+        - Constant: 3
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Increment
+    - SetMember
+    - Push:
+        - Constant: 4
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Decrement
+    - SetMember
+    - Push:
+        - Constant: 5
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Increment
+    - SetMember
+    - Push:
+        - Constant: 6
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 7
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Push:
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Increment
+    - SetMember
+    - DefineLocal
+    - Push:
+        - Constant: 8
+        - Constant: 7
+    - GetVariable
+    - Add2
+    - Trace
+    - Push:
+        - Constant: 9
+        - Constant: 0
+    - GetVariable
+    - Push:
+        - Constant: 2
+    - GetMember
+    - Add2
+    - Trace
+  label_positions: {}
